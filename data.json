@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-28T18:06:57+08:00",
-  "updatedLabel": "2026/11/28 18:06（台灣時間）",
+  "updated": "2026-11-29T08:58:10+08:00",
+  "updatedLabel": "2026/11/29 08:58（台灣時間）",
   "leagues": [
     {
       "id": "LCK",
@@ -2820,7 +2820,8 @@
               "r": "上",
               "s": "expired",
               "lv": "gcd",
-              "note": "未官宣"
+              "note": "未官宣。報導：留在 Disguised 打 2027（Sheep X，11/29）",
+              "nlv": "report"
             },
             {
               "n": "KryRa",
@@ -2828,21 +2829,36 @@
               "s": "expired",
               "lv": "gcd",
               "note": "未官宣。報導：將加入 OpTic Gaming（Sheep X，11/20）",
-              "nlv": "report"
+              "nlv": "report",
+              "next": {
+                "n": "Contractz",
+                "lv": "report",
+                "srcX": "https://x.com/Sheep_Esports/status/2126735836347842749"
+              }
             },
             {
               "n": "Callme",
               "r": "中",
               "s": "expired",
               "lv": "gcd",
-              "note": "未官宣"
+              "note": "未官宣",
+              "next": {
+                "n": "PhyMini",
+                "lv": "report",
+                "srcX": "https://x.com/Sheep_Esports/status/2126735836347842749"
+              }
             },
             {
               "n": "sajed",
               "r": "下",
               "s": "expired",
               "lv": "gcd",
-              "note": "未官宣"
+              "note": "未官宣",
+              "next": {
+                "n": "Yakkey",
+                "lv": "report",
+                "srcX": "https://x.com/Sheep_Esports/status/2126735836347842749"
+              }
             },
             {
               "n": "Lyonz",
@@ -2865,6 +2881,35 @@
               "lv": "report",
               "note": "報導：將以輔助身分加入 Disguised 打 2027 LCS，首次登上一級聯賽，球隊未公告（Sheep X，11/28）",
               "src": "https://x.com/Sheep_Esports/status/2126441206821364109"
+            },
+            {
+              "n": "Contractz",
+              "r": "野",
+              "lv": "report",
+              "note": "報導：Sheep 列入 Disguised 2027 LCS 陣容，球隊未公告（Sheep X，11/29）",
+              "src": "https://x.com/Sheep_Esports/status/2126735836347842749",
+              "from": "Shopify Rebellion"
+            },
+            {
+              "n": "PhyMini",
+              "r": "中",
+              "lv": "report",
+              "note": "報導：Sheep 列入 Disguised 2027 LCS 陣容，球隊未公告（Sheep X，11/29）",
+              "src": "https://x.com/Sheep_Esports/status/2126735836347842749"
+            },
+            {
+              "n": "Yakkey",
+              "r": "下",
+              "lv": "report",
+              "note": "報導：Sheep 列入 Disguised 2027 LCS 陣容，球隊未公告（Sheep X，11/29）",
+              "src": "https://x.com/Sheep_Esports/status/2126735836347842749"
+            }
+          ],
+          "notes": [
+            {
+              "t": "報導：Sheep 列 2027 陣容 Srtty、Contractz、PhyMini、Yakkey、Mixtsure，球隊未公告。",
+              "lv": "report",
+              "url": "https://x.com/Sheep_Esports/status/2126735836347842749"
             }
           ]
         },
