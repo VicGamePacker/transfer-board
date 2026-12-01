@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01T16:44:00+08:00",
-  "updatedLabel": "2026/12/01 16:44（台灣時間）",
+  "updated": "2026-12-01T18:05:00+08:00",
+  "updatedLabel": "2026/12/01 18:05（台灣時間）",
   "leagues": [
     {
       "id": "LCK",
@@ -1727,9 +1727,11 @@
             {
               "n": "Kiaya",
               "r": "上",
-              "s": "left",
+              "s": "renewed",
+              "y": 2027,
               "lv": "official",
-              "note": "GAM 官方 Facebook 發 THANK YOU 圖，宣布與 Kiaya 合約終止（11/18）"
+              "note": "11/18 曾宣布合約結束，12/01 官方重簽，在隊第九年；約期未公布，至少含 2027（Sheep 轉述官方）",
+              "src": "https://x.com/Sheep_Esports/status/2127688774578503877"
             },
             {
               "n": "Draktharr",
@@ -1748,9 +1750,11 @@
             {
               "n": "Artemis",
               "r": "下",
-              "s": "left",
+              "s": "renewed",
+              "y": 2027,
               "lv": "official",
-              "note": "GAM 官方 Facebook 11/19 公告合約結束，官方宣布離隊（LCP 11/19~21 彙整）"
+              "note": "11/19 曾公告合約結束，12/01 官方重簽；約期未公布，至少含 2027（Sheep 轉述官方）",
+              "src": "https://x.com/Sheep_Esports/status/2127688774578503877"
             },
             {
               "n": "Taki",
