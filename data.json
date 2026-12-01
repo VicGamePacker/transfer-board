@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-30T23:15:49+08:00",
-  "updatedLabel": "2026/11/30 23:15（台灣時間）",
+  "updated": "2026-12-01T16:44:00+08:00",
+  "updatedLabel": "2026/12/01 16:44（台灣時間）",
   "leagues": [
     {
       "id": "LCK",
@@ -2851,6 +2851,14 @@
               "y": 2027
             },
             {
+              "n": "APA",
+              "r": "中",
+              "s": "left",
+              "lv": "official",
+              "note": "C9 官方宣布結束合作（Sheep 官方轉發，12/1）。今年 Lock-In 與 Americas Cup 皆闖進決賽，夏季賽前被 Loki 取代",
+              "src": "https://x.com/Sheep_Esports/status/2127606976461095261"
+            },
+            {
               "n": "Tactical",
               "r": "下",
               "s": "left",
@@ -3085,16 +3093,16 @@
             {
               "n": "Gryffinn",
               "r": "野",
-              "s": "until",
-              "lv": "gcd",
-              "y": 2027,
-              "note": "報導：傳加入 Shopify 當打野",
+              "s": "left",
+              "lv": "official",
+              "note": "FlyQuest 官方宣布分道揚鑣（Sheep 官方轉發，12/1）。報導：加入 Shopify Rebellion",
               "nlv": "report",
               "next": {
                 "n": "Yukino",
                 "lv": "report",
                 "srcX": "https://x.com/Sheep_Esports/status/2123468848993325304"
-              }
+              },
+              "src": "https://x.com/Sheep_Esports/status/2127525670691418377"
             },
             {
               "n": "Quad",
