@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-02T18:30:00+08:00",
-  "updatedLabel": "2026/12/02 18:30（台灣時間）",
+  "updated": "2026-12-02T23:22:00+08:00",
+  "updatedLabel": "2026/12/02 23:22（台灣時間）",
   "leagues": [
     {
       "id": "LCK",
@@ -93,6 +93,12 @@
               "lv": "official",
               "src": "Gen.G 官方 X",
               "url": "https://x.com/GenG/status/2123721307070337267"
+            },
+            {
+              "t": "官方：Gen.G 簽下 Duke 與 Nova 續約，2027 LCK 教練團隊敲定。Duke 在 HANJIN BRION 當了兩年教練後加入，Nova 2026 年已是教練團成員（Sheep 轉述，12/2）。",
+              "lv": "official",
+              "src": "Gen.G 官方（Sheep 轉述）",
+              "url": "https://x.com/Sheep_Esports/status/2128071856783573252"
             }
           ],
           "joins": [
@@ -3021,7 +3027,7 @@
               "r": "下",
               "s": "left",
               "lv": "official",
-              "note": "LCS 官方宣布 Dignitas 退出 2027 LCS，選手隨之離開（11/16）；去向查無",
+              "note": "LCS 官方宣布 Dignitas 退出 2027 LCS，選手隨之離開（11/16）。去 Team Liquid（Riot 合約庫，Sheep [GCD]，12/2）",
               "src": "https://x.com/LCSOfficial/status/2122420747524067430"
             },
             {
@@ -3233,9 +3239,11 @@
             {
               "n": "Dhokla",
               "r": "上",
-              "s": "until",
-              "lv": "gcd",
-              "y": 2027
+              "s": "left",
+              "lv": "official",
+              "note": "LYON 官方宣布分道揚鑣，效力一年（Sheep 轉述，12/1）。報導：回 OpTic（Sheep [SOURCES]，12/1），OpTic 未公告",
+              "nlv": "report",
+              "src": "https://x.com/Sheep_Esports/status/2127826800369881557"
             },
             {
               "n": "Armao",
@@ -3271,15 +3279,16 @@
             {
               "n": "Isles",
               "r": "輔",
-              "s": "until",
-              "lv": "gcd",
-              "y": 2027
+              "s": "left",
+              "lv": "report",
+              "note": "報導：加入 OpTic 補齊陣容，與 Dhokla 重聚（Sheep [SOURCES]，12/1），LYON 與 OpTic 未公告",
+              "src": "https://x.com/Sheep_Esports/status/2127900108864024771"
             }
           ],
           "notes": [
             {
-              "t": "報導：巴西輔助 Ackerman 傳去 LYON 或 Team Liquid。",
-              "lv": "report",
+              "t": "巴西輔助 Ackerman 去向已定 Team Liquid（Riot 合約庫，Sheep [GCD]，12/2），不是 LYON。",
+              "lv": "gcd",
               "src": "Sheep"
             },
             {
@@ -3493,31 +3502,44 @@
               "lv": "official",
               "note": "Team Liquid 官方確認離隊（Inven Global 轉述，12/1），C9 官方 X 宣布加入",
               "nlv": "report",
-              "src": "https://www.invenglobal.com/articles/29341/yeon-joins-cloud9-with-corejj-and-frog-for-2027-lcs-season"
+              "src": "https://www.invenglobal.com/articles/29341/yeon-joins-cloud9-with-corejj-and-frog-for-2027-lcs-season",
+              "next": {
+                "n": "FBI",
+                "lv": "gcd",
+                "srcX": "https://x.com/Sheep_Esports/status/2128083667356357025"
+              }
             },
             {
               "n": "CoreJJ",
               "r": "輔",
               "s": "left",
               "lv": "official",
-              "note": "Team Liquid 官方宣布結束合作，八年後離隊（Sheep 官方轉發，11/26）。報導：將加入 C9",
+              "note": "Team Liquid 官方宣布結束合作，八年後離隊（Sheep 官方轉發，11/26）。C9 官方 X 宣布加入（12/1）",
               "nlv": "report",
               "next": {
                 "n": "Ackerman",
-                "lv": "report",
-                "srcX": "https://x.com/Sheep_Esports/status/2123178602992992488"
+                "lv": "gcd",
+                "srcX": "https://x.com/Sheep_Esports/status/2128086777626038555"
               }
             }
           ],
           "logo": "logos/tl.webp",
           "joins": [
             {
+              "n": "FBI",
+              "r": "下",
+              "from": "Dignitas",
+              "lv": "gcd",
+              "note": "Riot 合約庫：加入 Team Liquid 打 2027 LCS，澳洲下路，第六家北美組織（Sheep [GCD]，12/2）",
+              "src": "https://x.com/Sheep_Esports/status/2128083667356357025"
+            },
+            {
               "n": "Ackerman",
               "r": "輔",
               "from": "LOS",
-              "lv": "report",
-              "note": "報導：將加入 Team Liquid 參加 2027 LCS，球隊未公告（Sheep X，11/23）",
-              "src": "https://x.com/Sheep_Esports/status/2124902385831362902"
+              "lv": "gcd",
+              "note": "Riot 合約庫：Team Liquid 2027 陣容為 Morgan、Josedeodo、Quid、FBI、Ackerman（Sheep [GCD]，12/2）",
+              "src": "https://x.com/Sheep_Esports/status/2128086777626038555"
             }
           ]
         },
@@ -3526,7 +3548,7 @@
           "players": [],
           "notes": [
             {
-              "t": "2027 以合作團隊身分加入 LCS，取代 Dignitas（Riot 與 OpTic 11/16 宣布）。目前只有報導的兩人，上路、下路、輔助未公布。",
+              "t": "2027 以合作團隊身分加入 LCS，取代 Dignitas（Riot 與 OpTic 11/16 宣布）。報導：陣容為 Dhokla、KryRa、Toasty、Zven、Isles，OpTic 未公告（Sheep [SOURCES]，12/1）。",
               "lv": "official",
               "src": "Sheep X，11/17"
             }
@@ -3555,6 +3577,22 @@
               "note": "報導：推翻與 FlyQuest 的口頭協議，改加入 OpTic（Sheep [SOURCES]，11/25），球隊未公告",
               "src": "https://www.sheepesports.com/en/articles/sources-zven-set-to-join-optic-after-breaking-flyquest-agreement/en",
               "from": "自由球員"
+            },
+            {
+              "n": "Dhokla",
+              "r": "上",
+              "from": "LYON",
+              "lv": "report",
+              "note": "報導：回到八年前首次打 LCS 的戰隊（Sheep [SOURCES]，12/1），OpTic 未公告",
+              "src": "https://x.com/Sheep_Esports/status/2127891314931048513"
+            },
+            {
+              "n": "Isles",
+              "r": "輔",
+              "from": "LYON",
+              "lv": "report",
+              "note": "報導：加入 OpTic，與 Dhokla 重聚（Sheep [SOURCES]，12/1），OpTic 未公告",
+              "src": "https://x.com/Sheep_Esports/status/2127900108864024771"
             }
           ]
         }
