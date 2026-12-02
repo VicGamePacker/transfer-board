@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-02T17:34:00+08:00",
-  "updatedLabel": "2026/12/02 17:34（台灣時間）",
+  "updated": "2026-12-02T18:30:00+08:00",
+  "updatedLabel": "2026/12/02 18:30（台灣時間）",
   "leagues": [
     {
       "id": "LCK",
@@ -1166,23 +1166,26 @@
             {
               "n": "xiaofang",
               "r": "野",
-              "s": "expired",
-              "lv": "gcd",
-              "note": "未官宣"
+              "s": "left",
+              "lv": "report",
+              "note": "報導：JDG 11/27 公告離隊（在隊約 108 天），Leaguepedia 與 Liquipedia 也列 11/27 離隊。未見其他主流來源轉述公告原文",
+              "src": "https://liquipedia.net/leagueoflegends/JD_Gaming"
             },
             {
               "n": "HongQ",
               "r": "中",
-              "s": "expired",
-              "lv": "gcd",
-              "note": "未官宣"
+              "s": "left",
+              "lv": "official",
+              "note": "JDG 公告離隊（11/27），巴哈姆特 GNN 報導。目前沒有新東家資訊",
+              "src": "https://gnn.gamer.com.tw/detail.php?sn=315757"
             },
             {
               "n": "GALA",
               "r": "下",
-              "s": "expired",
-              "lv": "gcd",
-              "note": "未官宣"
+              "s": "left",
+              "lv": "official",
+              "note": "JDG 公告離隊（11/27），新浪新聞轉載。傳加入 WBG（陸媒爆料，未見 WBG 官方）",
+              "src": "https://www.sina.cn/news/detail/5369938446652388.html"
             },
             {
               "n": "Vampire",
@@ -1192,7 +1195,14 @@
               "lv": "gcd"
             }
           ],
-          "logo": "logos/jdg.webp"
+          "logo": "logos/jdg.webp",
+          "notes": [
+            {
+              "t": "教練 Xiaobai 同日（11/27）離隊（Leaguepedia、Liquipedia 列示）。",
+              "lv": "report",
+              "src": "Leaguepedia、Liquipedia"
+            }
+          ]
         },
         {
           "name": "Anyone's Legend",
@@ -1990,8 +2000,8 @@
               "nlv": "report",
               "next": {
                 "n": "Rooster",
-                "lv": "report",
-                "srcX": "https://x.com/Sheep_Esports/status/2123119760187797903"
+                "lv": "official",
+                "src": "https://www.invenglobal.com/articles/29282/g2-esports-unveils-2027-league-of-legends-roster"
               },
               "src": "https://x.com/G2League/status/2126354914427261304"
             },
@@ -2004,9 +2014,8 @@
               "nlv": "report",
               "next": {
                 "n": "Lyncas",
-                "lv": "report",
-                "src": "https://www.sheepesports.com/en/articles/sources-lyncas-set-to-join-g2-esports-ahead-of-lec-2027-season/en",
-                "srcX": "https://x.com/Sheep_Esports/status/2118006952844460149"
+                "lv": "official",
+                "src": "https://www.invenglobal.com/articles/29282/g2-esports-unveils-2027-league-of-legends-roster"
               }
             },
             {
@@ -2031,20 +2040,50 @@
               "note": "官方公告離隊（11/16）。報導：口頭協議去 Fnatic",
               "next": {
                 "n": "Mikyx",
-                "lv": "report",
-                "src": "https://www.sheepesports.com/en/articles/sources-mikyx-set-to-return-with-g2-esports-for-2027-lec-season/en",
-                "srcX": "https://x.com/Sheep_Esports/status/2120131020183965885"
+                "lv": "official",
+                "src": "https://www.invenglobal.com/articles/29282/g2-esports-unveils-2027-league-of-legends-roster"
               }
             }
           ],
           "notes": [
             {
-              "t": "總教練 Perkz 11/5 分手。報導：Mithy 口頭協議回 G2 當總教練，Mikyx 傳回 G2。",
-              "lv": "report",
-              "src": "Sheep、talkesport"
+              "t": "11/30 官方 X 以「讓 Caps 選 2027 陣容」宣布 Lyncas、Rooster 加入，Mikyx、Mithy 回歸；第二則歡迎 MadLadPad、Duffman 回歸教練組（Inven Global 轉述）。兩則貼文都沒寫位置，位置依媒體報導。",
+              "lv": "official",
+              "src": "https://www.invenglobal.com/articles/29282/g2-esports-unveils-2027-league-of-legends-roster"
+            },
+            {
+              "t": "總教練 Perkz 11/5 分手。Mithy 回歸，職稱媒體報導為總教練。",
+              "lv": "official",
+              "src": "G2 官方 X（Inven Global 轉述）"
             }
           ],
-          "logo": "logos/g2.webp"
+          "logo": "logos/g2.webp",
+          "joins": [
+            {
+              "n": "Rooster",
+              "r": "上",
+              "from": "Shifters",
+              "lv": "official",
+              "note": "G2 官方 X 宣布加入（Inven Global 轉述，11/30），位置依媒體報導",
+              "src": "https://www.invenglobal.com/articles/29282/g2-esports-unveils-2027-league-of-legends-roster"
+            },
+            {
+              "n": "Lyncas",
+              "r": "野",
+              "from": "Team Vitality",
+              "lv": "official",
+              "note": "G2 官方 X 宣布加入（Inven Global 轉述，11/30），位置依媒體報導",
+              "src": "https://www.invenglobal.com/articles/29282/g2-esports-unveils-2027-league-of-legends-roster"
+            },
+            {
+              "n": "Mikyx",
+              "r": "輔",
+              "from": "SK Gaming",
+              "lv": "official",
+              "note": "G2 官方 X 宣布回歸（Inven Global 轉述，11/30），位置依媒體報導",
+              "src": "https://www.invenglobal.com/articles/29282/g2-esports-unveils-2027-league-of-legends-roster"
+            }
+          ]
         },
         {
           "name": "Fnatic",
@@ -2212,12 +2251,13 @@
               "r": "野",
               "s": "left",
               "lv": "official",
-              "note": "官方公告離隊（11/11），報導：去 G2",
+              "note": "官方公告離隊（11/11）。G2 官方 X 宣布加入（11/30）",
               "next": {
                 "n": "Sheo",
                 "lv": "report",
                 "srcX": "https://x.com/Sheep_Esports/status/2123132829047406775"
-              }
+              },
+              "src": "https://www.invenglobal.com/articles/29282/g2-esports-unveils-2027-league-of-legends-roster"
             },
             {
               "n": "FIESTA",
@@ -2371,7 +2411,7 @@
               "r": "輔",
               "s": "left",
               "lv": "official",
-              "note": "官方公告離隊（11/16）",
+              "note": "官方公告離隊（11/16）。G2 官方 X 宣布回歸（11/30）",
               "next": {
                 "n": "Lospa",
                 "lv": "report",
@@ -2637,7 +2677,7 @@
               "r": "上",
               "s": "left",
               "lv": "official",
-              "note": "Shifters 官方 X 宣布離隊（11/25）",
+              "note": "Shifters 官方 X 宣布離隊（11/25）。G2 官方 X 宣布加入（11/30）",
               "next": {
                 "n": "Adam",
                 "lv": "report",
