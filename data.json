@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01T18:05:00+08:00",
-  "updatedLabel": "2026/12/01 18:05（台灣時間）",
+  "updated": "2026-12-02T17:34:00+08:00",
+  "updatedLabel": "2026/12/02 17:34¡]¥xÆW®ɶ¡¡^",
   "leagues": [
     {
       "id": "LCK",
@@ -1986,7 +1986,7 @@
               "r": "上",
               "s": "left",
               "lv": "official",
-              "note": "G2 官方 X 道別，效力 5 年（11/28）。報導：去 MKOI",
+              "note": "G2 官方 X 致謝，效力 5 年（11/28）。去 MKOI，MKOI 官方 X 已宣布（12/1）",
               "nlv": "report",
               "next": {
                 "n": "Rooster",
@@ -2238,7 +2238,7 @@
               "r": "下",
               "s": "left",
               "lv": "official",
-              "note": "官方公告離隊（11/13），報導：去 MKOI",
+              "note": "官方公告離隊（11/13）。去 MKOI，MKOI 官方 X 已宣布（12/1）",
               "next": {
                 "n": "Jopa",
                 "lv": "report",
@@ -2404,9 +2404,8 @@
               "note": "官方公告離隊（11/14）",
               "next": {
                 "n": "BrokenBlade",
-                "lv": "report",
-                "src": "https://www.sheepesports.com/en/articles/sources-brokenblade-set-to-join-movistar-koi-for-lec-2027/en",
-                "srcX": "https://x.com/Sheep_Esports/status/2120573383377297887"
+                "lv": "official",
+                "src": "https://www.invenglobal.com/articles/29340/brokenblade-and-carzzy-join-movistar-koi-for-2027"
               }
             },
             {
@@ -2436,9 +2435,8 @@
               "nlv": "official",
               "next": {
                 "n": "Carzzy",
-                "lv": "report",
-                "src": "https://www.sheepesports.com/en/articles/sources-carzzy-set-to-return-to-movistar-koi-for-the-2027-lec-season/en",
-                "srcX": "https://x.com/Sheep_Esports/status/2120573383377297887"
+                "lv": "official",
+                "src": "https://www.invenglobal.com/articles/29340/brokenblade-and-carzzy-join-movistar-koi-for-2027"
               }
             },
             {
@@ -2462,7 +2460,25 @@
               "url": "https://x.com/Sheep_Esports/status/2123803575063069184"
             }
           ],
-          "logo": "logos/koi.webp"
+          "logo": "logos/koi.webp",
+          "joins": [
+            {
+              "n": "BrokenBlade",
+              "r": "上",
+              "from": "G2 Esports",
+              "lv": "official",
+              "note": "MKOI 官方 X 宣布加入（Inven Global 轉述，12/1）",
+              "src": "https://www.invenglobal.com/articles/29340/brokenblade-and-carzzy-join-movistar-koi-for-2027"
+            },
+            {
+              "n": "Carzzy",
+              "r": "下",
+              "from": "Team Vitality",
+              "lv": "official",
+              "note": "MKOI 官方 X 宣布加入（Inven Global 轉述，12/1）",
+              "src": "https://www.invenglobal.com/articles/29340/brokenblade-and-carzzy-join-movistar-koi-for-2027"
+            }
+          ]
         },
         {
           "name": "Team Heretics",
@@ -2834,8 +2850,8 @@
               "lv": "official",
               "next": {
                 "n": "Frog",
-                "lv": "report",
-                "srcX": "https://x.com/Sheep_Esports/status/2123454429730852928"
+                "lv": "official",
+                "src": "https://www.invenglobal.com/articles/29341/yeon-joins-cloud9-with-corejj-and-frog-for-2027-lcs-season"
               },
               "note": "C9 官方 X 道別（11/28），BNK FEARX 官方宣布 Thanatos 加入（11/25）。C9 傳由 Frog 接上路（報導）",
               "nlv": "report"
@@ -2869,9 +2885,8 @@
               "lv": "official",
               "next": {
                 "n": "Yeon",
-                "lv": "report",
-                "src": "https://www.sheepesports.com/en/articles/sources-yeon-set-to-leave-team-liquid-and-join-cloud9-for-the-2027-lcs-season/en",
-                "srcX": "https://x.com/Sheep_Esports/status/2120916563499135364"
+                "lv": "official",
+                "src": "https://www.invenglobal.com/articles/29341/yeon-joins-cloud9-with-corejj-and-frog-for-2027-lcs-season"
               },
               "note": "C9 官方 X 道別（11/28）。C9 傳由 Yeon 接下路（報導）",
               "src": "https://x.com/C9LoL/status/2126406780553195722"
@@ -2885,9 +2900,8 @@
               "nlv": "report",
               "next": {
                 "n": "CoreJJ",
-                "lv": "report",
-                "src": "https://www.sheepesports.com/en/articles/sources-corejj-set-to-leave-team-liquid-and-join-cloud9-for-the-2027-lcs-season/en",
-                "srcX": "https://x.com/Sheep_Esports/status/2120921887328854083"
+                "lv": "official",
+                "src": "https://www.invenglobal.com/articles/29341/yeon-joins-cloud9-with-corejj-and-frog-for-2027-lcs-season"
               },
               "src": "https://x.com/C9LoL/status/2126406780553195722"
             }
@@ -2905,9 +2919,25 @@
               "n": "Frog",
               "r": "上",
               "from": "KIWOOM DRX",
-              "lv": "report",
-              "note": "報導：即將加入 C9 參加 2027 LCS，球隊未公告（Sheep X，11/19）",
-              "src": "https://x.com/Sheep_Esports/status/2123366447271612641"
+              "lv": "official",
+              "note": "C9 官方 X 宣布加入（Inven Global 轉述，12/1）",
+              "src": "https://www.invenglobal.com/articles/29341/yeon-joins-cloud9-with-corejj-and-frog-for-2027-lcs-season"
+            },
+            {
+              "n": "Yeon",
+              "r": "下",
+              "from": "Team Liquid",
+              "lv": "official",
+              "note": "C9 官方 X 宣布加入（Inven Global 轉述，12/1）",
+              "src": "https://www.invenglobal.com/articles/29341/yeon-joins-cloud9-with-corejj-and-frog-for-2027-lcs-season"
+            },
+            {
+              "n": "CoreJJ",
+              "r": "輔",
+              "from": "Team Liquid",
+              "lv": "official",
+              "note": "C9 官方 X 宣布加入（Inven Global 轉述，12/1）",
+              "src": "https://www.invenglobal.com/articles/29341/yeon-joins-cloud9-with-corejj-and-frog-for-2027-lcs-season"
             }
           ]
         },
@@ -3419,10 +3449,11 @@
             {
               "n": "Yeon",
               "r": "下",
-              "s": "expired",
-              "lv": "gcd",
-              "note": "未官宣。報導：傳去 C9",
-              "nlv": "report"
+              "s": "left",
+              "lv": "official",
+              "note": "Team Liquid 官方確認離隊（Inven Global 轉述，12/1），C9 官方 X 宣布加入",
+              "nlv": "report",
+              "src": "https://www.invenglobal.com/articles/29341/yeon-joins-cloud9-with-corejj-and-frog-for-2027-lcs-season"
             },
             {
               "n": "CoreJJ",
