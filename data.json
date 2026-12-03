@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03T17:29:00+08:00",
-  "updatedLabel": "2026/12/03 17:29（台灣時間）",
+  "updated": "2026-12-03T19:32:00+08:00",
+  "updatedLabel": "2026/12/03 19:32（台灣時間）",
   "leagues": [
     {
       "id": "LCK",
@@ -410,6 +410,12 @@
             {
               "t": "同批官方公告合約結束的還有 Ghost、Sylvie、Pollu。",
               "lv": "official"
+            },
+            {
+              "t": "官方：Ghost 12/3 宣布退役，27 歲。2020 世界賽冠軍（DWG），LCK 三冠，近期轉任輔助（Sheep 轉述）。",
+              "lv": "official",
+              "src": "Sheep X，12/3",
+              "url": "https://x.com/Sheep_Esports/status/2128422947035795721"
             }
           ],
           "players": [
