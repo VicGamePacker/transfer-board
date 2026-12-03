@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-02T23:22:00+08:00",
-  "updatedLabel": "2026/12/02 23:22（台灣時間）",
+  "updated": "2026-12-03T11:56:00+08:00",
+  "updatedLabel": "2026/12/03 11:56（台灣時間）",
   "leagues": [
     {
       "id": "LCK",
@@ -2934,8 +2934,9 @@
                 "lv": "official",
                 "src": "https://www.invenglobal.com/articles/29341/yeon-joins-cloud9-with-corejj-and-frog-for-2027-lcs-season"
               },
-              "note": "C9 官方 X 道別（11/28）。C9 傳由 Yeon 接下路（報導）",
-              "src": "https://x.com/C9LoL/status/2126406780553195722"
+              "note": "C9 官方 X 道別（11/28）。C9 官方宣布 Yeon 加入接下路（12/1）。報導：加入 FlyQuest（Sheep [SOURCES]，12/3），FlyQuest 未公告",
+              "src": "https://x.com/C9LoL/status/2126406780553195722",
+              "nlv": "report"
             },
             {
               "n": "Vulcan",
@@ -3225,13 +3226,29 @@
               "src": "Sheep，11/16"
             },
             {
-              "t": "報導：Sheep 公布 2027 陣容為 Zamudo、Yukino、Hwichan、Zven、Cryogen。球隊官方 X（11/19）表示週一前不會有陣容異動，以上均未官宣。",
+              "t": "報導：2027 陣容為 Zamudo、Yukino、Hwichan、Tactical、Cryogen，總教練 Thinkcard（Sheep [SOURCES]，12/3）。Zven 先前撕毀口頭協議轉去 OpTic，FlyQuest 改簽 Tactical。FlyQuest 未公告。",
               "lv": "report",
-              "src": "Sheep X，11/20",
-              "url": "https://x.com/Sheep_Esports/status/2123468848993325304"
+              "src": "Sheep X，12/3",
+              "url": "https://x.com/Sheep_Esports/status/2128276329044820423"
+            },
+            {
+              "t": "報導：Olleh 將加入 FlyQuest 擔任 2027 助理教練（Sheep [SOURCES]，12/3）。",
+              "lv": "report",
+              "src": "Sheep X，12/3",
+              "url": "https://x.com/Sheep_Esports/status/2128293929120329817"
             }
           ],
-          "logo": "logos/fly.webp"
+          "logo": "logos/fly.webp",
+          "joins": [
+            {
+              "n": "Tactical",
+              "r": "下",
+              "from": "Cloud9",
+              "lv": "report",
+              "note": "報導：加入 FlyQuest 補上 Zven 的缺，LCS 選手轉會期收尾（Sheep [SOURCES]，12/3），FlyQuest 未公告",
+              "src": "https://www.sheepesports.com/en/articles/sources-tactical-set-to-join-flyquest-ahead-of-the-2027-lcs/en"
+            }
+          ]
         },
         {
           "name": "LYON",
