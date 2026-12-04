@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03T19:32:00+08:00",
-  "updatedLabel": "2026/12/03 19:32（台灣時間）",
+  "updated": "2026-12-04T12:15:00+08:00",
+  "updatedLabel": "2026/12/04 12:15（台灣時間）",
   "leagues": [
     {
       "id": "LCK",
@@ -992,10 +992,11 @@
             {
               "n": "Viper",
               "r": "下",
-              "s": "expired",
-              "lv": "gcd",
-              "note": "未官宣。報導：與 KIWOOM DRX 談妥 1 年約（國民日報，GINX 轉述，11/24）",
-              "nlv": "report"
+              "s": "left",
+              "lv": "official",
+              "note": "BLG 官方微博發布告別信，Viper 離隊（12/03）。報導：與 KIWOOM DRX 談妥 1 年約（國民日報，GINX 轉述，11/24），DRX 未公告",
+              "nlv": "official",
+              "src": "https://weibo.com/5926660141/Ruhm3kQia"
             },
             {
               "n": "ON",
