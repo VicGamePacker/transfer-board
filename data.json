@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-04T12:15:00+08:00",
-  "updatedLabel": "2026/12/04 12:15（台灣時間）",
+  "updated": "2026-12-04T19:50:00+08:00",
+  "updatedLabel": "2026/12/04 19:50（台灣時間）",
   "leagues": [
     {
       "id": "LCK",
       "name": "LCK 韓國",
-      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/03 版。官宣：Sheep Esports 時間軸，讀到台灣 11/17 10:28。",
+      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/03 版。官宣：Sheep Esports 時間軸，讀到台灣 12/04 19:49。",
       "misc": [
         {
           "t": "Nuguri 正在找 2027 年回職業賽場的隊伍，已簽經紀公司。",
@@ -65,7 +65,7 @@
                 "lv": "official",
                 "srcX": "https://x.com/GenG/status/2125168045203333318"
               },
-              "note": "Gen.G 官方 X 發 Thank you Duro，宣布合作結束（11/24）。Gen.G 官方宣布 Cloud 加入"
+              "note": "Gen.G 官方 X 發 Thank you Duro，宣布合作結束（11/24）。Gen.G 官方宣布 Cloud 加入。DRX 官方公布 2027 陣容，Duro 在內（Sheep 轉述，12/04）"
             }
           ],
           "logo": "logos/gen-g.webp",
@@ -147,6 +147,11 @@
               "t": "T1 官方公告 2027 T1 Announcement：11/25（三）韓國時間晚上 7 點（台灣 18:00），在 T1 BASE CAMP 江南店舉行總教練就任介紹、特別活動、記者會，SOOP T1esports 頻道直播，記者會不直播。",
               "lv": "official",
               "src": "T1 官方公告圖"
+            },
+            {
+              "t": "二軍上路 Haetae 官方宣布與 T1 分道揚鑣，後續加入 DRX（Sheep 轉述，12/04）。",
+              "lv": "official",
+              "src": "Sheep X，12/04 17:23"
             }
           ],
           "players": [
@@ -332,7 +337,7 @@
               "r": "野",
               "s": "left",
               "lv": "official",
-              "note": "Dplus KIA 官方公告分道揚鑣，在組織效力六年（Sheep 轉述，12/03）。傳將加入 Kiwoom DRX（Sheep 引述 Inven，11/20）",
+              "note": "Dplus KIA 官方公告分道揚鑣，在組織效力六年（Sheep 轉述，12/03）。KIWOOM DRX 官方公布 2027 陣容，Lucid 在內（Sheep 轉述，12/04）",
               "next": {
                 "n": "Kanavi",
                 "lv": "official",
@@ -697,11 +702,11 @@
               "r": "中",
               "s": "left",
               "lv": "official",
-              "note": "官方公告結束合作，成為自由人（11/17）。報導：與 KIWOOM DRX 達成協議（國民日報記者尹敏燮，GINX 轉述，11/24），DRX 未公告",
+              "note": "官方公告結束合作，成為自由人（11/17）。KIWOOM DRX 官方公布 2027 陣容，Scout 在內（Sheep 轉述，12/04）",
               "next": {
                 "n": "KIWOOM DRX",
-                "lv": "report",
-                "src": "https://www.ginx.tv/en/viper-scout-lucid-drx-2027-lck"
+                "lv": "official",
+                "srcX": "https://x.com/Sheep_Esports/status/2128791816304566603"
               }
             },
             {
@@ -850,6 +855,18 @@
             {
               "t": "總教練 Joker 與教練 Naehyun 合約也到期（官方公告）。",
               "lv": "official"
+            },
+            {
+              "t": "官方：Helper 任總教練、Fury 任助理教練，兩人來自 IG，是世界賽 2026 四強教練團（Sheep 轉述，12/04）。",
+              "lv": "official",
+              "src": "Sheep X，12/04 18:12",
+              "url": "https://x.com/Sheep_Esports/status/2128794653247857093"
+            },
+            {
+              "t": "官方：Scout 與 Viper 加入 DRX 後再度同隊，兩人 2021 年在 EDward Gaming 一起拿世界冠軍（Sheep 轉述，12/04）。",
+              "lv": "official",
+              "src": "Sheep X，12/04 18:30",
+              "url": "https://x.com/Sheep_Esports/status/2128798970050744744"
             }
           ],
           "players": [
@@ -875,8 +892,8 @@
               "note": "BNK FEARX 官方宣布 Vincenzo 加入，補 Raptor 的位置（11/18）",
               "next": {
                 "n": "Lucid",
-                "lv": "report",
-                "srcX": "https://x.com/Sheep_Esports/status/2123662452436980087"
+                "lv": "official",
+                "srcX": "https://x.com/Sheep_Esports/status/2128791816304566603"
               }
             },
             {
@@ -921,33 +938,41 @@
               "n": "Lucid",
               "r": "野",
               "from": "Dplus KIA",
-              "lv": "report",
-              "note": "報導：即將加入 Kiwoom DRX，Sheep 引述 Inven，球隊未公告（Sheep X，11/20）",
-              "src": "https://x.com/Sheep_Esports/status/2123662452436980087"
+              "lv": "official",
+              "note": "DRX 官方公布 2027 陣容：Haetae、Lucid、Scout、Viper、Duro（Sheep 轉述，12/04）",
+              "src": "https://x.com/Sheep_Esports/status/2128791816304566603"
             },
             {
               "n": "Haetae",
               "r": "上",
-              "lv": "report",
-              "note": "報導：上路新秀即將加入 Kiwoom DRX 參加 2027 LCK，球隊未公告（Sheep X，11/22）",
-              "src": "https://x.com/Sheep_Esports/status/2124517963793305978",
+              "lv": "official",
+              "note": "DRX 官方公布 2027 陣容：Haetae、Lucid、Scout、Viper、Duro（Sheep 轉述，12/04）",
+              "src": "https://x.com/Sheep_Esports/status/2128791816304566603",
               "from": "T1 Esports Academy（LCK CL）"
             },
             {
               "n": "Viper",
               "r": "下",
-              "lv": "report",
-              "note": "報導：與 KIWOOM DRX 談妥 1 年約（國民日報記者尹敏燮，GINX 轉述，11/24），BLG、DRX 皆未公告",
-              "src": "https://www.ginx.tv/en/viper-scout-lucid-drx-2027-lck",
+              "lv": "official",
+              "note": "DRX 官方公布 2027 陣容：Haetae、Lucid、Scout、Viper、Duro（Sheep 轉述，12/04）",
+              "src": "https://x.com/Sheep_Esports/status/2128791816304566603",
               "from": "Bilibili Gaming"
             },
             {
               "n": "Scout",
               "r": "中",
-              "lv": "report",
-              "note": "報導：與 KIWOOM DRX 達成協議（國民日報記者尹敏燮，GINX 轉述，11/24），DRX 未公告",
-              "src": "https://www.ginx.tv/en/viper-scout-lucid-drx-2027-lck",
+              "lv": "official",
+              "note": "DRX 官方公布 2027 陣容：Haetae、Lucid、Scout、Viper、Duro（Sheep 轉述，12/04）",
+              "src": "https://x.com/Sheep_Esports/status/2128791816304566603",
               "from": "Nongshim RedForce"
+            },
+            {
+              "n": "Duro",
+              "r": "輔",
+              "from": "Gen.G",
+              "lv": "official",
+              "note": "DRX 官方公布 2027 陣容，Duro 擔任輔助（Sheep 轉述，12/04）",
+              "src": "https://x.com/Sheep_Esports/status/2128791816304566603"
             }
           ]
         }
@@ -994,9 +1019,14 @@
               "r": "下",
               "s": "left",
               "lv": "official",
-              "note": "BLG 官方微博發布告別信，Viper 離隊（12/03）。報導：與 KIWOOM DRX 談妥 1 年約（國民日報，GINX 轉述，11/24），DRX 未公告",
+              "note": "BLG 官方微博發布告別信，Viper 離隊（12/03）。KIWOOM DRX 官方公布 2027 陣容，Viper 在內（Sheep 轉述，12/04）",
               "nlv": "official",
-              "src": "https://weibo.com/5926660141/Ruhm3kQia"
+              "src": "https://weibo.com/5926660141/Ruhm3kQia",
+              "next": {
+                "n": "KIWOOM DRX",
+                "lv": "official",
+                "srcX": "https://x.com/Sheep_Esports/status/2128791816304566603"
+              }
             },
             {
               "n": "ON",
