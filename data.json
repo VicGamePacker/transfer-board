@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-05T11:26:00+08:00",
-  "updatedLabel": "2026/12/05 11:26（台灣時間）",
+  "updated": "2026-12-05T11:40:00+08:00",
+  "updatedLabel": "2026/12/05 11:40（台灣時間）",
   "leagues": [
     {
       "id": "LCK",
       "name": "LCK 韓國",
-      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/03 版。官宣：Sheep Esports 時間軸，讀到台灣 12/05 07:08。",
+      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/03 版。官宣：Sheep Esports 時間軸，讀到台灣 12/05 07:08，另讀 T1、HLE、Gen.G、Dplus KIA、BNK、NS 官方 X 到 12/05 11:34。",
       "misc": [
         {
           "t": "Nuguri 正在找 2027 年回職業賽場的隊伍，已簽經紀公司。",
@@ -95,10 +95,10 @@
               "url": "https://x.com/GenG/status/2123721307070337267"
             },
             {
-              "t": "官方：Gen.G 簽下 Duke 與 Nova 續約，2027 LCK 教練團隊敲定。Duke 在 HANJIN BRION 當了兩年教練後加入，Nova 2026 年已是教練團成員（Sheep 轉述，12/2）。",
+              "t": "官方：Gen.G 簽下 Duke 與 Nova 續約，2027 LCK 教練團隊敲定。Duke 在 HANJIN BRION 當了兩年教練後加入，Nova 2026 年已是教練團成員（Gen.G 官方 X，12/2）。",
               "lv": "official",
               "src": "Gen.G 官方（Sheep 轉述）",
-              "url": "https://x.com/Sheep_Esports/status/2128071856783573252"
+              "url": "https://x.com/GenG/status/2128067903119352101"
             }
           ],
           "joins": [
@@ -149,9 +149,10 @@
               "src": "T1 官方公告圖"
             },
             {
-              "t": "二軍上路 Haetae 官方宣布與 T1 分道揚鑣，後續加入 DRX（Sheep 轉述，12/04）。",
+              "t": "二軍上路 Haetae 離隊（T1 官方 X，12/04），後續加入 DRX（DRX 官宣，Sheep 轉述）。",
               "lv": "official",
-              "src": "Sheep X，12/04 17:23"
+              "src": "Sheep X，12/04 17:23",
+              "url": "https://x.com/T1LoL/status/2128776344041300403"
             }
           ],
           "players": [
@@ -981,7 +982,7 @@
     {
       "id": "LPL",
       "name": "LPL 中國",
-      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/12 版（LPL 多數 11/17 到期）。官宣：Sheep Esports 時間軸，讀到台灣 11/17 10:28，LPL 到此時還沒有球隊公布去留。 明年可能人選：Sheep 轉會追蹤頁在這個賽區還沒有任何人選報導，所以欄位空白。",
+      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/12 版（LPL 多數 11/17 到期）。官宣：Sheep Esports 時間軸，讀到台灣 11/17 10:28，LPL 到此時還沒有球隊公布去留。LPL 球隊官方微博讀到台灣 12/05 11:34。 明年可能人選：Sheep 轉會追蹤頁在這個賽區還沒有任何人選報導，所以欄位空白。",
       "misc": [],
       "teams": [
         {
@@ -1200,7 +1201,14 @@
               "note": "未官宣"
             }
           ],
-          "logo": "logos/ig.webp"
+          "logo": "logos/ig.webp",
+          "notes": [
+            {
+              "t": "教練 Helper 官方微博公告即日起卸任離隊（12/04）。",
+              "lv": "official",
+              "url": "https://weibo.com/2099708877/RupK3mAuP"
+            }
+          ]
         },
         {
           "name": "JD Gaming",
@@ -1611,6 +1619,14 @@
               "s": "until",
               "y": 2028,
               "lv": "gcd"
+            },
+            {
+              "n": "Leave",
+              "r": "下",
+              "s": "left",
+              "lv": "official",
+              "note": "EDG 官方微博發布人員變動公告，Leave 即日起離隊（12/04）",
+              "src": "https://weibo.com/5235726837/RuptLzblK"
             }
           ],
           "logo": "logos/edg.webp"
