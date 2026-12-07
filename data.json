@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-07T11:06:00+08:00",
-  "updatedLabel": "2026/12/07 11:06（台灣時間）",
+  "updated": "2026-12-07T22:35:00+08:00",
+  "updatedLabel": "2026/12/07 22:35（台灣時間）",
   "leagues": [
     {
       "id": "LCK",
       "name": "LCK 韓國",
-      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/03 版。官宣：Sheep Esports 時間軸，讀到台灣 12/07 05:21，另讀 T1、HLE、Gen.G、Dplus KIA、BNK、NS 官方 X 到 12/07 11:06。",
+      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/03 版。官宣：Sheep Esports 時間軸，讀到台灣 12/07 22:01，另讀 T1、HLE、Gen.G、Dplus KIA、BNK、NS 官方 X 到 12/07 22:35。",
       "misc": [
         {
           "t": "Nuguri 正在找 2027 年回職業賽場的隊伍，已簽經紀公司。",
@@ -982,7 +982,7 @@
     {
       "id": "LPL",
       "name": "LPL 中國",
-      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/12 版（LPL 多數 11/17 到期）。官宣：Sheep Esports 時間軸，讀到台灣 11/17 10:28，LPL 到此時還沒有球隊公布去留。LPL 球隊官方微博讀到台灣 12/05 11:34。 明年可能人選：Sheep 轉會追蹤頁在這個賽區還沒有任何人選報導，所以欄位空白。",
+      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/12 版（LPL 多數 11/17 到期）。官宣：Sheep Esports 時間軸，讀到台灣 11/17 10:28，LPL 到此時還沒有球隊公布去留。LPL 球隊官方微博讀到台灣 12/07 22:35。 明年可能人選：Sheep 轉會追蹤頁在這個賽區還沒有任何人選報導，所以欄位空白。",
       "misc": [],
       "teams": [
         {
@@ -1594,10 +1594,10 @@
             {
               "n": "Jiejie",
               "r": "野",
-              "s": "unknown",
+              "s": "left",
               "lv": "official",
-              "note": "EDG 8/4 官宣自 WBG 換回（Split 3 季中交易），2027 約期查無",
-              "src": "https://www.163.com/dy/article/L3GSHJKQ0549BAP0.html"
+              "note": "EDG 官方微博公告打野即日起離隊（12/05 19:00），尚無新東家",
+              "src": "https://weibo.com/5235726837/RuyUgrkvC"
             },
             {
               "n": "BuLLDog",
@@ -1647,7 +1647,7 @@
     {
       "id": "LCP",
       "name": "LCP 太平洋",
-      "dataAsOf": "約期：Riot 官方合約庫 LCP 分頁 11/2 版。最新版 LCP 分頁改列選手居留身分，不含約期，所以約期停在 11/2。官宣：Sheep Esports 時間軸，讀到台灣 11/17 11:50。 明年可能人選：Sheep 轉會追蹤頁在這個賽區還沒有任何人選報導，所以欄位空白。",
+      "dataAsOf": "約期：Riot 官方合約庫 LCP 分頁 11/2 版。最新版 LCP 分頁改列選手居留身分，不含約期，所以約期停在 11/2。官宣：Sheep Esports 時間軸，讀到台灣 12/07 22:01。 明年可能人選：Sheep 轉會追蹤頁在這個賽區還沒有任何人選報導，所以欄位空白。",
       "misc": [
         {
           "t": "Riot 宣布 LCP 2027 改制：各隊回 PCS、VCS、LJL 打聯賽，表現好的再進 LCP。",
@@ -1696,9 +1696,11 @@
             {
               "n": "Kino",
               "r": "輔",
-              "s": "left",
+              "s": "renewed",
               "lv": "official",
-              "note": "選手本人 Threads 發文：成為自由選手，尋找 2027 賽季隊伍（CFO 官方已公告合約到期）"
+              "note": "11/17 曾公告合約到期；12/07 CFO 官方宣布留用打 2027 LCP，約期未公布，至少含 2027（Sheep 轉述官方）",
+              "y": 2027,
+              "src": "https://x.com/Sheep_Esports/status/2129795963350819219"
             }
           ],
           "notes": [
@@ -1706,6 +1708,11 @@
               "t": "教練 Chawy、Wulala 的合約也到期（CFO 官方 Facebook，11/17 上午 9:00，共 5 位選手與 2 位教練）。",
               "lv": "official",
               "src": "CFO 官方 Facebook"
+            },
+            {
+              "t": "總教練 Chawy 12/07 官方宣布續約，在隊第三年（Sheep 轉述官方）。",
+              "lv": "official",
+              "url": "https://x.com/Sheep_Esports/status/2129793016755884475"
             }
           ],
           "logo": "logos/cfo.webp"
@@ -2058,7 +2065,7 @@
     {
       "id": "LEC",
       "name": "LEC 歐洲",
-      "dataAsOf": "約期：Riot 官方合約庫 EMEA 分頁 9/9 版，比較舊。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/07 05:21。口頭協議與新東家都只算報導。",
+      "dataAsOf": "約期：Riot 官方合約庫 EMEA 分頁 9/9 版，比較舊。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/07 22:01。口頭協議與新東家都只算報導。",
       "misc": [],
       "teams": [
         {
@@ -2951,7 +2958,7 @@
     {
       "id": "LCS",
       "name": "LCS 北美",
-      "dataAsOf": "約期：Riot 官方合約庫 Americas 分頁 10/27 版。官宣：Sheep Esports 時間軸，讀到台灣 12/07 05:21。加入 Shopify 的消息全是報導。",
+      "dataAsOf": "約期：Riot 官方合約庫 Americas 分頁 10/27 版。官宣：Sheep Esports 時間軸，讀到台灣 12/07 22:01。加入 Shopify 的消息全是報導。",
       "misc": [
         {
           "t": "OpTic Gaming 2027 以合作團隊身分加入 LCS，取代 Dignitas。Dignitas 保留席位所有權，期間由 Riot 管理。",
