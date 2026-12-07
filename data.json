@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-05T11:40:00+08:00",
-  "updatedLabel": "2026/12/05 11:40（台灣時間）",
+  "updated": "2026-12-07T11:06:00+08:00",
+  "updatedLabel": "2026/12/07 11:06（台灣時間）",
   "leagues": [
     {
       "id": "LCK",
       "name": "LCK 韓國",
-      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/03 版。官宣：Sheep Esports 時間軸，讀到台灣 12/05 07:08，另讀 T1、HLE、Gen.G、Dplus KIA、BNK、NS 官方 X 到 12/05 11:34。",
+      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/03 版。官宣：Sheep Esports 時間軸，讀到台灣 12/07 05:21，另讀 T1、HLE、Gen.G、Dplus KIA、BNK、NS 官方 X 到 12/07 11:06。",
       "misc": [
         {
           "t": "Nuguri 正在找 2027 年回職業賽場的隊伍，已簽經紀公司。",
@@ -2058,7 +2058,7 @@
     {
       "id": "LEC",
       "name": "LEC 歐洲",
-      "dataAsOf": "約期：Riot 官方合約庫 EMEA 分頁 9/9 版，比較舊。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 11/17 11:50。口頭協議與新東家都只算報導。",
+      "dataAsOf": "約期：Riot 官方合約庫 EMEA 分頁 9/9 版，比較舊。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/07 05:21。口頭協議與新東家都只算報導。",
       "misc": [],
       "teams": [
         {
@@ -2226,6 +2226,12 @@
               "t": "報導：Yike 傳加入 Fnatic。",
               "lv": "report",
               "src": "Sheep"
+            },
+            {
+              "t": "報導：GotoOne（前 BDS、NAVI 教練）將任 Fnatic 2027 助理教練，與總教練 Memento 合作，球隊未公告（Sheep X，12/06）。",
+              "lv": "report",
+              "src": "Sheep X",
+              "url": "https://x.com/Sheep_Esports/status/2129297447302369579"
             }
           ],
           "logo": "logos/fnc.webp"
@@ -2776,12 +2782,13 @@
               "r": "中",
               "s": "expired",
               "lv": "gcd",
-              "note": "未官宣",
+              "note": "未官宣離隊。報導：法國轉播商 OTP 宣布 nuc 將加盟 LFL 的 ZYB Esport，8/24 起暫停參賽（Sheep 轉述，12/07）",
               "next": {
                 "n": "Kamiloo",
                 "lv": "report",
                 "srcX": "https://x.com/Sheep_Esports/status/2123717937999802613"
-              }
+              },
+              "nlv": "report"
             },
             {
               "n": "Paduck",
@@ -2944,7 +2951,7 @@
     {
       "id": "LCS",
       "name": "LCS 北美",
-      "dataAsOf": "約期：Riot 官方合約庫 Americas 分頁 10/27 版。官宣：Sheep Esports 時間軸，讀到台灣 11/17 11:50。加入 Shopify 的消息全是報導。",
+      "dataAsOf": "約期：Riot 官方合約庫 Americas 分頁 10/27 版。官宣：Sheep Esports 時間軸，讀到台灣 12/07 05:21。加入 Shopify 的消息全是報導。",
       "misc": [
         {
           "t": "OpTic Gaming 2027 以合作團隊身分加入 LCS，取代 Dignitas。Dignitas 保留席位所有權，期間由 Riot 管理。",
@@ -3095,7 +3102,7 @@
               "r": "下",
               "s": "left",
               "lv": "official",
-              "note": "LCS 官方宣布 Dignitas 退出 2027 LCS，選手隨之離開（11/16）。去 Team Liquid（Riot 合約庫，Sheep [GCD]，12/2）",
+              "note": "LCS 官方宣布 Dignitas 退出 2027 LCS，選手隨之離開（11/16）。Team Liquid 官方宣布加入（Sheep 轉述，12/07）",
               "src": "https://x.com/LCSOfficial/status/2122420747524067430"
             },
             {
@@ -3589,8 +3596,8 @@
               "src": "https://www.invenglobal.com/articles/29341/yeon-joins-cloud9-with-corejj-and-frog-for-2027-lcs-season",
               "next": {
                 "n": "FBI",
-                "lv": "gcd",
-                "srcX": "https://x.com/Sheep_Esports/status/2128083667356357025"
+                "lv": "official",
+                "srcX": "https://x.com/Sheep_Esports/status/2129687581025608163"
               }
             },
             {
@@ -3613,9 +3620,9 @@
               "n": "FBI",
               "r": "下",
               "from": "Dignitas",
-              "lv": "gcd",
-              "note": "Riot 合約庫：加入 Team Liquid 打 2027 LCS，澳洲下路，第六家北美組織（Sheep [GCD]，12/2）",
-              "src": "https://x.com/Sheep_Esports/status/2128083667356357025"
+              "lv": "official",
+              "note": "Team Liquid 官方宣布加入打 2027 LCS，澳洲下路，兩度 LCS 冠軍，第六家北美組織（Sheep 轉述，12/07）",
+              "src": "https://x.com/Sheep_Esports/status/2129687581025608163"
             },
             {
               "n": "Ackerman",
@@ -4153,7 +4160,17 @@
               "y": 2027
             }
           ],
-          "logo": "logos/red.webp"
+          "logo": "logos/red.webp",
+          "joins": [
+            {
+              "n": "Wayne",
+              "r": "",
+              "from": "DK Challengers",
+              "lv": "report",
+              "note": "報導：確定加入 RED Canids 打 2027 CBLOL，球隊未公告（Sheep [SOURCES]，記者 luisshowtana，12/07）",
+              "src": "https://x.com/Sheep_Esports/status/2129637664643232205"
+            }
+          ]
         },
         {
           "name": "Vivo Keyd Stars",
