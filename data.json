@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08T10:00:00+08:00",
-  "updatedLabel": "2026/12/08 10:00（台灣時間）",
+  "updated": "2026-12-08T17:16:14+08:00",
+  "updatedLabel": "2026/12/08 17:16（台灣時間）",
   "leagues": [
     {
       "id": "LCK",
@@ -1715,7 +1715,25 @@
               "url": "https://x.com/Sheep_Esports/status/2129793016755884475"
             }
           ],
-          "logo": "logos/cfo.webp"
+          "logo": "logos/cfo.webp",
+          "joins": [
+            {
+              "n": "JunJia",
+              "r": "野",
+              "from": "JD Gaming",
+              "lv": "official",
+              "note": "CFO 官方 X 宣布重返，加入 2027 LCP（12/08）",
+              "src": "https://www.sheepesports.com/en/articles/junjia-returns-to-ctbc-flying-oyster-in-the-lcp/en"
+            },
+            {
+              "n": "Shunn",
+              "r": "下",
+              "from": "Ground Zero Gaming",
+              "lv": "official",
+              "note": "CFO 官方宣布重返，加入 2027 LCP（Sheep 轉述，12/08）",
+              "src": "https://x.com/Sheep_Esports/status/2130213322301772081"
+            }
+          ]
         },
         {
           "name": "Deep Cross Gaming",
