@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-08T17:16:14+08:00",
-  "updatedLabel": "2026/12/08 17:16（台灣時間）",
+  "updated": "2026-12-09T01:25:00+08:00",
+  "updatedLabel": "2026/12/09 01:25（台灣時間）",
   "leagues": [
     {
       "id": "LCK",
       "name": "LCK 韓國",
-      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/03 版。官宣：Sheep Esports 時間軸，讀到台灣 12/08 08:01，另讀 T1、HLE、Gen.G、Dplus KIA、BNK、NS 官方 X 到 12/08 09:50。",
+      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/03 版。官宣：Sheep Esports 時間軸，讀到台灣 12/09 00:53，另讀 T1、HLE、Gen.G、Dplus KIA、BNK、NS 官方 X 到 12/09 01:25。",
       "misc": [
         {
           "t": "Nuguri 正在找 2027 年回職業賽場的隊伍，已簽經紀公司。",
@@ -982,7 +982,7 @@
     {
       "id": "LPL",
       "name": "LPL 中國",
-      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/12 版（LPL 多數 11/17 到期）。官宣：Sheep Esports 時間軸，讀到台灣 11/17 10:28，LPL 到此時還沒有球隊公布去留。LPL 球隊官方微博讀到台灣 12/08 09:50。 明年可能人選：Sheep 轉會追蹤頁在這個賽區還沒有任何人選報導，所以欄位空白。",
+      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/12 版（LPL 多數 11/17 到期）。官宣：Sheep Esports 時間軸，讀到台灣 11/17 10:28，LPL 到此時還沒有球隊公布去留。LPL 球隊官方微博讀到台灣 12/09 01:25。 明年可能人選：Sheep 轉會追蹤頁在這個賽區還沒有任何人選報導，所以欄位空白。",
       "misc": [],
       "teams": [
         {
@@ -1357,9 +1357,10 @@
             {
               "n": "Cube",
               "r": "上",
-              "s": "until",
-              "y": 2027,
-              "lv": "gcd"
+              "s": "left",
+              "lv": "official",
+              "note": "WE 官方微博公告離隊，恢復自由人（12/08 16:30）",
+              "src": "https://weibo.com/1869429662/Rv0cYDYZt"
             },
             {
               "n": "Monki",
@@ -1371,36 +1372,40 @@
             {
               "n": "Tyrion",
               "r": "野",
-              "s": "until",
-              "y": 2028,
-              "lv": "gcd"
+              "s": "left",
+              "lv": "official",
+              "note": "WE 官方微博公告離隊，恢復自由人（12/08 18:30）",
+              "src": "https://weibo.com/1869429662/Rv0ZA0pN2"
             },
             {
               "n": "Karis",
               "r": "中",
-              "s": "expired",
-              "lv": "gcd",
-              "note": "未官宣。報導：與 NAVI 口頭協議，接 Poby 中路（Sheep [SOURCES]，11/19）",
+              "s": "left",
+              "lv": "official",
+              "note": "WE 官方微博公告離隊，恢復自由人（12/08 17:00）。報導：與 NAVI 口頭協議，接 Poby 中路（Sheep [SOURCES]，11/19）",
               "nlv": "report",
               "next": {
                 "n": "NAVI",
                 "lv": "report",
                 "src": "https://www.sheepesports.com/en/articles/sources-karis-set-to-join-navi-for-the-2027-lec-season/en"
-              }
+              },
+              "src": "https://weibo.com/1869429662/Rv0p34Hio"
             },
             {
               "n": "About",
               "r": "下",
-              "s": "until",
-              "y": 2027,
-              "lv": "gcd"
+              "s": "left",
+              "lv": "official",
+              "note": "WE 官方微博公告離隊，恢復自由人（12/08 17:30）",
+              "src": "https://weibo.com/1869429662/Rv0Be2x4B"
             },
             {
               "n": "Erha",
               "r": "輔",
-              "s": "expired",
-              "lv": "gcd",
-              "note": "未官宣"
+              "s": "left",
+              "lv": "official",
+              "note": "WE 官方微博公告離隊，恢復自由人（12/08 18:00）",
+              "src": "https://weibo.com/1869429662/Rv0Np3FBt"
             }
           ],
           "logo": "logos/we.webp"
@@ -1647,7 +1652,7 @@
     {
       "id": "LCP",
       "name": "LCP 太平洋",
-      "dataAsOf": "約期：Riot 官方合約庫 LCP 分頁 11/2 版。最新版 LCP 分頁改列選手居留身分，不含約期，所以約期停在 11/2。官宣：Sheep Esports 時間軸，讀到台灣 12/08 08:01。 明年可能人選：Sheep 轉會追蹤頁在這個賽區還沒有任何人選報導，所以欄位空白。",
+      "dataAsOf": "約期：Riot 官方合約庫 LCP 分頁 11/2 版。最新版 LCP 分頁改列選手居留身分，不含約期，所以約期停在 11/2。官宣：Sheep Esports 時間軸，讀到台灣 12/09 00:53。 明年可能人選：Sheep 轉會追蹤頁在這個賽區還沒有任何人選報導，所以欄位空白。",
       "misc": [
         {
           "t": "Riot 宣布 LCP 2027 改制：各隊回 PCS、VCS、LJL 打聯賽，表現好的再進 LCP。",
@@ -2083,7 +2088,7 @@
     {
       "id": "LEC",
       "name": "LEC 歐洲",
-      "dataAsOf": "約期：Riot 官方合約庫 EMEA 分頁 9/9 版，比較舊。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/08 08:01。口頭協議與新東家都只算報導。",
+      "dataAsOf": "約期：Riot 官方合約庫 EMEA 分頁 9/9 版，比較舊。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/09 00:53。口頭協議與新東家都只算報導。",
       "misc": [],
       "teams": [
         {
@@ -2986,7 +2991,7 @@
     {
       "id": "LCS",
       "name": "LCS 北美",
-      "dataAsOf": "約期：Riot 官方合約庫 Americas 分頁 10/27 版。官宣：Sheep Esports 時間軸，讀到台灣 12/08 08:01。加入 Shopify 的消息全是報導。",
+      "dataAsOf": "約期：Riot 官方合約庫 Americas 分頁 10/27 版。官宣：Sheep Esports 時間軸，讀到台灣 12/09 00:53。加入 Shopify 的消息全是報導。",
       "misc": [
         {
           "t": "OpTic Gaming 2027 以合作團隊身分加入 LCS，取代 Dignitas。Dignitas 保留席位所有權，期間由 Riot 管理。",
