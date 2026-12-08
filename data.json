@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-07T22:35:00+08:00",
-  "updatedLabel": "2026/12/07 22:35（台灣時間）",
+  "updated": "2026-12-08T10:00:00+08:00",
+  "updatedLabel": "2026/12/08 10:00（台灣時間）",
   "leagues": [
     {
       "id": "LCK",
       "name": "LCK 韓國",
-      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/03 版。官宣：Sheep Esports 時間軸，讀到台灣 12/07 22:01，另讀 T1、HLE、Gen.G、Dplus KIA、BNK、NS 官方 X 到 12/07 22:35。",
+      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/03 版。官宣：Sheep Esports 時間軸，讀到台灣 12/08 08:01，另讀 T1、HLE、Gen.G、Dplus KIA、BNK、NS 官方 X 到 12/08 09:50。",
       "misc": [
         {
           "t": "Nuguri 正在找 2027 年回職業賽場的隊伍，已簽經紀公司。",
@@ -982,7 +982,7 @@
     {
       "id": "LPL",
       "name": "LPL 中國",
-      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/12 版（LPL 多數 11/17 到期）。官宣：Sheep Esports 時間軸，讀到台灣 11/17 10:28，LPL 到此時還沒有球隊公布去留。LPL 球隊官方微博讀到台灣 12/07 22:35。 明年可能人選：Sheep 轉會追蹤頁在這個賽區還沒有任何人選報導，所以欄位空白。",
+      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/12 版（LPL 多數 11/17 到期）。官宣：Sheep Esports 時間軸，讀到台灣 11/17 10:28，LPL 到此時還沒有球隊公布去留。LPL 球隊官方微博讀到台灣 12/08 09:50。 明年可能人選：Sheep 轉會追蹤頁在這個賽區還沒有任何人選報導，所以欄位空白。",
       "misc": [],
       "teams": [
         {
@@ -1647,7 +1647,7 @@
     {
       "id": "LCP",
       "name": "LCP 太平洋",
-      "dataAsOf": "約期：Riot 官方合約庫 LCP 分頁 11/2 版。最新版 LCP 分頁改列選手居留身分，不含約期，所以約期停在 11/2。官宣：Sheep Esports 時間軸，讀到台灣 12/07 22:01。 明年可能人選：Sheep 轉會追蹤頁在這個賽區還沒有任何人選報導，所以欄位空白。",
+      "dataAsOf": "約期：Riot 官方合約庫 LCP 分頁 11/2 版。最新版 LCP 分頁改列選手居留身分，不含約期，所以約期停在 11/2。官宣：Sheep Esports 時間軸，讀到台灣 12/08 08:01。 明年可能人選：Sheep 轉會追蹤頁在這個賽區還沒有任何人選報導，所以欄位空白。",
       "misc": [
         {
           "t": "Riot 宣布 LCP 2027 改制：各隊回 PCS、VCS、LJL 打聯賽，表現好的再進 LCP。",
@@ -2065,7 +2065,7 @@
     {
       "id": "LEC",
       "name": "LEC 歐洲",
-      "dataAsOf": "約期：Riot 官方合約庫 EMEA 分頁 9/9 版，比較舊。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/07 22:01。口頭協議與新東家都只算報導。",
+      "dataAsOf": "約期：Riot 官方合約庫 EMEA 分頁 9/9 版，比較舊。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/08 08:01。口頭協議與新東家都只算報導。",
       "misc": [],
       "teams": [
         {
@@ -2239,6 +2239,11 @@
               "lv": "report",
               "src": "Sheep X",
               "url": "https://x.com/Sheep_Esports/status/2129297447302369579"
+            },
+            {
+              "t": "總教練 GrabbZ 12/07 官方離隊，任職兩年（Fnatic 官方 X、Sheep 12/08）。",
+              "lv": "official",
+              "url": "https://x.com/FNATIC/status/2129957804098179360"
             }
           ],
           "logo": "logos/fnc.webp"
@@ -2397,6 +2402,11 @@
               "lv": "report",
               "src": "Sheep X",
               "url": "https://x.com/Sheep_Esports/status/2124290506528301386"
+            },
+            {
+              "t": "Wadi 任總教練、Reha 任戰略教練加入 Vitality 打 2027 LEC，兩人皆前 KC（Sheep 轉述官方，12/08）。",
+              "lv": "official",
+              "url": "https://x.com/Sheep_Esports/status/2129990669833847233"
             }
           ],
           "logo": "logos/vit.webp",
@@ -2958,7 +2968,7 @@
     {
       "id": "LCS",
       "name": "LCS 北美",
-      "dataAsOf": "約期：Riot 官方合約庫 Americas 分頁 10/27 版。官宣：Sheep Esports 時間軸，讀到台灣 12/07 22:01。加入 Shopify 的消息全是報導。",
+      "dataAsOf": "約期：Riot 官方合約庫 Americas 分頁 10/27 版。官宣：Sheep Esports 時間軸，讀到台灣 12/08 08:01。加入 Shopify 的消息全是報導。",
       "misc": [
         {
           "t": "OpTic Gaming 2027 以合作團隊身分加入 LCS，取代 Dignitas。Dignitas 保留席位所有權，期間由 Riot 管理。",
@@ -2995,7 +3005,7 @@
               "r": "中",
               "s": "until",
               "lv": "gcd",
-              "y": 2027
+              "y": 2029
             },
             {
               "n": "APA",
@@ -3036,9 +3046,9 @@
           ],
           "notes": [
             {
-              "t": "報導：Sheep 公布 C9 2027 陣容為 Frog、Blaber、Loki、Yeon、CoreJJ，均未官宣（Sheep X，11/19）。",
-              "lv": "report",
-              "src": "Sheep，11/12"
+              "t": "Riot 合約庫列 C9 2027 陣容：Frog（到 2028）、Blaber（到 2028）、Loki（到 2029）、Yeon（到 2027）、CoreJJ（到 2028）（Sheep [GCD]，12/08）。",
+              "lv": "gcd",
+              "url": "https://x.com/Sheep_Esports/status/2129978602674676191"
             }
           ],
           "logo": "logos/c9.webp",
@@ -3048,7 +3058,7 @@
               "r": "上",
               "from": "KIWOOM DRX",
               "lv": "official",
-              "note": "C9 官方 X 宣布加入（Inven Global 轉述，12/1）",
+              "note": "C9 官方 X 宣布加入（Inven Global 轉述，12/1）；Riot 合約庫列約期至 2028（Sheep [GCD]，12/08）",
               "src": "https://www.invenglobal.com/articles/29341/yeon-joins-cloud9-with-corejj-and-frog-for-2027-lcs-season"
             },
             {
@@ -3056,7 +3066,7 @@
               "r": "下",
               "from": "Team Liquid",
               "lv": "official",
-              "note": "C9 官方 X 宣布加入（Inven Global 轉述，12/1）",
+              "note": "C9 官方 X 宣布加入（Inven Global 轉述，12/1）；Riot 合約庫列約期至 2027（Sheep [GCD]，12/08）",
               "src": "https://www.invenglobal.com/articles/29341/yeon-joins-cloud9-with-corejj-and-frog-for-2027-lcs-season"
             },
             {
@@ -3064,7 +3074,7 @@
               "r": "輔",
               "from": "Team Liquid",
               "lv": "official",
-              "note": "C9 官方 X 宣布加入（Inven Global 轉述，12/1）",
+              "note": "C9 官方 X 宣布加入（Inven Global 轉述，12/1）；Riot 合約庫列約期至 2028（Sheep [GCD]，12/08）",
               "src": "https://www.invenglobal.com/articles/29341/yeon-joins-cloud9-with-corejj-and-frog-for-2027-lcs-season"
             }
           ]
@@ -3135,11 +3145,12 @@
             {
               "n": "Srtty",
               "r": "上",
-              "s": "left",
+              "s": "renewed",
               "lv": "official",
-              "note": "Disguised 官方 X 一次宣布五人離隊（11/17）。報導：重簽留隊打 2027（Sheep X，11/29）",
+              "note": "11/17 曾離隊；12/08 Disguised 官方宣布留任打 2027 LCS（Sheep 轉述官方），約期未公布",
               "nlv": "report",
-              "src": "https://x.com/disguised/status/2122863529409843455"
+              "src": "https://x.com/Sheep_Esports/status/2130062348723376451",
+              "y": 2027
             },
             {
               "n": "KryRa",
@@ -3150,8 +3161,8 @@
               "nlv": "report",
               "next": {
                 "n": "Contractz",
-                "lv": "report",
-                "srcX": "https://x.com/Sheep_Esports/status/2126735836347842749"
+                "lv": "official",
+                "srcX": "https://x.com/Sheep_Esports/status/2130062348723376451"
               },
               "src": "https://x.com/disguised/status/2122863529409843455"
             },
@@ -3163,8 +3174,8 @@
               "note": "Disguised 官方 X 一次宣布五人離隊（11/17）",
               "next": {
                 "n": "PhyMini",
-                "lv": "report",
-                "srcX": "https://x.com/Sheep_Esports/status/2126735836347842749"
+                "lv": "official",
+                "srcX": "https://x.com/Sheep_Esports/status/2130062348723376451"
               },
               "src": "https://x.com/disguised/status/2122863529409843455"
             },
@@ -3176,8 +3187,8 @@
               "note": "Disguised 官方 X 一次宣布五人離隊（11/17）",
               "next": {
                 "n": "Yakkey",
-                "lv": "report",
-                "srcX": "https://x.com/Sheep_Esports/status/2126735836347842749"
+                "lv": "official",
+                "srcX": "https://x.com/Sheep_Esports/status/2130062348723376451"
               },
               "src": "https://x.com/disguised/status/2122863529409843455"
             },
@@ -3189,8 +3200,8 @@
               "note": "Disguised 官方 X 一次宣布五人離隊（11/17）",
               "next": {
                 "n": "Mixtsure",
-                "lv": "report",
-                "srcX": "https://x.com/Sheep_Esports/status/2126441206821364109"
+                "lv": "official",
+                "srcX": "https://x.com/Sheep_Esports/status/2130062348723376451"
               },
               "src": "https://x.com/disguised/status/2122863529409843455"
             }
@@ -3200,38 +3211,38 @@
             {
               "n": "Mixtsure",
               "r": "輔",
-              "lv": "report",
-              "note": "報導：將以輔助身分加入 Disguised 打 2027 LCS，首次登上一級聯賽，球隊未公告（Sheep X，11/28）",
-              "src": "https://x.com/Sheep_Esports/status/2126441206821364109"
+              "lv": "official",
+              "note": "Disguised 官方宣布加入打 2027 LCS（Sheep 轉述，12/08）",
+              "src": "https://x.com/Sheep_Esports/status/2130062348723376451"
             },
             {
               "n": "Contractz",
               "r": "野",
-              "lv": "report",
-              "note": "報導：Sheep 列入 Disguised 2027 LCS 陣容，球隊未公告（Sheep X，11/29）",
-              "src": "https://x.com/Sheep_Esports/status/2126735836347842749",
+              "lv": "official",
+              "note": "Disguised 官方宣布加入打 2027 LCS（Sheep 轉述，12/08）",
+              "src": "https://x.com/Sheep_Esports/status/2130062348723376451",
               "from": "Shopify Rebellion"
             },
             {
               "n": "PhyMini",
               "r": "中",
-              "lv": "report",
-              "note": "報導：Sheep 列入 Disguised 2027 LCS 陣容，球隊未公告（Sheep X，11/29）",
-              "src": "https://x.com/Sheep_Esports/status/2126735836347842749"
+              "lv": "official",
+              "note": "Disguised 官方宣布加入打 2027 LCS（Sheep 轉述，12/08）",
+              "src": "https://x.com/Sheep_Esports/status/2130062348723376451"
             },
             {
               "n": "Yakkey",
               "r": "下",
-              "lv": "report",
-              "note": "報導：Sheep 列入 Disguised 2027 LCS 陣容，球隊未公告（Sheep X，11/29）",
-              "src": "https://x.com/Sheep_Esports/status/2126735836347842749"
+              "lv": "official",
+              "note": "Disguised 官方宣布加入打 2027 LCS（Sheep 轉述，12/08）",
+              "src": "https://x.com/Sheep_Esports/status/2130062348723376451"
             }
           ],
           "notes": [
             {
-              "t": "報導：Sheep 列 2027 陣容 Srtty、Contractz、PhyMini、Yakkey、Mixtsure，球隊未公告。",
-              "lv": "report",
-              "url": "https://x.com/Sheep_Esports/status/2126735836347842749"
+              "t": "Disguised 官方宣布 2027 陣容：Srtty、Contractz、PhyMini、Yakkey、Mixtsure，Srtty 是唯一留任者，後三人首次打 LCS（Sheep 轉述官方，12/08）。",
+              "lv": "official",
+              "url": "https://x.com/Sheep_Esports/status/2130062348723376451"
             }
           ]
         },
@@ -3378,9 +3389,10 @@
               "n": "Isles",
               "r": "輔",
               "s": "left",
-              "lv": "report",
-              "note": "報導：加入 OpTic 補齊陣容，與 Dhokla 重聚（Sheep [SOURCES]，12/1），LYON 與 OpTic 未公告",
-              "src": "https://x.com/Sheep_Esports/status/2127900108864024771"
+              "lv": "official",
+              "note": "LYON 官方 X 道別（12/08）。報導：加入 OpTic 補齊陣容，與 Dhokla 重聚（Sheep [SOURCES]，12/1），OpTic 未公告",
+              "src": "https://x.com/LyonLATAM/status/2130017824534081837",
+              "nlv": "report"
             }
           ],
           "notes": [
