@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10T10:50:00+08:00",
-  "updatedLabel": "2026/12/10 10:50（台灣時間）",
+  "updated": "2026-12-11T19:20:00+08:00",
+  "updatedLabel": "2026/12/11 19:20（台灣時間）",
   "leagues": [
     {
       "id": "LCK",
@@ -1328,11 +1328,20 @@
               "note": "未官宣"
             },
             {
+              "n": "Weiwei",
+              "r": "野",
+              "s": "left",
+              "lv": "official",
+              "note": "LNG 官方微博發布人員變動公告，打野即日起離隊（12/11 16:00）",
+              "src": "https://weibo.com/5511584320/RvsibDwdu"
+            },
+            {
               "n": "Nia",
               "r": "中",
-              "s": "until",
-              "y": 2027,
-              "lv": "gcd"
+              "s": "left",
+              "lv": "official",
+              "note": "LNG 官方微博發布人員變動公告，中單即日起離隊（12/11 17:00）",
+              "src": "https://weibo.com/5511584320/RvsGF0Tg0"
             },
             {
               "n": "1xn",
@@ -1342,11 +1351,12 @@
               "note": "未官宣"
             },
             {
-              "n": "MISSING",
+              "n": "Ycx",
               "r": "輔",
-              "s": "expired",
-              "lv": "gcd",
-              "note": "未官宣"
+              "s": "left",
+              "lv": "official",
+              "note": "LNG 官方微博發布人員變動公告，輔助即日起離隊（12/11 18:00）",
+              "src": "https://weibo.com/5511584320/Rvt5581lz"
             }
           ],
           "logo": "logos/lng.webp"
@@ -1596,6 +1606,14 @@
             }
           ],
           "players": [
+            {
+              "n": "Zdz",
+              "r": "上",
+              "s": "left",
+              "lv": "official",
+              "note": "EDG 官方微博發布人員變動公告，上路即日起離隊（12/11 19:00）",
+              "src": "https://weibo.com/5235726837/RvttfgEPd"
+            },
             {
               "n": "Jiejie",
               "r": "野",
@@ -2231,7 +2249,7 @@
               "r": "野",
               "s": "left",
               "lv": "official",
-              "note": "官方公告結束合作，五年後離隊（Sheep 轉述，11/17）。報導：將去 Team Heretics",
+              "note": "官方公告結束合作，五年後離隊（Sheep 轉述，11/17）。Team Heretics 官方宣布加入（12/11）",
               "nlv": "official",
               "next": {
                 "n": "Yike",
@@ -2375,16 +2393,15 @@
             {
               "n": "Naak Nako",
               "r": "上",
-              "s": "until",
-              "lv": "gcd",
-              "y": 2027,
-              "note": "報導：Vitality 開價 35 萬歐元才准其他隊談。報導：傳加入 LYON（Sheep X，11/18）",
-              "nlv": "report",
+              "s": "left",
+              "lv": "official",
+              "note": "LYON 官方宣布加入（Sheep 轉述，12/11）",
               "next": {
                 "n": "Gakgos",
                 "lv": "report",
                 "srcX": "https://x.com/Sheep_Esports/status/2124270359155450334"
-              }
+              },
+              "src": "https://x.com/Sheep_Esports/status/2131087743778177152"
             },
             {
               "n": "Lyncas",
@@ -2682,11 +2699,6 @@
               "r": "野",
               "s": "left",
               "lv": "official",
-              "next": {
-                "n": "Razork",
-                "lv": "report",
-                "src": "https://www.sheepesports.com/en/articles/sources-razork-set-to-join-team-heretics-in-the-lec/en"
-              },
               "note": "Heretics 官方 X 宣布離隊（11/18）。報導：加入 Shifters",
               "src": "https://x.com/HereticsLEC/status/2123083824045371622"
             },
@@ -2731,7 +2743,17 @@
               "src": "Sheep"
             }
           ],
-          "logo": "logos/th.webp"
+          "logo": "logos/th.webp",
+          "joins": [
+            {
+              "n": "Razork",
+              "r": "野",
+              "from": "Fnatic",
+              "lv": "official",
+              "note": "Heretics 官方宣布加入打 2027 LEC，Fnatic 五年後離隊（Sheep 轉述，12/11）",
+              "src": "https://x.com/Sheep_Esports/status/2131058354315276679"
+            }
+          ]
         },
         {
           "name": "GIANTX",
@@ -3415,24 +3437,28 @@
               "n": "Inspired",
               "r": "野",
               "s": "until",
-              "lv": "gcd",
-              "y": 2027
+              "lv": "official",
+              "y": 2027,
+              "note": "LYON 官方宣布留隊打 2027 LCS（Sheep 轉述，12/11）",
+              "src": "https://x.com/Sheep_Esports/status/2131213810572591137"
             },
             {
               "n": "Saint",
               "r": "中",
               "s": "renewed",
-              "lv": "report",
-              "note": "報導：將與 LYON 續約，球隊未公告（Sheep X，記者 LEC_Wooloo、anonimotum、LCS_Eevee，11/17）",
-              "y": 2027
+              "lv": "official",
+              "note": "LYON 官方宣布續留打 2027 LCS（Sheep 轉述，12/11）",
+              "y": 2027,
+              "src": "https://x.com/Sheep_Esports/status/2131213810572591137"
             },
             {
               "n": "Berserker",
               "r": "下",
               "s": "renewed",
-              "lv": "report",
-              "note": "報導：將與 LYON 續約，球隊未公告（Sheep X，11/18）",
-              "y": 2027
+              "lv": "official",
+              "note": "LYON 官方宣布續留打 2027 LCS（Sheep 轉述，12/11）",
+              "y": 2027,
+              "src": "https://x.com/Sheep_Esports/status/2131213810572591137"
             },
             {
               "n": "Isles",
@@ -3451,10 +3477,10 @@
               "src": "Sheep"
             },
             {
-              "t": "報導：Naak Nako 即將加入 LYON，三年合約（Sheep X，記者 anonimotum、LEC_Wooloo、i_Eros_，11/18）",
-              "lv": "report",
+              "t": "Naak Nako 官方宣布加入 LYON 打 2027 LCS 上路（Sheep 轉述，12/11）",
+              "lv": "official",
               "src": "Sheep X",
-              "url": "https://x.com/Sheep_Esports/status/2122734315457105999"
+              "url": "https://x.com/Sheep_Esports/status/2131087743778177152"
             }
           ],
           "logo": "logos/lyon.webp",
@@ -3466,6 +3492,14 @@
               "lv": "report",
               "note": "報導：將加入 LYON 打 2027 LCS，從上路轉打輔助，回到他 2012 年出道時的位置，球隊未公告（Sheep X，11/28）",
               "src": "https://x.com/Sheep_Esports/status/2126633463776231713"
+            },
+            {
+              "n": "Naak Nako",
+              "r": "上",
+              "from": "Team Vitality",
+              "lv": "official",
+              "note": "LYON 官方宣布加入打 2027 LCS，土耳其上路，LEC 兩年後首次打 LCS（Sheep 轉述，12/11）",
+              "src": "https://x.com/Sheep_Esports/status/2131087743778177152"
             }
           ]
         },
@@ -3644,15 +3678,19 @@
               "n": "Josedeodo",
               "r": "野",
               "s": "until",
-              "lv": "gcd",
-              "y": 2027
+              "lv": "official",
+              "y": 2027,
+              "note": "Team Liquid 官方公布 2027 LCS 陣容（Sheep 轉述，12/11）",
+              "src": "https://x.com/Sheep_Esports/status/2131127515880001974"
             },
             {
               "n": "Quid",
               "r": "中",
               "s": "until",
-              "lv": "gcd",
-              "y": 2027
+              "lv": "official",
+              "y": 2027,
+              "note": "Team Liquid 官方公布 2027 LCS 陣容（Sheep 轉述，12/11）",
+              "src": "https://x.com/Sheep_Esports/status/2131127515880001974"
             },
             {
               "n": "Yeon",
@@ -3677,8 +3715,8 @@
               "nlv": "report",
               "next": {
                 "n": "Ackerman",
-                "lv": "gcd",
-                "srcX": "https://x.com/Sheep_Esports/status/2128086777626038555"
+                "lv": "official",
+                "srcX": "https://x.com/Sheep_Esports/status/2131127515880001974"
               }
             }
           ],
@@ -3696,9 +3734,9 @@
               "n": "Ackerman",
               "r": "輔",
               "from": "LOS",
-              "lv": "gcd",
-              "note": "Riot 合約庫：Team Liquid 2027 陣容為 Morgan、Josedeodo、Quid、FBI、Ackerman（Sheep [GCD]，12/2）",
-              "src": "https://x.com/Sheep_Esports/status/2128086777626038555"
+              "lv": "official",
+              "note": "Team Liquid 官方公布 2027 LCS 陣容，阿根廷輔助首次打 LCS，與前隊友 Josedeodo 重聚（Sheep 轉述，12/11）",
+              "src": "https://x.com/Sheep_Esports/status/2131127515880001974"
             }
           ]
         },
@@ -4003,7 +4041,7 @@
               "r": "輔",
               "s": "left",
               "lv": "official",
-              "note": "LOS 官方宣布結束合作（Sheep 轉述，11/23）。報導：將加入 Team Liquid（Sheep X）"
+              "note": "LOS 官方宣布結束合作（Sheep 轉述，11/23）。Team Liquid 官方宣布加入（12/11）"
             }
           ],
           "logo": "logos/los.webp",
