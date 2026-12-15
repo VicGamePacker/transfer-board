@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11T19:20:00+08:00",
-  "updatedLabel": "2026/12/11 19:20（台灣時間）",
+  "updated": "2026-12-15T12:05:00+08:00",
+  "updatedLabel": "2026/12/15 12:05（台灣時間）",
   "leagues": [
     {
       "id": "LCK",
@@ -1316,9 +1316,10 @@
             {
               "n": "sheer",
               "r": "上",
-              "s": "until",
-              "y": 2027,
-              "lv": "gcd"
+              "s": "left",
+              "lv": "official",
+              "note": "LNG 官方微博發布人員變動公告，上單正式離隊（12/12 14:00）",
+              "src": "https://weibo.com/5511584320/RvAVYiiVF"
             },
             {
               "n": "5t5",
@@ -1357,6 +1358,14 @@
               "lv": "official",
               "note": "LNG 官方微博發布人員變動公告，輔助即日起離隊（12/11 18:00）",
               "src": "https://weibo.com/5511584320/Rvt5581lz"
+            },
+            {
+              "n": "MISSING",
+              "r": "輔",
+              "s": "left",
+              "lv": "official",
+              "note": "LNG 官方微博發布人員變動公告，輔助正式離隊（12/12 15:00）",
+              "src": "https://weibo.com/5511584320/RvBkkf4V0"
             }
           ],
           "logo": "logos/lng.webp"
