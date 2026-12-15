@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15T12:02:00+08:00",
-  "updatedLabel": "2026/12/15 12:02（台灣時間）",
+  "updated": "2026-12-15T12:03:00+08:00",
+  "updatedLabel": "2026/12/15 12:03（台灣時間）",
   "leagues": [
     {
       "id": "LCK",
@@ -2460,8 +2460,8 @@
               "note": "官方公告離隊（11/16）。報導：將加入 Shifters（Sheep X，11/20）",
               "next": {
                 "n": "Targamas",
-                "lv": "report",
-                "srcX": "https://x.com/Sheep_Esports/status/2123425961056358704"
+                "lv": "official",
+                "srcX": "https://x.com/Sheep_Esports/status/2132522380954349867"
               },
               "nlv": "report"
             }
@@ -2521,9 +2521,9 @@
             {
               "n": "Targamas",
               "r": "輔",
-              "lv": "report",
-              "note": "Sheep 公布的 Vitality 2027 陣容，球隊未公告（Sheep X，11/22）",
-              "src": "https://x.com/Sheep_Esports/status/2124290506528301386",
+              "lv": "official",
+              "note": "Vitality 官方宣布加入打 2027 LEC，比利時輔助，離開 LEC 一年後回歸（Sheep 轉述，12/15）",
+              "src": "https://x.com/Sheep_Esports/status/2132522380954349867",
               "from": "自由球員"
             }
           ]
@@ -3498,9 +3498,9 @@
               "n": "Impact",
               "r": "輔",
               "from": "Sentinels",
-              "lv": "report",
-              "note": "報導：將加入 LYON 打 2027 LCS，從上路轉打輔助，回到他 2012 年出道時的位置，球隊未公告（Sheep X，11/28）",
-              "src": "https://x.com/Sheep_Esports/status/2126633463776231713"
+              "lv": "official",
+              "note": "LYON 官方宣布加入打 2027 LCS，從上路轉打輔助，回到他 2012 年出道時的位置（Sheep 轉述，12/15）",
+              "src": "https://x.com/Sheep_Esports/status/2132544043456278577"
             },
             {
               "n": "Naak Nako",
@@ -3520,8 +3520,8 @@
               "r": "上",
               "s": "left",
               "lv": "official",
-              "note": "Sentinels 官方 X 道別（11/24）。報導：加入 LYON 轉打輔助（Sheep X，11/28）",
-              "nlv": "report",
+              "note": "Sentinels 官方 X 道別（11/24）。LYON 官方宣布加入轉打輔助（Sheep 轉述，12/15）",
+              "nlv": "official",
               "src": "https://x.com/Sentinels_LoL/status/2125024440371327121",
               "next": {
                 "n": "Horder",
