@@ -30,7 +30,7 @@
 - Inven Global 與 Dot Esports 列為固定來源（Vic 11/18 指定）。兩家轉述球隊官方公告時，可標 `official` 並附文章連結；自己的消息與爆料標 `report`。
 
 ## 固定更新
-每天 12:00、20:00（20:00 場另產貼文素材）由排程任務 `transfer-board-update` 掃描並推上線。電腦與 Claude 桌面版要開著，沒開會在下次開啟時補跑。
+每天 12:00、20:00由排程任務 `transfer-board-update` 掃描並推上線。電腦與 Claude 桌面版要開著，沒開會在下次開啟時補跑。
 
 ## LPL 官方微博 UID（只讀，需 Vic 在 Chrome 登入 weibo.com）
 BLG 5926660141、WBG 5937903233、TES 5449734852、iG 2099708877、JDG 6174976862、AL 6198774314、LNG 5511584320、WE 1869429662、NIP 6420953344、LGD 2157471171、UP 6424306175、OMG 3165008832、EDG 5235726837。皆為藍 V 官方帳號。
@@ -49,8 +49,8 @@ BLG 5926660141、WBG 5937903233、TES 5449734852、iG 2099708877、JDG 617497686
 - LCP 各隊另看 Facebook 粉專（Vic 的 Chrome 已登入，只讀）：CTBC Flying Oyster `facebook.com/ctbc.flyingoyster`、Deep Cross Gaming `facebook.com/DeepCrossGaming`、GAM `facebook.com/GAMeSportsVN`、MVK `facebook.com/MVKEsportsLOL`、Team Secret Whales `facebook.com/TeamSecretWhales`。
 - Cool-Style 轉會整理文可信，標 `report`，對外只寫英文名 Cool-Style，不寫中文名（Vic 11/17）；文中沒列原始出處的項目，備註要寫明並待官方確認。
 
-## 每日 20:00 貼文素材
-排程 20:00 場更新完會跑 `python -I make_post.py 輸出資料夾`，比對今天 00:00 前最後一版 data.json，產出多圖（01.png 封面，之後每頁 6 筆異動）加 changes.txt，再由 V 寫 Threads 文案。圖與文案放 vault `03 GamePacker\近期\轉會看板貼文\日期\`，Vic 自己發。
+## 貼文素材（已停止自動產出）
+排程不再產 Threads 貼文素材（Vic 12/16 決定）。要手動產時可跑 `python -I make_post.py 輸出資料夾 基準commit`。
 
 ## CBLOL（Vic 11/18 加入）
 - 名單與約期：Riot 官方合約庫 Americas 分頁（gid 0），只收一軍，不收 Two-Way 與 Inactive。
