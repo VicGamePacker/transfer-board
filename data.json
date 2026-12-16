@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16T12:14:00+08:00",
-  "updatedLabel": "2026/12/16 12:14（台灣時間）",
+  "updated": "2026-12-16T20:16:00+08:00",
+  "updatedLabel": "2026/12/16 20:16（台灣時間）",
   "leagues": [
     {
       "id": "LCK",
@@ -561,8 +561,9 @@
               "n": "Peter",
               "r": "輔",
               "s": "left",
-              "lv": "report",
-              "note": "報導：離隊（Cool-Style LCK 離隊名單，文中未列原始出處，球隊官方公告待確認，11/17）"
+              "lv": "official",
+              "note": "Trace Esports 官方宣布 Peter 加入新成立的英雄聯盟分部（Sheep 轉述，12/15）",
+              "src": "https://x.com/Sheep_Esports/status/2132790769211887882"
             }
           ],
           "joins": [
@@ -2407,10 +2408,11 @@
               "note": "LYON 官方宣布加入（Sheep 轉述，12/11）",
               "next": {
                 "n": "Gakgos",
-                "lv": "report",
-                "srcX": "https://x.com/Sheep_Esports/status/2124270359155450334"
+                "lv": "official",
+                "srcX": "https://x.com/Sheep_Esports/status/2132895471157035354"
               },
-              "src": "https://x.com/Sheep_Esports/status/2131087743778177152"
+              "src": "https://x.com/Sheep_Esports/status/2131087743778177152",
+              "nlv": "official"
             },
             {
               "n": "Lyncas",
@@ -2489,9 +2491,9 @@
             {
               "n": "Gakgos",
               "r": "上",
-              "lv": "report",
-              "note": "報導：即將加入 Vitality，土耳其上路，首次打 LEC，球隊未公告（Sheep X，11/22）",
-              "src": "https://x.com/Sheep_Esports/status/2124270359155450334",
+              "lv": "official",
+              "note": "Vitality 官方宣布加入打 2027 LEC，土耳其上路，18 歲（Sheep 轉述，12/16）",
+              "src": "https://x.com/Sheep_Esports/status/2132895471157035354",
               "from": "FlyQuest"
             },
             {
@@ -3332,16 +3334,16 @@
             {
               "n": "Gakgos",
               "r": "上",
-              "s": "until",
-              "lv": "gcd",
-              "y": 2027,
+              "s": "left",
+              "lv": "official",
               "next": {
                 "n": "Zamudo",
                 "lv": "report",
                 "src": "https://www.sheepesports.com/en/articles/sources-zamudo-set-to-join-flyquest-for-lcs-2027/en",
                 "srcX": "https://x.com/Sheep_Esports/status/2122471665267527691"
               },
-              "note": "報導：即將加入 Team Vitality 打 2027 LEC（Sheep X，11/22）"
+              "note": "Vitality 官方宣布加入打 2027 LEC（Sheep 轉述，12/16）",
+              "src": "https://x.com/Sheep_Esports/status/2132895471157035354"
             },
             {
               "n": "Gryffinn",
