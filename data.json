@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17T12:14:00+08:00",
-  "updatedLabel": "2026/12/17 12:14（台灣時間）",
+  "updated": "2026-12-17T20:17:00+08:00",
+  "updatedLabel": "2026/12/17 20:17（台灣時間）",
   "leagues": [
     {
       "id": "LCK",
@@ -697,7 +697,7 @@
               "r": "野",
               "s": "left",
               "lv": "official",
-              "note": "官方公告結束合作，成為自由人（11/17）"
+              "note": "官方公告結束合作，成為自由人（11/17）。Leaguepedia 列 12/16 加入 Trace Esports（引 Trace 微博），待確認"
             },
             {
               "n": "Scout",
@@ -1120,16 +1120,18 @@
             {
               "n": "Tian",
               "r": "野",
-              "s": "expired",
-              "lv": "gcd",
-              "note": "未官宣"
+              "s": "left",
+              "lv": "official",
+              "note": "TES 官方微博公告離隊，成為自由人（12/17）",
+              "src": "https://weibo.com/5449734852/RwmthEyTB"
             },
             {
               "n": "Creme",
               "r": "中",
-              "s": "expired",
-              "lv": "gcd",
-              "note": "未官宣"
+              "s": "left",
+              "lv": "official",
+              "note": "TES 官方微博公告離隊（12/17），同日 JDG 官宣加入",
+              "src": "https://weibo.com/5449734852/RwlG74fA0"
             },
             {
               "n": "JackeyLove",
@@ -1141,9 +1143,10 @@
             {
               "n": "Zhuo",
               "r": "輔",
-              "s": "expired",
-              "lv": "gcd",
-              "note": "未官宣"
+              "s": "left",
+              "lv": "official",
+              "note": "TES 官方微博公告離隊，成為自由人（12/17）",
+              "src": "https://weibo.com/5449734852/Rwm4t3db9"
             },
             {
               "n": "ZUIAN",
@@ -1153,7 +1156,14 @@
               "lv": "gcd"
             }
           ],
-          "logo": "logos/tes.webp"
+          "logo": "logos/tes.webp",
+          "notes": [
+            {
+              "t": "主教練 Poppy 離隊（12/17，TES 官方微博）。",
+              "lv": "official",
+              "src": "https://weibo.com/5449734852/RwmF4ubb8"
+            }
+          ]
         },
         {
           "name": "Invictus Gaming",
@@ -1219,7 +1229,9 @@
               "r": "上",
               "s": "expired",
               "lv": "gcd",
-              "note": "未官宣"
+              "note": "Leaguepedia 列 JDG 官方微博公告續約（12/17），約期未公開，待確認",
+              "nlv": "report",
+              "src": "https://weibo.com/6174976862/RwlhKAdHN"
             },
             {
               "n": "JunJia",
@@ -1268,6 +1280,32 @@
               "lv": "report",
               "src": "Leaguepedia、Liquipedia"
             }
+          ],
+          "joins": [
+            {
+              "n": "Tarzan",
+              "r": "野",
+              "from": "Anyone's Legend",
+              "lv": "official",
+              "note": "JDG 官方微博宣布加入（12/17）",
+              "src": "https://weibo.com/6174976862/RwnDSF5KY"
+            },
+            {
+              "n": "Creme",
+              "r": "中",
+              "from": "Top Esports",
+              "lv": "official",
+              "note": "JDG 官方微博宣布加入（12/17）",
+              "src": "https://weibo.com/6174976862/Rwm4t26Ve"
+            },
+            {
+              "n": "YiNova",
+              "r": "上",
+              "from": "LPL 新生試煉場",
+              "lv": "official",
+              "note": "JDG 官方微博宣布加入（12/17）",
+              "src": "https://weibo.com/6174976862/RwlG6tHUi"
+            }
           ]
         },
         {
@@ -1283,9 +1321,10 @@
             {
               "n": "Tarzan",
               "r": "野",
-              "s": "until",
-              "y": 2027,
-              "lv": "gcd"
+              "s": "left",
+              "lv": "official",
+              "note": "AL 官方微博公告離隊（12/17），同日 JDG 官宣加入",
+              "src": "https://weibo.com/6198774314/RwnrHoyj4"
             },
             {
               "n": "Shanks",
@@ -1493,7 +1532,9 @@
               "r": "野",
               "s": "expired",
               "lv": "gcd",
-              "note": "未官宣"
+              "note": "Leaguepedia 列離隊成為自由人（12/17），待 LGD 官方確認",
+              "nlv": "report",
+              "src": "https://weibo.com/5035639623/Rwnfw6UvB"
             },
             {
               "n": "Tangyuan",
