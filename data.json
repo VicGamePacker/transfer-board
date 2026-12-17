@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16T20:16:00+08:00",
-  "updatedLabel": "2026/12/16 20:16（台灣時間）",
+  "updated": "2026-12-17T12:14:00+08:00",
+  "updatedLabel": "2026/12/17 12:14（台灣時間）",
   "leagues": [
     {
       "id": "LCK",
@@ -2777,9 +2777,9 @@
               "note": "官方公告離隊（11/14）",
               "next": {
                 "n": "Myrwn",
-                "lv": "report",
+                "lv": "official",
                 "src": "https://www.sheepesports.com/en/articles/sources-myrwn-set-to-join-giantx-for-2027-lec-season/en",
-                "srcX": "https://x.com/Sheep_Esports/status/2120996884336787681"
+                "srcX": "https://x.com/Sheep_Esports/status/2133276130341720519"
               }
             },
             {
@@ -2790,9 +2790,9 @@
               "note": "官方公告離隊（11/13）",
               "next": {
                 "n": "Thayger",
-                "lv": "report",
+                "lv": "official",
                 "src": "https://www.sheepesports.com/en/articles/sources-thayger-reaches-verbal-agreement-with-giantx-for-lec-2027/en",
-                "srcX": "https://x.com/Sheep_Esports/status/2118819432008946031"
+                "srcX": "https://x.com/Sheep_Esports/status/2133276130341720519"
               }
             },
             {
@@ -2803,8 +2803,9 @@
               "note": "官方公告離隊（11/12）",
               "next": {
                 "n": "Feisty",
-                "lv": "report",
-                "src": "https://www.sheepesports.com/en/articles/sources-feisty-reaches-verbal-agreement-with-giantx/en"
+                "lv": "official",
+                "src": "https://www.sheepesports.com/en/articles/sources-feisty-reaches-verbal-agreement-with-giantx/en",
+                "srcX": "https://x.com/Sheep_Esports/status/2133276130341720519"
               }
             },
             {
@@ -2815,9 +2816,9 @@
               "note": "官方公告離隊（11/14）",
               "next": {
                 "n": "Harpoon",
-                "lv": "report",
+                "lv": "official",
                 "src": "https://www.sheepesports.com/en/articles/sources-harpoon-set-to-join-giantx-for-lec-2027/en",
-                "srcX": "https://x.com/Sheep_Esports/status/2121357173943157030"
+                "srcX": "https://x.com/Sheep_Esports/status/2133276130341720519"
               }
             },
             {
@@ -2828,8 +2829,9 @@
               "note": "官方公告離隊（11/13）",
               "next": {
                 "n": "Piero",
-                "lv": "report",
-                "src": "https://www.sheepesports.com/en/articles/sources-piero-set-to-join-giantx-for-the-lec-2027-season/en"
+                "lv": "official",
+                "src": "https://www.sheepesports.com/en/articles/sources-piero-set-to-join-giantx-for-the-lec-2027-season/en",
+                "srcX": "https://x.com/Sheep_Esports/status/2133276130341720519"
               }
             }
           ],
@@ -2843,9 +2845,32 @@
               "t": "官方 X 宣布 Guilhoto 續留 GIANTX 再一個賽季，第三年（11/18）。",
               "lv": "official",
               "src": "GIANTX 官方 X"
+            },
+            {
+              "t": "官方宣布 2027 LEC 完整名單：Myrwn、Thayger、Feisty、HARPOON、Piero（12/17，Sheep 轉述）。",
+              "lv": "official",
+              "src": "Sheep X，12/17"
             }
           ],
-          "logo": "logos/gx.webp"
+          "logo": "logos/gx.webp",
+          "joins": [
+            {
+              "n": "Myrwn",
+              "r": "上",
+              "from": "Movistar KOI",
+              "lv": "official",
+              "note": "GIANTX 官宣 2027 名單（Sheep 轉述，12/17）",
+              "src": "https://x.com/Sheep_Esports/status/2133276130341720519"
+            },
+            {
+              "n": "Feisty",
+              "r": "中",
+              "from": "LØS",
+              "lv": "official",
+              "note": "GIANTX 官宣 2027 名單（Sheep 轉述，12/17）",
+              "src": "https://x.com/Sheep_Esports/status/2133276130341720519"
+            }
+          ]
         },
         {
           "name": "Shifters",
