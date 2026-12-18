@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18T12:15:00+08:00",
-  "updatedLabel": "2026/12/18 12:15（台灣時間）",
+  "updated": "2026-12-18T20:14:00+08:00",
+  "updatedLabel": "2026/12/18 20:14（台灣時間）",
   "leagues": [
     {
       "id": "LCK",
@@ -1062,9 +1062,11 @@
             {
               "n": "Xiaohu",
               "r": "中",
-              "s": "expired",
-              "lv": "gcd",
-              "note": "未官宣"
+              "s": "renewed",
+              "lv": "official",
+              "note": "Sheep 轉述 WBG 官宣續約（12/18）",
+              "y": 2027,
+              "src": "https://x.com/Sheep_Esports/status/2133867838721167460"
             },
             {
               "n": "Elk",
@@ -1163,6 +1165,40 @@
               "lv": "official",
               "src": "https://weibo.com/5449734852/RwmF4ubb8"
             }
+          ],
+          "joins": [
+            {
+              "n": "Junhao",
+              "r": "野",
+              "from": "ThunderTalk Gaming",
+              "lv": "official",
+              "note": "TOP 官宣加入，Sheep 轉述（12/18）",
+              "src": "https://x.com/Sheep_Esports/status/2133838933196677512"
+            },
+            {
+              "n": "HongQ",
+              "r": "中",
+              "from": "JD Gaming",
+              "lv": "official",
+              "note": "TOP 官宣加入，Sheep 轉述（12/18）",
+              "src": "https://x.com/Sheep_Esports/status/2133834654277058570"
+            },
+            {
+              "n": "JiaQi",
+              "r": "下",
+              "from": "Invictus Gaming",
+              "lv": "official",
+              "note": "TOP 官宣 2027 名單含 JiaQi，Sheep 稱留任（12/18）",
+              "src": "https://x.com/Sheep_Esports/status/2133834654277058570"
+            },
+            {
+              "n": "fengyue",
+              "r": "輔",
+              "from": "Ninjas in Pyjamas",
+              "lv": "official",
+              "note": "TOP 官宣留任回歸，租借 NIP 四個月後返隊，Sheep 轉述（12/18）",
+              "src": "https://x.com/Sheep_Esports/status/2133838933196677512"
+            }
           ]
         },
         {
@@ -1171,16 +1207,20 @@
             {
               "n": "TheShy",
               "r": "上",
-              "s": "expired",
-              "lv": "gcd",
-              "note": "未官宣"
+              "s": "renewed",
+              "lv": "official",
+              "note": "Sheep 轉述 iG 官宣續約（12/18）",
+              "y": 2027,
+              "src": "https://x.com/Sheep_Esports/status/2133842474325991469"
             },
             {
               "n": "Wei",
               "r": "野",
-              "s": "expired",
-              "lv": "gcd",
-              "note": "未官宣"
+              "s": "renewed",
+              "lv": "official",
+              "note": "Sheep 轉述 iG 官宣續約（12/18）",
+              "y": 2027,
+              "src": "https://x.com/Sheep_Esports/status/2133842474325991469"
             },
             {
               "n": "Rookie",
@@ -1200,16 +1240,19 @@
             {
               "n": "JiaQi",
               "r": "下",
-              "s": "expired",
-              "lv": "gcd",
-              "note": "未官宣"
+              "s": "left",
+              "lv": "official",
+              "note": "Sheep 轉述 TOP 官宣 2027 名單含 JiaQi（12/18，Sheep 稱留任，iG 未見公告）",
+              "src": "https://x.com/Sheep_Esports/status/2133834654277058570"
             },
             {
               "n": "Meiko",
               "r": "輔",
-              "s": "expired",
-              "lv": "gcd",
-              "note": "未官宣"
+              "s": "renewed",
+              "lv": "official",
+              "note": "Sheep 轉述 iG 官宣續約（12/18）",
+              "y": 2027,
+              "src": "https://x.com/Sheep_Esports/status/2133845755802915123"
             }
           ],
           "logo": "logos/ig.webp",
