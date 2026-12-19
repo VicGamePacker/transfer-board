@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19T12:14:00+08:00",
-  "updatedLabel": "2026/12/19 12:14（台灣時間）",
+  "updated": "2026-12-19T20:14:00+08:00",
+  "updatedLabel": "2026/12/19 20:14（台灣時間）",
   "leagues": [
     {
       "id": "LCK",
@@ -697,7 +697,8 @@
               "r": "野",
               "s": "left",
               "lv": "official",
-              "note": "官方公告結束合作，成為自由人（11/17）。Leaguepedia 列 12/16 加入 Trace Esports（引 Trace 微博），待確認"
+              "note": "官方公告結束合作（11/17）。Trace Esports 官宣 2027 名單含 Sponge，Sheep 轉述（12/19）",
+              "src": "https://x.com/Sheep_Esports/status/2134229184146759685"
             },
             {
               "n": "Scout",
@@ -1262,6 +1263,24 @@
               "lv": "official",
               "url": "https://weibo.com/2099708877/RupK3mAuP"
             }
+          ],
+          "joins": [
+            {
+              "n": "Zika",
+              "r": "上",
+              "from": "Weibo Gaming",
+              "lv": "official",
+              "note": "iG 官宣 2027 名單，Sheep 轉述（12/19）",
+              "src": "https://x.com/Sheep_Esports/status/2134212145428504995"
+            },
+            {
+              "n": "Elk",
+              "r": "下",
+              "from": "Weibo Gaming",
+              "lv": "official",
+              "note": "iG 官宣 2027 名單，Sheep 轉述（12/19）",
+              "src": "https://x.com/Sheep_Esports/status/2134212145428504995"
+            }
           ]
         },
         {
@@ -1677,9 +1696,10 @@
             {
               "n": "Starry",
               "r": "下",
-              "s": "expired",
-              "lv": "gcd",
-              "note": "未官宣"
+              "s": "left",
+              "lv": "official",
+              "note": "Trace Esports 官宣 2027 名單含 Starry，Sheep 轉述（12/19）",
+              "src": "https://x.com/Sheep_Esports/status/2134229184146759685"
             },
             {
               "n": "Dorian",
