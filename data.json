@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T12:16:00+08:00",
-  "updatedLabel": "2026/12/20 12:16（台灣時間）",
+  "updated": "2026-12-20T20:15:00+08:00",
+  "updatedLabel": "2026/12/20 20:15（台灣時間）",
   "leagues": [
     {
       "id": "LCK",
@@ -1108,6 +1108,24 @@
               "lv": "official",
               "url": "https://www.sina.cn/media/5937903233"
             }
+          ],
+          "joins": [
+            {
+              "n": "GALA",
+              "r": "下",
+              "from": "JD Gaming",
+              "lv": "official",
+              "note": "WBG 官方微博公告加入（12/19）",
+              "src": "https://weibo.com/5937903233/RwEVxfrWZ"
+            },
+            {
+              "n": "Ming",
+              "r": "輔",
+              "from": "自由人",
+              "lv": "official",
+              "note": "WBG 官方微博公告加入，重返賽場（12/20）",
+              "src": "https://weibo.com/5937903233/RwOmghqPL"
+            }
           ]
         },
         {
@@ -1324,7 +1342,7 @@
               "r": "下",
               "s": "left",
               "lv": "official",
-              "note": "JDG 公告離隊（11/27），新浪新聞轉載。傳加入 WBG（陸媒爆料，未見 WBG 官方）",
+              "note": "JDG 公告離隊（11/27），新浪新聞轉載。WBG 官方微博公告加入（12/19）",
               "src": "https://www.sina.cn/news/detail/5369938446652388.html"
             },
             {
