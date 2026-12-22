@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-21T20:16:00+08:00",
-  "updatedLabel": "2026/12/21 20:16（台灣時間）",
+  "updatedLabel": "2026/12/22 22:43（台灣時間）",
   "leagues": [
     {
       "id": "LCK",
@@ -991,12 +991,34 @@
           "name": "Bilibili Gaming",
           "notes": [
             {
-              "t": "Sheep 選手頁寫 Viper 到 2027，以官方合約庫為準，BLG 尚未確認。",
-              "lv": "gcd"
-            },
-            {
               "t": "替補上單 Wenbo 與 BLG 分道揚鑣（Sheep 轉述官方，12/21）",
               "lv": "official"
+            }
+          ],
+          "joins": [
+            {
+              "n": "Diable",
+              "r": "下",
+              "from": "Nongshim RedForce",
+              "lv": "official",
+              "note": "BLG 宣布加入（IT之家，12/22）。約期兩說：IT之家寫三年，Sheep 與 11 月韓媒爆料寫一年",
+              "src": "https://www.ithome.com/1/045/941.htm"
+            },
+            {
+              "n": "Keshi",
+              "r": "上",
+              "from": "ThunderTalk Gaming",
+              "lv": "official",
+              "note": "BLG 宣布加入（IT之家，12/22）",
+              "src": "https://www.ithome.com/1/045/941.htm"
+            },
+            {
+              "n": "Sanling",
+              "r": "中",
+              "from": "BLG.J（二隊）",
+              "lv": "official",
+              "note": "BLG 宣布加入（IT之家，12/22）",
+              "src": "https://www.ithome.com/1/045/941.htm"
             }
           ],
           "players": [
