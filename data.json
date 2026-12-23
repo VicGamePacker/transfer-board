@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-23T12:28:00+08:00",
-  "updatedLabel": "2026/12/23 12:28（台灣時間）",
+  "updated": "2026-12-23T20:25:00+08:00",
+  "updatedLabel": "2026/12/23 20:25（台灣時間）",
   "leagues": [
     {
       "id": "LCK",
       "name": "LCK 韓國",
-      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/03 版。官宣：Sheep Esports 時間軸，讀到台灣 12/23 12:25，另讀 T1、HLE、Gen.G、Dplus KIA、BNK、NS 官方 X 到 12/10 10:50。",
+      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/03 版。官宣：Sheep Esports 時間軸，讀到台灣 12/23 20:25，另讀 T1、HLE、Gen.G、Dplus KIA、BNK、NS 官方 X 到 12/10 10:50。",
       "misc": [
         {
           "t": "Nuguri 正在找 2027 年回職業賽場的隊伍，已簽經紀公司。",
@@ -992,7 +992,7 @@
     {
       "id": "LPL",
       "name": "LPL 中國",
-      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/12 版（LPL 多數 11/17 到期）。官宣：LPL 球隊官方微博與 Sheep Esports 時間軸，讀到台灣 12/23 12:25。",
+      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/12 版（LPL 多數 11/17 到期）。官宣：LPL 球隊官方微博與 Sheep Esports 時間軸，讀到台灣 12/23 20:25。",
       "misc": [],
       "teams": [
         {
@@ -1781,6 +1781,11 @@
           "logo": "logos/nip.webp",
           "notes": [
             {
+              "t": "NIP 官方公告：經 LPL 聯盟同意，暫停參加 2027 年 LPL 賽事（12/23）。",
+              "lv": "official",
+              "url": "https://weibo.com/6420953344/RxhqaaiMy"
+            },
+            {
               "t": "NIP 官方告別 2026 Split 3 陣容與總教練 maizijian（Sheep 官方轉發，11/30）。",
               "lv": "official",
               "url": "https://x.com/Sheep_Esports/status/2127327644979249208"
@@ -1949,6 +1954,11 @@
           "name": "Oh My God",
           "notes": [
             {
+              "t": "OMG 官方公告：英雄聯盟分部已向聯盟申請暫停參賽（12/23）。",
+              "lv": "official",
+              "url": "https://weibo.com/3165008832/RxgoonDPs"
+            },
+            {
               "t": "合約庫把多數選手的到期日寫成 11/15，其中 Starry 是 11/17。",
               "lv": "gcd"
             }
@@ -2110,7 +2120,7 @@
     {
       "id": "LCP",
       "name": "LCP 太平洋",
-      "dataAsOf": "約期：Riot 官方合約庫 LCP 分頁 11/2 版。最新版 LCP 分頁改列選手居留身分，不含約期，所以約期停在 11/2。官宣：Sheep Esports 時間軸，讀到台灣 12/23 12:25。 明年可能人選：Sheep 轉會追蹤頁在這個賽區還沒有任何人選報導，所以欄位空白。 CFO 與 DCG 官方 Facebook 讀到 12/10 10:50。",
+      "dataAsOf": "約期：Riot 官方合約庫 LCP 分頁 11/2 版。最新版 LCP 分頁改列選手居留身分，不含約期，所以約期停在 11/2。官宣：Sheep Esports 時間軸，讀到台灣 12/23 20:25。 明年可能人選：Sheep 轉會追蹤頁在這個賽區還沒有任何人選報導，所以欄位空白。 CFO 與 DCG 官方 Facebook 讀到 12/10 10:50。",
       "misc": [
         {
           "t": "Riot 宣布 LCP 2027 改制：各隊回 PCS、VCS、LJL 打聯賽，表現好的再進 LCP。",
@@ -2435,9 +2445,11 @@
             {
               "n": "Chika",
               "r": "中",
-              "s": "until",
-              "lv": "gcd",
-              "y": 2027
+              "s": "renewed",
+              "lv": "official",
+              "y": 2028,
+              "note": "MVK 官方 Facebook 公告續約到 2028 球季結束（11/30）",
+              "src": "https://www.facebook.com/MVKEsportsLOL/posts/pfbid038EiD45PdkTvp6jkmkYjtu1TsvPhM7U97GXoo9pZe8RwMwocg9or1oFQXYwzedNfrl"
             },
             {
               "n": "Harky",
@@ -2451,7 +2463,10 @@
               "r": "輔",
               "s": "until",
               "lv": "gcd",
-              "y": 2027
+              "y": 2027,
+              "note": "MVK 官方公告 2027 Split 1 暫時休賽（個人因素，MVK Facebook，12/23）",
+              "nlv": "official",
+              "src": "https://www.facebook.com/MVKEsportsLOL"
             }
           ],
           "logo": "logos/mvk.webp"
@@ -2617,7 +2632,7 @@
     {
       "id": "LEC",
       "name": "LEC 歐洲",
-      "dataAsOf": "約期：Riot 官方合約庫 EMEA 分頁 9/9 版，比較舊。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/23 12:25。口頭協議與新東家都只算報導。",
+      "dataAsOf": "約期：Riot 官方合約庫 EMEA 分頁 9/9 版，比較舊。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/23 20:25。口頭協議與新東家都只算報導。",
       "misc": [],
       "teams": [
         {
@@ -3630,7 +3645,7 @@
     {
       "id": "LCS",
       "name": "LCS 北美",
-      "dataAsOf": "約期：Riot 官方合約庫 Americas 分頁 10/27 版。官宣：Sheep Esports 時間軸，讀到台灣 12/23 12:25。",
+      "dataAsOf": "約期：Riot 官方合約庫 Americas 分頁 10/27 版。官宣：Sheep Esports 時間軸，讀到台灣 12/23 20:25。",
       "misc": [
         {
           "t": "OpTic Gaming 2027 以合作團隊身分加入 LCS，取代 Dignitas。Dignitas 保留席位所有權，期間由 Riot 管理。",
