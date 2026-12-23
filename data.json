@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-21T20:16:00+08:00",
-  "updatedLabel": "2026/12/22 22:43（台灣時間）",
+  "updated": "2026-12-23T12:28:00+08:00",
+  "updatedLabel": "2026/12/23 12:28（台灣時間）",
   "leagues": [
     {
       "id": "LCK",
       "name": "LCK 韓國",
-      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/03 版。官宣：Sheep Esports 時間軸，讀到台灣 12/10 10:50，另讀 T1、HLE、Gen.G、Dplus KIA、BNK、NS 官方 X 到 12/10 10:50。",
+      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/03 版。官宣：Sheep Esports 時間軸，讀到台灣 12/23 12:25，另讀 T1、HLE、Gen.G、Dplus KIA、BNK、NS 官方 X 到 12/10 10:50。",
       "misc": [
         {
           "t": "Nuguri 正在找 2027 年回職業賽場的隊伍，已簽經紀公司。",
@@ -381,6 +381,12 @@
               "t": "二軍 DK Challengers 官方公告 Loopy、Garden、Wayne 離隊（他們剛在亞洲大師賽 2026 決賽 3 比 1 贏 T1 學院）。",
               "lv": "official",
               "src": "Sheep X，11/17 12:15"
+            },
+            {
+              "t": "LCK 確認 DK 營運公司拖欠選手與教練薪資，將由聯盟主導出售參賽席位，暫不立即終止參賽協議（12/22）。",
+              "lv": "official",
+              "src": "LCK 官方（Sheep 轉述）",
+              "url": "https://x.com/Sheep_Esports/status/2135294821119951312"
             }
           ],
           "joins": [
@@ -717,12 +723,13 @@
               "r": "下",
               "s": "left",
               "lv": "official",
-              "note": "官方公告結束合作，成為自由人（11/17）",
+              "note": "官方公告結束合作，成為自由人（11/17）。BLG 官方微博公告加入（12/22）",
               "next": {
                 "n": "Deft",
                 "lv": "official",
                 "src": "https://www.sheepesports.com/en/articles/sources-deft-set-to-join-nongshim-redforce-for-lck-2027/en"
-              }
+              },
+              "nlv": "official"
             },
             {
               "n": "Lehends",
@@ -768,12 +775,13 @@
               "r": "上",
               "s": "left",
               "lv": "official",
-              "note": "官方公告結束合作，上路由 Thanatos 接替（BNK FEARX 官方 X，11/25）",
+              "note": "官方公告結束合作，上路由 Thanatos 接替（BNK FEARX 官方 X，11/25）。Shopify Rebellion 官方 X 公布 2027 陣容列入（12/2）",
               "next": {
                 "n": "Thanatos",
                 "lv": "official",
                 "src": "https://x.com/BNKFEARXLoL/status/2125499742805266442"
-              }
+              },
+              "nlv": "official"
             },
             {
               "n": "Raptor",
@@ -984,7 +992,7 @@
     {
       "id": "LPL",
       "name": "LPL 中國",
-      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/12 版（LPL 多數 11/17 到期）。官宣：Sheep Esports 時間軸，讀到台灣 11/17 10:28，LPL 到此時還沒有球隊公布去留。LPL 球隊官方微博讀到台灣 12/10 10:50。 明年可能人選：Sheep 轉會追蹤頁在這個賽區還沒有任何人選報導，所以欄位空白。",
+      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/12 版（LPL 多數 11/17 到期）。官宣：LPL 球隊官方微博與 Sheep Esports 時間軸，讀到台灣 12/23 12:25。",
       "misc": [],
       "teams": [
         {
@@ -993,6 +1001,12 @@
             {
               "t": "替補上單 Wenbo 與 BLG 分道揚鑣（Sheep 轉述官方，12/21）",
               "lv": "official"
+            },
+            {
+              "t": "總教練 Daeny 與 BLG 續約兩年（Sheep 轉述官方，12/22）。",
+              "lv": "official",
+              "src": "Sheep X",
+              "url": "https://x.com/Sheep_Esports/status/2135357759335833751"
             }
           ],
           "joins": [
@@ -1001,24 +1015,32 @@
               "r": "下",
               "from": "Nongshim RedForce",
               "lv": "official",
-              "note": "BLG 宣布加入（IT之家，12/22）。約期兩說：IT之家寫三年，Sheep 與 11 月韓媒爆料寫一年",
-              "src": "https://www.ithome.com/1/045/941.htm"
+              "note": "BLG 官方微博公告加入（12/22）。約期兩說：IT之家寫三年，11 月韓媒爆料寫一年",
+              "src": "https://weibo.com/5926660141/Rx9DK3EE5"
             },
             {
               "n": "Keshi",
               "r": "上",
               "from": "ThunderTalk Gaming",
               "lv": "official",
-              "note": "BLG 宣布加入（IT之家，12/22）",
-              "src": "https://www.ithome.com/1/045/941.htm"
+              "note": "BLG 官方微博公告加入（12/22）",
+              "src": "https://weibo.com/5926660141/Rx9xGh8zW"
             },
             {
               "n": "Sanling",
               "r": "中",
               "from": "BLG.J（二隊）",
               "lv": "official",
-              "note": "BLG 宣布加入（IT之家，12/22）",
-              "src": "https://www.ithome.com/1/045/941.htm"
+              "note": "BLG 官方微博公告加入（12/22）",
+              "src": "https://weibo.com/5926660141/Rx9qFE9TI"
+            },
+            {
+              "n": "lingyo",
+              "r": "中",
+              "from": "LGD 青訓",
+              "lv": "official",
+              "note": "BLG 官方微博公告加入，選秀大會選入的新秀（12/22）",
+              "src": "https://weibo.com/5926660141/Rx8MncOJI"
             }
           ],
           "players": [
@@ -1108,8 +1130,9 @@
               "r": "輔",
               "s": "left",
               "lv": "official",
-              "note": "WBG 官方微博公告輔助離隊（11/27）",
-              "src": "https://www.sina.cn/media/5937903233"
+              "note": "WBG 官方微博公告輔助離隊（11/27）。UP 官方微博公告回歸（12/22）",
+              "src": "https://www.sina.cn/media/5937903233",
+              "nlv": "official"
             },
             {
               "n": "Hang",
@@ -1133,6 +1156,12 @@
               "t": "WBG 官方微博 11/27 公告 Zika、Elk、Jwei、Xiaohao、Moham 五名選手，以及教練 Clearlove、Shine、Tselin 離隊。Jiejie 已於 8/4 由 EDG 官宣換回 EDG。",
               "lv": "official",
               "url": "https://www.sina.cn/media/5937903233"
+            },
+            {
+              "t": "WBG 官方微博公布 2027 大名單：HOYA、Guwon、Xiaohu、GALA、Ming，替補 Later，總教練 Joker（12/22）。",
+              "lv": "official",
+              "src": "WBG 官方微博",
+              "url": "https://weibo.com/5937903233/Rx9uMofkU"
             }
           ],
           "joins": [
@@ -1151,6 +1180,30 @@
               "lv": "official",
               "note": "WBG 官方微博公告加入，重返賽場（12/20）",
               "src": "https://weibo.com/5937903233/RwOmghqPL"
+            },
+            {
+              "n": "HOYA",
+              "r": "上",
+              "from": "Ninjas in Pyjamas",
+              "lv": "official",
+              "note": "WBG 官方微博公告加入（12/22）",
+              "src": "https://weibo.com/5937903233/Rx9iPgqiq"
+            },
+            {
+              "n": "Guwon",
+              "r": "野",
+              "from": "Ninjas in Pyjamas",
+              "lv": "official",
+              "note": "WBG 官方微博公告加入（12/22）",
+              "src": "https://weibo.com/5937903233/Rx9aIhrt2"
+            },
+            {
+              "n": "Later",
+              "r": "下",
+              "from": "LPL 新生試煉場",
+              "lv": "official",
+              "note": "WBG 官方微博公告加入（12/19），2027 名單列為替補",
+              "src": "https://weibo.com/5937903233/RwFjWtlge"
             }
           ]
         },
@@ -1169,8 +1222,9 @@
               "r": "野",
               "s": "left",
               "lv": "official",
-              "note": "TES 官方微博公告離隊，成為自由人（12/17）",
-              "src": "https://weibo.com/5449734852/RwmthEyTB"
+              "note": "TES 官方微博公告離隊，成為自由人（12/17）。AL 官方微博公告加入（12/23）",
+              "src": "https://weibo.com/5449734852/RwmthEyTB",
+              "nlv": "official"
             },
             {
               "n": "Creme",
@@ -1243,6 +1297,14 @@
               "lv": "official",
               "note": "TOP 官宣留任回歸，租借 NIP 四個月後返隊，Sheep 轉述（12/18）",
               "src": "https://x.com/Sheep_Esports/status/2133838933196677512"
+            },
+            {
+              "n": "XBY",
+              "r": "野",
+              "from": "LPL 新生試煉場",
+              "lv": "official",
+              "note": "TES 官方微博公告加入（12/18），2027 名單列為替補",
+              "src": "https://weibo.com/5449734852/RwwG338NU"
             }
           ]
         },
@@ -1287,8 +1349,8 @@
               "r": "下",
               "s": "left",
               "lv": "official",
-              "note": "Sheep 轉述 TOP 官宣 2027 名單含 JiaQi（12/18，Sheep 稱留任，iG 未見公告）",
-              "src": "https://x.com/Sheep_Esports/status/2133834654277058570"
+              "note": "iG 官方微博公告離隊（12/18），同日 TES 官宣加入",
+              "src": "https://weibo.com/2099708877/RwuIfmSjg"
             },
             {
               "n": "Meiko",
@@ -1324,6 +1386,14 @@
               "lv": "official",
               "note": "iG 官宣 2027 名單，Sheep 轉述（12/19）",
               "src": "https://x.com/Sheep_Esports/status/2134212145428504995"
+            },
+            {
+              "n": "chesterbb",
+              "r": "下",
+              "from": "職業青訓營",
+              "lv": "official",
+              "note": "iG 官方微博公告加入（12/19）",
+              "src": "https://weibo.com/2099708877/RwEVrECpB"
             }
           ]
         },
@@ -1333,11 +1403,11 @@
             {
               "n": "Xiaoxu",
               "r": "上",
-              "s": "expired",
-              "lv": "gcd",
-              "note": "Leaguepedia 列 JDG 官方微博公告續約（12/17），約期未公開，待確認",
-              "nlv": "report",
-              "src": "https://weibo.com/6174976862/RwlhKAdHN"
+              "s": "renewed",
+              "lv": "official",
+              "note": "JDG 官方微博公告續約，2027 賽季續留（12/17）",
+              "src": "https://weibo.com/6174976862/RwlhKAdHN",
+              "y": 2027
             },
             {
               "n": "JunJia",
@@ -1351,9 +1421,9 @@
               "n": "xiaofang",
               "r": "野",
               "s": "left",
-              "lv": "report",
-              "note": "報導：JDG 11/27 公告離隊（在隊約 108 天），Leaguepedia 與 Liquipedia 也列 11/27 離隊。未見其他主流來源轉述公告原文",
-              "src": "https://liquipedia.net/leagueoflegends/JD_Gaming"
+              "lv": "official",
+              "note": "JDG 11/27 公告離隊。LNG 官方微博公告回歸（12/22）",
+              "src": "https://weibo.com/5511584320/Rx7BrlaTi"
             },
             {
               "n": "HongQ",
@@ -1411,6 +1481,14 @@
               "lv": "official",
               "note": "JDG 官方微博宣布加入（12/17）",
               "src": "https://weibo.com/6174976862/RwlG6tHUi"
+            },
+            {
+              "n": "About",
+              "r": "下",
+              "from": "Team WE",
+              "lv": "official",
+              "note": "JDG 官方微博公告加入（12/23）",
+              "src": "https://weibo.com/6174976862/Rxf4aCdYg"
             }
           ]
         },
@@ -1435,9 +1513,11 @@
             {
               "n": "Shanks",
               "r": "中",
-              "s": "expired",
-              "lv": "gcd",
-              "note": "未官宣"
+              "s": "renewed",
+              "lv": "official",
+              "note": "AL 官方微博公告續留打 2027（12/22）",
+              "y": 2027,
+              "src": "https://weibo.com/6198774314/Rx9iPgqCC"
             },
             {
               "n": "Hope",
@@ -1454,7 +1534,24 @@
               "lv": "gcd"
             }
           ],
-          "logo": "logos/al.webp"
+          "logo": "logos/al.webp",
+          "joins": [
+            {
+              "n": "Tian",
+              "r": "野",
+              "from": "Top Esports",
+              "lv": "official",
+              "note": "AL 官方微博公告加入（12/23）",
+              "src": "https://weibo.com/6198774314/RxfEO0VEZ"
+            },
+            {
+              "n": "LiangZ",
+              "r": "下",
+              "lv": "official",
+              "note": "AL 官方微博公告加入，新人選手（12/22）",
+              "src": "https://weibo.com/6198774314/Rx9aGdncP"
+            }
+          ]
         },
         {
           "name": "LNG Esports",
@@ -1479,8 +1576,9 @@
               "r": "野",
               "s": "left",
               "lv": "official",
-              "note": "LNG 官方微博發布人員變動公告，打野即日起離隊（12/11 16:00）",
-              "src": "https://weibo.com/5511584320/RvsibDwdu"
+              "note": "LNG 官方微博發布人員變動公告，打野即日起離隊（12/11 16:00）。LGD 官方微博公告加入（12/22）",
+              "src": "https://weibo.com/5511584320/RvsibDwdu",
+              "nlv": "official"
             },
             {
               "n": "Nia",
@@ -1495,7 +1593,9 @@
               "r": "下",
               "s": "expired",
               "lv": "gcd",
-              "note": "未官宣"
+              "note": "LNG 未公告去留。報導：五人離隊後，他是目前唯一留在 LNG 名單上的選手（Sheep，12/12）",
+              "nlv": "report",
+              "src": "https://www.sheepesports.com/en/articles/lng-esport-announce-the-departure-of-their-2027-roster-except-from-1xn/en"
             },
             {
               "n": "Ycx",
@@ -1514,7 +1614,32 @@
               "src": "https://weibo.com/5511584320/RvBkkf4V0"
             }
           ],
-          "logo": "logos/lng.webp"
+          "logo": "logos/lng.webp",
+          "joins": [
+            {
+              "n": "xiaofang",
+              "r": "野",
+              "from": "JD Gaming",
+              "lv": "official",
+              "note": "LNG 官方微博公告回歸（12/22）",
+              "src": "https://weibo.com/5511584320/Rx7BrlaTi"
+            },
+            {
+              "n": "TheHank",
+              "r": "輔",
+              "from": "BLG.J（二隊）",
+              "lv": "official",
+              "note": "LNG 官方微博公告加入（12/22）",
+              "src": "https://weibo.com/5511584320/Rx7ZXjDwH"
+            },
+            {
+              "n": "hanghang",
+              "r": "輔",
+              "lv": "official",
+              "note": "LNG 官方微博公告加入（12/22）",
+              "src": "https://weibo.com/5511584320/Rx8o4ceT4"
+            }
+          ]
         },
         {
           "name": "Team WE",
@@ -1561,8 +1686,9 @@
               "r": "下",
               "s": "left",
               "lv": "official",
-              "note": "WE 官方微博公告離隊，恢復自由人（12/08 17:30）",
-              "src": "https://weibo.com/1869429662/Rv0Be2x4B"
+              "note": "WE 官方微博公告離隊，恢復自由人（12/08 17:30）。JDG 官方微博公告加入（12/23）",
+              "src": "https://weibo.com/1869429662/Rv0Be2x4B",
+              "nlv": "official"
             },
             {
               "n": "Erha",
@@ -1573,7 +1699,41 @@
               "src": "https://weibo.com/1869429662/Rv0Np3FBt"
             }
           ],
-          "logo": "logos/we.webp"
+          "logo": "logos/we.webp",
+          "joins": [
+            {
+              "n": "Wenbo",
+              "r": "上",
+              "from": "Bilibili Gaming",
+              "lv": "official",
+              "note": "WE 官方微博公告加入（12/22）",
+              "src": "https://weibo.com/1869429662/Rx7Boq4co"
+            },
+            {
+              "n": "Care",
+              "r": "中",
+              "from": "Ninjas in Pyjamas",
+              "lv": "official",
+              "note": "WE 官方微博公告加入（12/22）",
+              "src": "https://weibo.com/1869429662/Rx7Nt8nIa"
+            },
+            {
+              "n": "Yxl",
+              "r": "中",
+              "from": "LPL 新生試煉場",
+              "lv": "official",
+              "note": "WE 官方微博公告加入（12/22）",
+              "src": "https://weibo.com/1869429662/Rx7ZE9vCF"
+            },
+            {
+              "n": "Leave",
+              "r": "下",
+              "from": "EDward Gaming",
+              "lv": "official",
+              "note": "WE 官方微博公告加入（12/22）",
+              "src": "https://weibo.com/1869429662/Rx8bP6fQn"
+            }
+          ]
         },
         {
           "name": "Ninjas in Pyjamas",
@@ -1583,28 +1743,32 @@
               "r": "上",
               "s": "left",
               "lv": "official",
-              "note": "NIP 官方告別 Split 3 陣容，2027 不續留（Sheep 官方轉發，11/30）"
+              "note": "NIP 官方告別 Split 3 陣容，2027 不續留（Sheep 官方轉發，11/30）。WBG 官方微博公告加入（12/22）",
+              "nlv": "official"
             },
             {
               "n": "Guwon",
               "r": "野",
               "s": "left",
               "lv": "official",
-              "note": "NIP 官方告別 Split 3 陣容，2027 不續留（Sheep 官方轉發，11/30）"
+              "note": "NIP 官方告別 Split 3 陣容，2027 不續留（Sheep 官方轉發，11/30）。WBG 官方微博公告加入（12/22）",
+              "nlv": "official"
             },
             {
               "n": "Care",
               "r": "中",
               "s": "left",
               "lv": "official",
-              "note": "NIP 官方告別 Split 3 陣容，2027 不續留（Sheep 官方轉發，11/30）"
+              "note": "NIP 官方告別 Split 3 陣容，2027 不續留（Sheep 官方轉發，11/30）。WE 官方微博公告加入（12/22）",
+              "nlv": "official"
             },
             {
               "n": "Photic",
               "r": "下",
               "s": "left",
               "lv": "official",
-              "note": "NIP 官方告別 Split 3 陣容，2027 不續留（Sheep 官方轉發，11/30）"
+              "note": "NIP 官方告別 Split 3 陣容，2027 不續留（Sheep 官方轉發，11/30）。LGD 官方微博公告加入（12/22）",
+              "nlv": "official"
             },
             {
               "n": "fengyue",
@@ -1636,10 +1800,9 @@
             {
               "n": "Heng",
               "r": "野",
-              "s": "expired",
-              "lv": "gcd",
-              "note": "Leaguepedia 列離隊成為自由人（12/17），待 LGD 官方確認",
-              "nlv": "report",
+              "s": "left",
+              "lv": "official",
+              "note": "LGD 官方微博公告離隊（12/17）",
               "src": "https://weibo.com/5035639623/Rwnfw6UvB"
             },
             {
@@ -1652,12 +1815,56 @@
             {
               "n": "Shaoye",
               "r": "下",
-              "s": "expired",
-              "lv": "gcd",
-              "note": "未官宣"
+              "s": "left",
+              "lv": "official",
+              "note": "LGD 官方微博公告離隊（12/16）",
+              "src": "https://weibo.com/5035639623/RwdeulfER"
+            },
+            {
+              "n": "Crisp",
+              "r": "輔",
+              "s": "renewed",
+              "y": 2027,
+              "lv": "official",
+              "note": "LGD 官方微博公告續約，打 2027 LPL（12/21）",
+              "src": "https://weibo.com/5035639623/Rx0gGm9MJ"
             }
           ],
-          "logo": "logos/lgd.webp"
+          "logo": "logos/lgd.webp",
+          "joins": [
+            {
+              "n": "Weiwei",
+              "r": "野",
+              "from": "LNG Esports",
+              "lv": "official",
+              "note": "LGD 官方微博公告加入（12/22）",
+              "src": "https://weibo.com/5035639623/Rx7cWasvN"
+            },
+            {
+              "n": "Photic",
+              "r": "下",
+              "from": "Ninjas in Pyjamas",
+              "lv": "official",
+              "note": "LGD 官方微博公告加入（12/22）",
+              "src": "https://weibo.com/5035639623/Rx7BiaxHQ"
+            },
+            {
+              "n": "xlun",
+              "r": "中",
+              "from": "LPL 新生試煉場",
+              "lv": "official",
+              "note": "LGD 官方微博公告加入（12/22）",
+              "src": "https://weibo.com/5035639623/Rx6OAuaF6"
+            }
+          ],
+          "notes": [
+            {
+              "t": "LGD 官方公布 2027 陣容：Burdol、Weiwei、Tangyuan、Photic、Crisp（Sheep 轉述，12/22）。",
+              "lv": "official",
+              "src": "Sheep X",
+              "url": "https://x.com/Sheep_Esports/status/2135331445442826304"
+            }
+          ]
         },
         {
           "name": "Ultra Prime",
@@ -1672,9 +1879,10 @@
             {
               "n": "climber",
               "r": "野",
-              "s": "expired",
-              "lv": "gcd",
-              "note": "未官宣"
+              "s": "left",
+              "lv": "official",
+              "note": "UP 官方微博公告離隊（12/18）",
+              "src": "https://weibo.com/6424306175/RwwhF1bkz"
             },
             {
               "n": "Saber",
@@ -1686,19 +1894,56 @@
             {
               "n": "LP",
               "r": "下",
-              "s": "expired",
-              "lv": "gcd",
-              "note": "未官宣"
+              "s": "renewed",
+              "lv": "official",
+              "note": "11 月約滿後，UP 官方微博公告加入新賽季名單（12/21），約期未公布",
+              "y": 2027,
+              "src": "https://weibo.com/6424306175/RwZlRtCoz"
             },
             {
               "n": "Xiaoxia",
               "r": "輔",
-              "s": "until",
-              "y": 2027,
-              "lv": "gcd"
+              "s": "left",
+              "lv": "official",
+              "note": "UP 官方微博公告離隊（12/18）",
+              "src": "https://weibo.com/6424306175/RwwG109TG"
             }
           ],
-          "logo": "logos/up.webp"
+          "logo": "logos/up.webp",
+          "joins": [
+            {
+              "n": "Zdz",
+              "r": "上",
+              "from": "EDward Gaming",
+              "lv": "official",
+              "note": "UP 官方微博公告加入（12/22）",
+              "src": "https://weibo.com/6424306175/Rx8o05bZD"
+            },
+            {
+              "n": "re0",
+              "r": "野",
+              "from": "Oh My God",
+              "lv": "official",
+              "note": "UP 官方微博公告加入（12/21）",
+              "src": "https://weibo.com/6424306175/RwYXvd35e"
+            },
+            {
+              "n": "Coward",
+              "r": "野",
+              "from": "LPL 新生試煉場",
+              "lv": "official",
+              "note": "UP 官方微博公告加入（12/22）",
+              "src": "https://weibo.com/6424306175/Rx7ZE6dbG"
+            },
+            {
+              "n": "Jwei",
+              "r": "輔",
+              "from": "Weibo Gaming",
+              "lv": "official",
+              "note": "UP 官方微博公告回歸（12/22）",
+              "src": "https://weibo.com/6424306175/Rx8Mm1Zd1"
+            }
+          ]
         },
         {
           "name": "Oh My God",
@@ -1719,9 +1964,10 @@
             {
               "n": "re0",
               "r": "野",
-              "s": "until",
-              "y": 2027,
-              "lv": "gcd"
+              "s": "left",
+              "lv": "official",
+              "note": "UP 官方微博公告加入 UP（12/21），OMG 未見公告",
+              "src": "https://weibo.com/6424306175/RwYXvd35e"
             },
             {
               "n": "Linfeng",
@@ -1769,8 +2015,9 @@
               "r": "上",
               "s": "left",
               "lv": "official",
-              "note": "EDG 官方微博發布人員變動公告，上路即日起離隊（12/11 19:00）",
-              "src": "https://weibo.com/5235726837/RvttfgEPd"
+              "note": "EDG 官方微博發布人員變動公告，上路即日起離隊（12/11 19:00）。UP 官方微博公告加入（12/22）",
+              "src": "https://weibo.com/5235726837/RvttfgEPd",
+              "nlv": "official"
             },
             {
               "n": "Jiejie",
@@ -1806,8 +2053,9 @@
               "r": "下",
               "s": "left",
               "lv": "official",
-              "note": "EDG 官方微博發布人員變動公告，Leave 即日起離隊（12/04）",
-              "src": "https://weibo.com/5235726837/RuptLzblK"
+              "note": "EDG 官方微博發布人員變動公告，Leave 即日起離隊（12/04）。WE 官方微博公告加入（12/22）",
+              "src": "https://weibo.com/5235726837/RuptLzblK",
+              "nlv": "official"
             }
           ],
           "logo": "logos/edg.webp"
@@ -1817,9 +2065,43 @@
           "players": [],
           "notes": [
             {
-              "t": "LPL 2027 隊伍名單（Sheep 轉會頁）列有 TT，陣容尚未建檔。",
-              "lv": "report",
-              "src": "Sheep Esports"
+              "t": "TT 官方微博公告 Keshi、Junhao、Heru、Feather 離隊（12/17）。",
+              "lv": "official",
+              "src": "TT 官方微博",
+              "url": "https://weibo.com/5625501560/RwmRuyonK"
+            }
+          ],
+          "joins": [
+            {
+              "n": "hui",
+              "r": "上",
+              "from": "EDG.Y（二隊）",
+              "lv": "official",
+              "note": "TT 官方微博公告加入（12/22）",
+              "src": "https://weibo.com/5625501560/Rx8YVxkdf"
+            },
+            {
+              "n": "Beichuan",
+              "r": "野",
+              "from": "自由球員",
+              "lv": "official",
+              "note": "TT 官方微博公告回歸（12/22）",
+              "src": "https://weibo.com/5625501560/Rx8ojhw3I"
+            },
+            {
+              "n": "Angel",
+              "r": "中",
+              "lv": "official",
+              "note": "TT 官方微博公告加入（12/22）",
+              "src": "https://weibo.com/5625501560/Rx8AlF0y0"
+            },
+            {
+              "n": "ZiYe",
+              "r": "輔",
+              "from": "WBG.Y（二隊）",
+              "lv": "official",
+              "note": "TT 官方微博公告加入（12/22）",
+              "src": "https://weibo.com/5625501560/Rx8MEm9DT"
             }
           ]
         }
@@ -1828,7 +2110,7 @@
     {
       "id": "LCP",
       "name": "LCP 太平洋",
-      "dataAsOf": "約期：Riot 官方合約庫 LCP 分頁 11/2 版。最新版 LCP 分頁改列選手居留身分，不含約期，所以約期停在 11/2。官宣：Sheep Esports 時間軸，讀到台灣 12/10 10:50。 明年可能人選：Sheep 轉會追蹤頁在這個賽區還沒有任何人選報導，所以欄位空白。 CFO 與 DCG 官方 Facebook 讀到 12/10 10:50。",
+      "dataAsOf": "約期：Riot 官方合約庫 LCP 分頁 11/2 版。最新版 LCP 分頁改列選手居留身分，不含約期，所以約期停在 11/2。官宣：Sheep Esports 時間軸，讀到台灣 12/23 12:25。 明年可能人選：Sheep 轉會追蹤頁在這個賽區還沒有任何人選報導，所以欄位空白。 CFO 與 DCG 官方 Facebook 讀到 12/10 10:50。",
       "misc": [
         {
           "t": "Riot 宣布 LCP 2027 改制：各隊回 PCS、VCS、LJL 打聯賽，表現好的再進 LCP。",
@@ -1928,6 +2210,14 @@
               "from": "Ground Zero Gaming",
               "lv": "official",
               "note": "Sheep 轉述 CFO 官宣：簽下 1Jiang 與 HongSuo 後 2027 LCP 陣容確定（12/09）",
+              "src": "https://x.com/Sheep_Esports/status/2130585482597945822"
+            },
+            {
+              "n": "2274",
+              "r": "輔",
+              "from": "CFO 二隊",
+              "lv": "official",
+              "note": "CFO 官方 2027 陣容，與 Kino 並列輔助（Sheep 轉述，12/09）",
               "src": "https://x.com/Sheep_Esports/status/2130585482597945822"
             }
           ]
@@ -2034,7 +2324,25 @@
               "url": "https://www.strafe.com/match/ground-zero-gaming-vs-frank-esports-round-1-lcp-promotion-461e2a/"
             }
           ],
-          "logo": "logos/gz.webp"
+          "logo": "logos/gz.webp",
+          "joins": [
+            {
+              "n": "XiaoXiang",
+              "r": "中",
+              "from": "Deep Cross Gaming",
+              "lv": "official",
+              "note": "GZ 官方 X 宣布加入打 2027（12/22）",
+              "src": "https://x.com/GroundZeroOCE/status/2135284997091164391"
+            },
+            {
+              "n": "Hermes",
+              "r": "下",
+              "from": "自由球員",
+              "lv": "official",
+              "note": "GZ 官方 X 宣布加入打 2027（12/22）",
+              "src": "https://x.com/GroundZeroOCE/status/2135301193656094834"
+            }
+          ]
         },
         {
           "name": "GAM Esports",
@@ -2058,9 +2366,10 @@
             {
               "n": "Gloryy",
               "r": "中",
-              "s": "until",
-              "lv": "gcd",
-              "y": 2027
+              "s": "left",
+              "lv": "report",
+              "note": "GAM 官方 2027 陣容沒有他，中路由 Callme 接（12/18）。Leaguepedia 列 12/02 離隊",
+              "src": "https://lol.fandom.com/wiki/Roster_Swaps/Current/Asia_Pacific"
             },
             {
               "n": "Artemis",
@@ -2079,7 +2388,25 @@
               "y": 2027
             }
           ],
-          "logo": "logos/gam.webp"
+          "logo": "logos/gam.webp",
+          "joins": [
+            {
+              "n": "Sylvie",
+              "r": "野",
+              "from": "KT Rolster",
+              "lv": "official",
+              "note": "GAM 官方 2027 陣容（Sheep 轉述，12/18）",
+              "src": "https://x.com/Sheep_Esports/status/2133910157759336753"
+            },
+            {
+              "n": "Callme",
+              "r": "中",
+              "from": "Disguised",
+              "lv": "official",
+              "note": "GAM 官方 2027 陣容（Sheep 轉述，12/18）",
+              "src": "https://x.com/Sheep_Esports/status/2133910157759336753"
+            }
+          ]
         },
         {
           "name": "MVK Esports",
@@ -2290,7 +2617,7 @@
     {
       "id": "LEC",
       "name": "LEC 歐洲",
-      "dataAsOf": "約期：Riot 官方合約庫 EMEA 分頁 9/9 版，比較舊。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/10 10:50。口頭協議與新東家都只算報導。",
+      "dataAsOf": "約期：Riot 官方合約庫 EMEA 分頁 9/9 版，比較舊。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/23 12:25。口頭協議與新東家都只算報導。",
       "misc": [],
       "teams": [
         {
@@ -2443,8 +2770,8 @@
               "r": "輔",
               "s": "left",
               "lv": "official",
-              "note": "Fnatic 官方宣布結束合作（Sheep 轉述，11/19）。報導：口頭協議轉往 SK",
-              "nlv": "report",
+              "note": "Fnatic 官方宣布結束合作（Sheep 轉述，11/19）。SK 官方公布 2027 陣容列入（12/18）",
+              "nlv": "official",
               "next": {
                 "n": "Labrov",
                 "lv": "report",
@@ -2570,8 +2897,8 @@
               "note": "官方公告離隊（11/11）。G2 官方 X 宣布加入（11/30）",
               "next": {
                 "n": "Sheo",
-                "lv": "report",
-                "srcX": "https://x.com/Sheep_Esports/status/2123132829047406775"
+                "lv": "official",
+                "srcX": "https://x.com/Sheep_Esports/status/2133979978505351322"
               },
               "src": "https://www.invenglobal.com/articles/29282/g2-esports-unveils-2027-league-of-legends-roster"
             },
@@ -2583,9 +2910,9 @@
               "note": "官方公告結束合作，一個賽季後離隊（Sheep 轉述，11/18）。報導：轉往 LØS（CBLOL，Sheep X，11/20）",
               "next": {
                 "n": "Guti",
-                "lv": "report",
+                "lv": "official",
                 "src": "https://www.sheepesports.com/en/articles/sources-guti-set-to-join-team-vitality-in-the-lec/en",
-                "srcX": "https://x.com/Sheep_Esports/status/2122360440290517327"
+                "srcX": "https://x.com/Sheep_Esports/status/2133255833513304569"
               },
               "nlv": "official"
             },
@@ -2597,9 +2924,9 @@
               "note": "官方公告離隊（11/13）。去 MKOI，MKOI 官方 X 已宣布（12/1）",
               "next": {
                 "n": "Jopa",
-                "lv": "report",
+                "lv": "official",
                 "src": "https://www.sheepesports.com/en/articles/sources-jopa-set-to-join-team-vitality-ahead-of-2027-lec-season/en",
-                "srcX": "https://x.com/Sheep_Esports/status/2121332007837823019"
+                "srcX": "https://x.com/Sheep_Esports/status/2133619275852378421"
               }
             },
             {
@@ -2607,31 +2934,26 @@
               "r": "輔",
               "s": "left",
               "lv": "official",
-              "note": "官方公告離隊（11/16）。報導：將加入 Shifters（Sheep X，11/20）",
+              "note": "官方公告離隊（11/16）。Shifters 官方 X 宣布加入（12/23）",
               "next": {
                 "n": "Targamas",
                 "lv": "official",
                 "srcX": "https://x.com/Sheep_Esports/status/2132522380954349867"
               },
-              "nlv": "report"
+              "nlv": "official"
             }
           ],
           "notes": [
             {
-              "t": "報導：Jopa 口頭協議當 Vitality 的 AD。",
-              "lv": "report",
-              "src": "Sheep，11/13"
-            },
-            {
-              "t": "報導：Sheep 公布 Vitality 2027 陣容為 Gakgos、Sheo、Guti、Jopa、Targamas，球隊未公告（11/22）。",
-              "lv": "report",
-              "src": "Sheep X",
-              "url": "https://x.com/Sheep_Esports/status/2124290506528301386"
-            },
-            {
               "t": "Wadi 任總教練、Reha 任戰略教練加入 Vitality 打 2027 LEC，兩人皆前 KC（Sheep 轉述官方，12/08）。",
               "lv": "official",
               "url": "https://x.com/Sheep_Esports/status/2129990669833847233"
+            },
+            {
+              "t": "官方公布 2027 LEC 完整陣容：Gakgos、Sheo、Guti、Jopa、Targamas（Sheep 轉述，12/19）。",
+              "lv": "official",
+              "src": "Sheep X",
+              "url": "https://x.com/Sheep_Esports/status/2134010346733998121"
             }
           ],
           "logo": "logos/vit.webp",
@@ -2648,25 +2970,25 @@
               "n": "Sheo",
               "r": "野",
               "from": "Shifters",
-              "lv": "report",
-              "note": "Sheep 公布的 Vitality 2027 陣容，球隊未公告（Sheep X，11/22）",
-              "src": "https://x.com/Sheep_Esports/status/2124290506528301386"
+              "lv": "official",
+              "note": "Vitality 官方宣布加入打 2027 LEC（Sheep 轉述，12/19）",
+              "src": "https://x.com/Sheep_Esports/status/2133979978505351322"
             },
             {
               "n": "Guti",
               "r": "中",
-              "lv": "report",
-              "note": "Sheep 公布的 Vitality 2027 陣容，球隊未公告（Sheep X，11/22）",
-              "src": "https://x.com/Sheep_Esports/status/2124290506528301386",
-              "from": "T1 Esports Academy"
+              "from": "T1 Esports Academy",
+              "lv": "official",
+              "note": "Vitality 官方宣布加入打 2027 LEC（Sheep 轉述，12/17）",
+              "src": "https://x.com/Sheep_Esports/status/2133255833513304569"
             },
             {
               "n": "Jopa",
               "r": "下",
-              "lv": "report",
-              "note": "Sheep 公布的 Vitality 2027 陣容，球隊未公告（Sheep X，11/22）",
-              "src": "https://x.com/Sheep_Esports/status/2124290506528301386",
-              "from": "SK Gaming"
+              "from": "SK Gaming",
+              "lv": "official",
+              "note": "Vitality 官方宣布加入打 2027 LEC（Sheep 轉述，12/18）",
+              "src": "https://x.com/Sheep_Esports/status/2133619275852378421"
             },
             {
               "n": "Targamas",
@@ -2689,9 +3011,9 @@
               "note": "官方公告離隊（11/16）",
               "next": {
                 "n": "Kryze",
-                "lv": "report",
+                "lv": "official",
                 "src": "https://www.sheepesports.com/en/articles/sources-kryze-set-to-join-sk-gaming-in-lec-2027/en",
-                "srcX": "https://x.com/Sheep_Esports/status/2120944758562701679"
+                "srcX": "https://x.com/Sheep_Esports/status/2133943351565046252"
               }
             },
             {
@@ -2702,9 +3024,9 @@
               "note": "官方公告離隊（11/16）",
               "next": {
                 "n": "Zicssi",
-                "lv": "report",
+                "lv": "official",
                 "src": "https://www.sheepesports.com/en/articles/sources-zicssi-set-to-join-sk-gaming-for-the-2027-lec-season/en",
-                "srcX": "https://x.com/Sheep_Esports/status/2120944758562701679"
+                "srcX": "https://x.com/Sheep_Esports/status/2133943351565046252"
               }
             },
             {
@@ -2719,13 +3041,14 @@
               "r": "下",
               "s": "left",
               "lv": "official",
-              "note": "官方公告離隊（11/16）",
+              "note": "官方公告離隊（11/16）。Vitality 官方宣布加入（Sheep 轉述，12/18）",
               "next": {
                 "n": "3XA",
-                "lv": "report",
+                "lv": "official",
                 "src": "https://www.sheepesports.com/en/articles/sources-3xa-set-to-rejoin-sk-gaming-in-the-lec/en",
-                "srcX": "https://x.com/Sheep_Esports/status/2120944758562701679"
-              }
+                "srcX": "https://x.com/Sheep_Esports/status/2133943351565046252"
+              },
+              "nlv": "official"
             },
             {
               "n": "Mikyx",
@@ -2735,9 +3058,9 @@
               "note": "官方公告離隊（11/16）。G2 官方 X 宣布回歸（11/30）",
               "next": {
                 "n": "Lospa",
-                "lv": "report",
+                "lv": "official",
                 "src": "https://www.sheepesports.com/en/articles/sources-lospa-set-to-join-sk-gaming-for-2027-after-leaving-fnatic/en",
-                "srcX": "https://x.com/Sheep_Esports/status/2116940157848879493"
+                "srcX": "https://x.com/Sheep_Esports/status/2133943351565046252"
               }
             }
           ],
@@ -2747,12 +3070,46 @@
               "lv": "official"
             },
             {
-              "t": "報導：SK 2027 陣容傳 Kryze、Zicssi、SlowQ、3XA、Lospa。",
-              "lv": "report",
-              "src": "Sheep，11/12"
+              "t": "官方公布 2027 LEC 陣容：Kryze、Zicssi、SlowQ、3XA、Lospa，SlowQ 是唯一留任選手（Sheep 轉述，12/18）。",
+              "lv": "official",
+              "src": "Sheep X",
+              "url": "https://x.com/Sheep_Esports/status/2133943351565046252"
             }
           ],
-          "logo": "logos/sk.webp"
+          "logo": "logos/sk.webp",
+          "joins": [
+            {
+              "n": "Kryze",
+              "r": "上",
+              "from": "Solary",
+              "lv": "official",
+              "note": "SK 官方公布 2027 LEC 陣容（Sheep 轉述，12/18）",
+              "src": "https://x.com/Sheep_Esports/status/2133943351565046252"
+            },
+            {
+              "n": "Zicssi",
+              "r": "野",
+              "from": "Solary",
+              "lv": "official",
+              "note": "SK 官方公布 2027 LEC 陣容（Sheep 轉述，12/18）",
+              "src": "https://x.com/Sheep_Esports/status/2133943351565046252"
+            },
+            {
+              "n": "3XA",
+              "r": "下",
+              "lv": "official",
+              "note": "SK 官方公布 2027 LEC 陣容（Sheep 轉述，12/18）",
+              "src": "https://x.com/Sheep_Esports/status/2133943351565046252"
+            },
+            {
+              "n": "Lospa",
+              "r": "輔",
+              "from": "Fnatic",
+              "lv": "official",
+              "note": "SK 官方公布 2027 LEC 陣容（Sheep 轉述，12/18）",
+              "src": "https://x.com/Sheep_Esports/status/2133943351565046252"
+            }
+          ]
         },
         {
           "name": "Movistar KOI",
@@ -2858,8 +3215,9 @@
               "r": "野",
               "s": "left",
               "lv": "official",
-              "note": "Heretics 官方 X 宣布離隊（11/18）。報導：加入 Shifters",
-              "src": "https://x.com/HereticsLEC/status/2123083824045371622"
+              "note": "Heretics 官方 X 宣布離隊（11/18）。Shifters 官方 X 宣布加入（12/23）",
+              "src": "https://x.com/HereticsLEC/status/2123083824045371622",
+              "nlv": "official"
             },
             {
               "n": "Serin",
@@ -2868,8 +3226,9 @@
               "lv": "official",
               "next": {
                 "n": "Jackies",
-                "lv": "report",
-                "src": "https://www.sheepesports.com/en/articles/sources-jackies-set-to-join-team-heretics-ahead-of-2027-lec-season/en"
+                "lv": "official",
+                "src": "https://www.sheepesports.com/en/articles/sources-jackies-set-to-join-team-heretics-ahead-of-2027-lec-season/en",
+                "srcX": "https://x.com/Sheep_Esports/status/2135042132788564241"
               },
               "note": "Heretics 官方 X 宣布分開（10/27）。報導：回 Galions",
               "src": "https://x.com/HereticsLEC/status/2114749355253022721"
@@ -2889,17 +3248,19 @@
               "note": "Heretics 官方 X 宣布離隊（11/06）",
               "next": {
                 "n": "Jun",
-                "lv": "report",
-                "src": "https://www.sheepesports.com/en/articles/sources-jun-set-to-join-team-heretics-after-delaying-military-service/en"
+                "lv": "official",
+                "src": "https://www.sheepesports.com/en/articles/sources-jun-set-to-join-team-heretics-after-delaying-military-service/en",
+                "srcX": "https://x.com/Sheep_Esports/status/2135042132788564241"
               },
               "src": "https://x.com/HereticsLEC/status/2118761942219120827"
             }
           ],
           "notes": [
             {
-              "t": "報導：Jackies 傳加入 Heretics。",
-              "lv": "report",
-              "src": "Sheep"
+              "t": "官方公布 2027 LEC 完整陣容：Tracyn、Razork、Jackies、Hype、Jun（Sheep 轉述，12/22）。",
+              "lv": "official",
+              "src": "Sheep X",
+              "url": "https://x.com/Sheep_Esports/status/2135129447384670496"
             }
           ],
           "logo": "logos/th.webp",
@@ -2911,6 +3272,22 @@
               "lv": "official",
               "note": "Heretics 官方宣布加入打 2027 LEC，Fnatic 五年後離隊（Sheep 轉述，12/11）",
               "src": "https://x.com/Sheep_Esports/status/2131058354315276679"
+            },
+            {
+              "n": "Jackies",
+              "r": "中",
+              "from": "GIANTX",
+              "lv": "official",
+              "note": "Heretics 官方宣布加入打 2027 LEC（Sheep 轉述，12/21）",
+              "src": "https://x.com/Sheep_Esports/status/2135042132788564241"
+            },
+            {
+              "n": "Jun",
+              "r": "輔",
+              "from": "GIANTX",
+              "lv": "official",
+              "note": "Heretics 官方宣布加入打 2027 LEC（Sheep 轉述，12/21）",
+              "src": "https://x.com/Sheep_Esports/status/2135042132788564241"
             }
           ]
         },
@@ -2948,13 +3325,14 @@
               "r": "中",
               "s": "left",
               "lv": "official",
-              "note": "官方公告離隊（11/12）",
+              "note": "官方公告離隊（11/12）。Team Heretics 官方宣布加入（Sheep 轉述，12/21）",
               "next": {
                 "n": "Feisty",
                 "lv": "official",
                 "src": "https://www.sheepesports.com/en/articles/sources-feisty-reaches-verbal-agreement-with-giantx/en",
                 "srcX": "https://x.com/Sheep_Esports/status/2133276130341720519"
-              }
+              },
+              "nlv": "official"
             },
             {
               "n": "Flakked",
@@ -2974,13 +3352,14 @@
               "r": "輔",
               "s": "left",
               "lv": "official",
-              "note": "官方公告離隊（11/13）",
+              "note": "官方公告離隊（11/13）。Team Heretics 官方宣布加入（Sheep 轉述，12/21）",
               "next": {
                 "n": "Piero",
                 "lv": "official",
                 "src": "https://www.sheepesports.com/en/articles/sources-piero-set-to-join-giantx-for-the-lec-2027-season/en",
                 "srcX": "https://x.com/Sheep_Esports/status/2133276130341720519"
-              }
+              },
+              "nlv": "official"
             }
           ],
           "notes": [
@@ -3017,6 +3396,30 @@
               "lv": "official",
               "note": "GIANTX 官宣 2027 名單（Sheep 轉述，12/17）",
               "src": "https://x.com/Sheep_Esports/status/2133276130341720519"
+            },
+            {
+              "n": "Thayger",
+              "r": "野",
+              "from": "Galions",
+              "lv": "official",
+              "note": "GIANTX 官宣 2027 名單（Sheep 轉述，12/17）",
+              "src": "https://x.com/Sheep_Esports/status/2133276130341720519"
+            },
+            {
+              "n": "Harpoon",
+              "r": "下",
+              "from": "Galions",
+              "lv": "official",
+              "note": "GIANTX 官宣 2027 名單（Sheep 轉述，12/17）",
+              "src": "https://x.com/Sheep_Esports/status/2133276130341720519"
+            },
+            {
+              "n": "Piero",
+              "r": "輔",
+              "from": "Solary",
+              "lv": "official",
+              "note": "GIANTX 官宣 2027 名單（Sheep 轉述，12/17）",
+              "src": "https://x.com/Sheep_Esports/status/2133276130341720519"
             }
           ]
         },
@@ -3041,26 +3444,29 @@
               "r": "野",
               "s": "left",
               "lv": "official",
-              "note": "Shifters 官方 X 宣布離隊（11/25）",
+              "note": "Shifters 官方 X 宣布離隊（11/25）。Vitality 官方宣布加入（Sheep 轉述，12/19）",
               "src": "https://x.com/ShiftersGG/status/2125605445926559877",
               "next": {
                 "n": "Daglas",
-                "lv": "report",
-                "src": "https://www.sheepesports.com/en/articles/sources-daglas-set-to-join-shifters-ahead-of-2027/en"
-              }
+                "lv": "official",
+                "src": "https://www.sheepesports.com/en/articles/sources-daglas-set-to-join-shifters-ahead-of-2027/en",
+                "srcX": "https://x.com/Sheep_Esports/status/2135471887967015153"
+              },
+              "nlv": "official"
             },
             {
               "n": "nuc",
               "r": "中",
-              "s": "expired",
-              "lv": "gcd",
-              "note": "未官宣離隊。報導：法國轉播商 OTP 宣布 nuc 將加盟 LFL 的 ZYB Esport，8/24 起暫停參賽（Sheep 轉述，12/07）",
+              "s": "left",
+              "lv": "official",
+              "note": "Shifters 官方 X 道別，效力五年（12/08）。法國轉播商 OTP 宣布加盟 LFL 的 ZYB Esport（Sheep 轉述，12/07）",
               "next": {
                 "n": "Kamiloo",
-                "lv": "report",
-                "srcX": "https://x.com/Sheep_Esports/status/2123717937999802613"
+                "lv": "official",
+                "srcX": "https://x.com/Sheep_Esports/status/2135383426555347372"
               },
-              "nlv": "report"
+              "nlv": "official",
+              "src": "https://x.com/ShiftersGG/status/2129969182733140353"
             },
             {
               "n": "Paduck",
@@ -3083,8 +3489,8 @@
               "note": "選手本人 X 宣布 9 月已離隊（9/28）；2026 季中起 Shifters 輔助是 Trymbi，報導 Trymbi 去 paiN",
               "next": {
                 "n": "Fleshy",
-                "lv": "report",
-                "srcX": "https://x.com/Sheep_Esports/status/2123735192623775933"
+                "lv": "official",
+                "srcX": "https://x.com/Sheep_Esports/status/2135480504657072439"
               },
               "src": "https://x.com/Stend_lol/status/2104595334106104250"
             }
@@ -3108,16 +3514,17 @@
               "n": "Fleshy",
               "r": "輔",
               "from": "Team Vitality",
-              "lv": "report",
-              "note": "報導：即將加入 Shifters，球隊未公告（Sheep X，11/20）",
-              "src": "https://x.com/Sheep_Esports/status/2123735192623775933"
+              "lv": "official",
+              "note": "Shifters 官方 X 宣布加入打 2027 LEC（12/23）",
+              "src": "https://x.com/ShiftersGG/status/2135405476095652094"
             },
             {
               "n": "Kamiloo",
               "r": "中",
-              "lv": "report",
-              "note": "報導：明年與 Shifters 重返 LEC，球隊未公告（Sheep X，11/20）",
-              "src": "https://x.com/Sheep_Esports/status/2123717937999802613"
+              "from": "Karmine Corp Blue",
+              "lv": "official",
+              "note": "Shifters 官方 X 宣布加入打 2027 LEC（12/22）",
+              "src": "https://x.com/ShiftersGG/status/2135359855410176142"
             },
             {
               "n": "SamD",
@@ -3137,10 +3544,10 @@
             {
               "n": "Daglas",
               "r": "野",
-              "lv": "report",
-              "note": "報導：加入 Shifters 打 2027 LEC（Sheep [SOURCES]，11/24），球隊未公告",
-              "src": "https://www.sheepesports.com/en/articles/sources-daglas-set-to-join-shifters-ahead-of-2027/en",
-              "from": "Team Heretics"
+              "from": "Team Heretics",
+              "lv": "official",
+              "note": "Shifters 官方 X 宣布加入打 2027 LEC（12/23）",
+              "src": "https://x.com/ShiftersGG/status/2135450648204226816"
             }
           ]
         },
@@ -3223,7 +3630,7 @@
     {
       "id": "LCS",
       "name": "LCS 北美",
-      "dataAsOf": "約期：Riot 官方合約庫 Americas 分頁 10/27 版。官宣：Sheep Esports 時間軸，讀到台灣 12/10 10:50。加入 Shopify 的消息全是報導。",
+      "dataAsOf": "約期：Riot 官方合約庫 Americas 分頁 10/27 版。官宣：Sheep Esports 時間軸，讀到台灣 12/23 12:25。",
       "misc": [
         {
           "t": "OpTic Gaming 2027 以合作團隊身分加入 LCS，取代 Dignitas。Dignitas 保留席位所有權，期間由 Riot 管理。",
@@ -3289,8 +3696,8 @@
               "r": "輔",
               "s": "left",
               "lv": "official",
-              "note": "C9 官方 X 道別（11/28）。報導：去 Shopify",
-              "nlv": "report",
+              "note": "C9 官方 X 道別（11/28）。Shopify Rebellion 官方 X 公布 2027 陣容列入（12/2）",
+              "nlv": "official",
               "next": {
                 "n": "CoreJJ",
                 "lv": "official",
@@ -3426,13 +3833,14 @@
               "r": "中",
               "s": "left",
               "lv": "official",
-              "note": "Disguised 官方 X 一次宣布五人離隊（11/17）",
+              "note": "Disguised 官方 X 一次宣布五人離隊（11/17）。GAM 官方 2027 陣容列入（Sheep 轉述，12/18）",
               "next": {
                 "n": "PhyMini",
                 "lv": "official",
                 "srcX": "https://x.com/Sheep_Esports/status/2130062348723376451"
               },
-              "src": "https://x.com/disguised/status/2122863529409843455"
+              "src": "https://x.com/disguised/status/2122863529409843455",
+              "nlv": "official"
             },
             {
               "n": "sajed",
@@ -3523,8 +3931,8 @@
               "r": "野",
               "s": "left",
               "lv": "official",
-              "note": "FlyQuest 官方宣布分道揚鑣（Sheep 官方轉發，12/1）。報導：加入 Shopify Rebellion",
-              "nlv": "report",
+              "note": "FlyQuest 官方宣布分道揚鑣（Sheep 官方轉發，12/1）。Shopify Rebellion 官方 X 公布 2027 陣容列入（12/2）",
+              "nlv": "official",
               "next": {
                 "n": "Yukino",
                 "lv": "report",
@@ -3537,8 +3945,8 @@
               "r": "中",
               "s": "left",
               "lv": "official",
-              "note": "FlyQuest 官方宣布結束合作（Sheep 轉述，11/24）。報導：將加入 Shopify Rebellion（Sheep X）",
-              "nlv": "report",
+              "note": "FlyQuest 官方宣布結束合作（Sheep 轉述，11/24）。Shopify Rebellion 官方 X 公布 2027 陣容列入（12/2）",
+              "nlv": "official",
               "next": {
                 "n": "Hwichan",
                 "lv": "report",
@@ -3550,8 +3958,8 @@
               "r": "下",
               "s": "left",
               "lv": "official",
-              "note": "FlyQuest 官方宣布結束合作（Sheep 官方轉發，11/25）。報導：將加入 Shopify。原傳接替的 Zven 改去 OpTic（Sheep [SOURCES]，11/25）",
-              "nlv": "report",
+              "note": "FlyQuest 官方宣布結束合作（Sheep 官方轉發，11/25）。Shopify Rebellion 官方 X 公布 2027 陣容列入（12/2）",
+              "nlv": "official",
               "next": {
                 "n": "待定",
                 "lv": "report",
@@ -3700,8 +4108,9 @@
               "src": "https://x.com/Sentinels_LoL/status/2125024440371327121",
               "next": {
                 "n": "Horder",
-                "lv": "report",
-                "src": "https://www.sheepesports.com/en/articles/sources-horder-set-to-join-sentinels-for-lcs-2027/en"
+                "lv": "official",
+                "src": "https://www.sheepesports.com/en/articles/sources-horder-set-to-join-sentinels-for-lcs-2027/en",
+                "srcX": "https://x.com/Sheep_Esports/status/2128959674825453905"
               }
             },
             {
@@ -3740,10 +4149,10 @@
             {
               "n": "Horder",
               "r": "上",
-              "lv": "report",
-              "note": "報導：加入 Sentinels 打 2027 LCS（Sheep [SOURCES]，11/26），球隊未公告",
-              "src": "https://www.sheepesports.com/en/articles/sources-horder-set-to-join-sentinels-for-lcs-2027/en",
-              "from": "Cupid Esports"
+              "from": "Cupid Esports",
+              "lv": "official",
+              "note": "Sentinels 官方宣布加入打 2027 LCS（Sheep 轉述，12/05）",
+              "src": "https://x.com/Sheep_Esports/status/2128959674825453905"
             }
           ]
         },
@@ -3758,8 +4167,8 @@
               "note": "Shopify Rebellion 官方 X 發文道別，官方離隊（11/16）",
               "next": {
                 "n": "Clear",
-                "lv": "report",
-                "srcX": "https://x.com/Sheep_Esports/status/2123157502200062042"
+                "lv": "official",
+                "srcX": "https://x.com/SRLOL/status/2128210472369549629"
               }
             },
             {
@@ -3770,9 +4179,9 @@
               "note": "Shopify Rebellion 官方 X 發文道別，官方離隊（11/16）",
               "next": {
                 "n": "Gryffinn",
-                "lv": "report",
+                "lv": "official",
                 "src": "https://www.sheepesports.com/en/articles/sources-gryffinn-set-to-join-shopify-rebellion-ahead-of-2027-lcs-season/en",
-                "srcX": "https://x.com/Sheep_Esports/status/2122427940738883726"
+                "srcX": "https://x.com/SRLOL/status/2128210472369549629"
               },
               "nlv": "official"
             },
@@ -3784,9 +4193,9 @@
               "note": "Shopify Rebellion 官方 X 發文道別，官方離隊（11/16）",
               "next": {
                 "n": "Quad",
-                "lv": "report",
+                "lv": "official",
                 "src": "https://www.sheepesports.com/en/articles/sources-quad-is-set-to-join-shopify-rebellion-for-2027/en",
-                "srcX": "https://x.com/Sheep_Esports/status/2120805886184530383"
+                "srcX": "https://x.com/SRLOL/status/2128210472369549629"
               },
               "nlv": "official"
             },
@@ -3798,9 +4207,9 @@
               "note": "官方宣布退役",
               "next": {
                 "n": "Massu",
-                "lv": "report",
+                "lv": "official",
                 "src": "https://www.sheepesports.com/en/articles/sources-massu-set-to-join-shopify-rebellion-for-lcs-2027/en",
-                "srcX": "https://x.com/Sheep_Esports/status/2122374616781889588"
+                "srcX": "https://x.com/SRLOL/status/2128210472369549629"
               }
             },
             {
@@ -3811,28 +4220,24 @@
               "note": "Shopify Rebellion 官方 X 發文道別，官方離隊（11/16）",
               "next": {
                 "n": "Vulcan",
-                "lv": "report",
-                "src": "https://www.sheepesports.com/en/articles/sources-vulcan-set-to-join-shopify-rebellion-ahead-of-the-2027-season/en"
+                "lv": "official",
+                "src": "https://www.sheepesports.com/en/articles/sources-vulcan-set-to-join-shopify-rebellion-ahead-of-the-2027-season/en",
+                "srcX": "https://x.com/SRLOL/status/2128210472369549629"
               },
               "nlv": "official"
             }
           ],
           "notes": [
             {
-              "t": "報導：Quad、Massu、Gryffinn、Vulcan 傳加入 Shopify。",
-              "lv": "report",
-              "src": "Sheep，記者 LCS_Eevee 等"
-            },
-            {
               "t": "官方 X 道別名單也含教練 Damonte、FLAnalista，兩位教練官方離隊（11/16）。",
               "lv": "official",
               "src": "Shopify Rebellion 官方 X"
             },
             {
-              "t": "報導：總教練 Reapered 傳回北美擔任 Shopify 總教練，球隊未公告（Sheep X，11/20）。",
-              "lv": "report",
-              "src": "Sheep X",
-              "url": "https://x.com/Sheep_Esports/status/2123633514587566116"
+              "t": "官方 X 公布 2027 LCS 陣容：Clear、Gryffinn、Quad、Massu、Vulcan，教練 Reapered（12/2）。",
+              "lv": "official",
+              "src": "Shopify Rebellion 官方 X",
+              "url": "https://x.com/SRLOL/status/2128210472369549629"
             }
           ],
           "logo": "logos/shopify.webp",
@@ -3841,9 +4246,41 @@
               "n": "Quad",
               "r": "中",
               "from": "FlyQuest",
-              "lv": "report",
-              "note": "報導：將加入 Shopify Rebellion 參加 2027 LCS，球隊未公告（Sheep X，11/24）",
-              "src": "https://x.com/Sheep_Esports/status/2125020574342668567"
+              "lv": "official",
+              "note": "Shopify Rebellion 官方 X 公布 2027 LCS 陣容（12/2）",
+              "src": "https://x.com/SRLOL/status/2128210472369549629"
+            },
+            {
+              "n": "Clear",
+              "r": "上",
+              "from": "BNK FEARX",
+              "lv": "official",
+              "note": "Shopify Rebellion 官方 X 公布 2027 LCS 陣容（12/2）",
+              "src": "https://x.com/SRLOL/status/2128210472369549629"
+            },
+            {
+              "n": "Gryffinn",
+              "r": "野",
+              "from": "FlyQuest",
+              "lv": "official",
+              "note": "Shopify Rebellion 官方 X 公布 2027 LCS 陣容（12/2）",
+              "src": "https://x.com/SRLOL/status/2128210472369549629"
+            },
+            {
+              "n": "Massu",
+              "r": "下",
+              "from": "FlyQuest",
+              "lv": "official",
+              "note": "Shopify Rebellion 官方 X 公布 2027 LCS 陣容（12/2）",
+              "src": "https://x.com/SRLOL/status/2128210472369549629"
+            },
+            {
+              "n": "Vulcan",
+              "r": "輔",
+              "from": "Cloud9",
+              "lv": "official",
+              "note": "Shopify Rebellion 官方 X 公布 2027 LCS 陣容（12/2）",
+              "src": "https://x.com/SRLOL/status/2128210472369549629"
             }
           ]
         },
@@ -4047,9 +4484,10 @@
             {
               "n": "Momochi",
               "r": "輔",
-              "s": "expired",
-              "lv": "gcd",
-              "note": "未官宣"
+              "s": "left",
+              "lv": "official",
+              "note": "Fluxo 官方 X 道別（12/9）。Keyd 官方 X 宣布加入（12/17）",
+              "src": "https://x.com/fluxogg/status/2130682549324104080"
             }
           ],
           "notes": [
@@ -4096,12 +4534,12 @@
               "r": "上",
               "s": "left",
               "lv": "official",
-              "note": "CBLOL 官方 X 發文結束篇章，與 FURIA 分開（11/18）",
+              "note": "CBLOL 官方 X 發文結束篇章，與 FURIA 分開（11/18）。Keyd 官方 X 宣布回歸（12/15）",
               "nlv": "official",
               "next": {
-                "n": "Vivo Keyd Stars",
+                "n": "fNb",
                 "lv": "report",
-                "src": "https://www.sheepesports.com/en/articles/sources-guigo-set-to-join-vivo-keyd-stars-for-cblol-2027/en"
+                "src": "https://www.sheepesports.com/en/articles/sources-fnb-could-play-for-furia-at-the-start-of-the-cblol-2027-season/en"
               }
             },
             {
@@ -4123,7 +4561,9 @@
               "r": "下",
               "s": "expired",
               "lv": "gcd",
-              "note": "未官宣"
+              "note": "FURIA 未公告。報導：數週前已同意續約（Sheep [SOURCES]，12/19）",
+              "nlv": "report",
+              "src": "https://www.sheepesports.com/en/articles/sources-frosty-set-to-join-furia-for-cblol-2027/en"
             },
             {
               "n": "JoJo",
@@ -4131,10 +4571,23 @@
               "s": "left",
               "lv": "official",
               "note": "FURIA 官方 X 宣布離隊（11/23）。報導：去 LØS",
-              "src": "https://x.com/FURIA/status/2124941051035287910"
+              "src": "https://x.com/FURIA/status/2124941051035287910",
+              "next": {
+                "n": "frosty",
+                "lv": "report",
+                "src": "https://www.sheepesports.com/en/articles/sources-frosty-set-to-join-furia-for-cblol-2027/en"
+              }
             }
           ],
-          "logo": "logos/furia.webp"
+          "logo": "logos/furia.webp",
+          "notes": [
+            {
+              "t": "報導：上路主力選定 Feng，但他未滿 18 歲暫不能排位，季初由 fNb 代打，fNb 已口頭協議（Sheep [SOURCES]，11/23）。",
+              "lv": "report",
+              "src": "Sheep",
+              "url": "https://www.sheepesports.com/en/articles/sources-fnb-could-play-for-furia-at-the-start-of-the-cblol-2027-season/en"
+            }
+          ]
         },
         {
           "name": "LEVIATÁN",
@@ -4291,9 +4744,10 @@
             {
               "n": "Rabelo",
               "r": "下",
-              "s": "until",
-              "lv": "gcd",
-              "y": 2028
+              "s": "left",
+              "lv": "official",
+              "note": "LOUD 官方 X 道別（12/3）。paiN 官方 X 宣布加入（12/20）",
+              "src": "https://x.com/LOUDgg/status/2128232744136163646"
             },
             {
               "n": "uZent",
@@ -4365,8 +4819,8 @@
               "note": "paiN 官方 7/17 宣布離隊",
               "next": {
                 "n": "Trymbi",
-                "lv": "report",
-                "srcX": "https://x.com/Sheep_Esports/status/2123869036316344654"
+                "lv": "official",
+                "srcX": "https://x.com/paiNGamingBR/status/2134401537975996608"
               },
               "src": "https://x.com/paiNGamingBR/status/2078137105566294171"
             },
@@ -4392,10 +4846,26 @@
             {
               "n": "Trymbi",
               "r": "輔",
-              "lv": "report",
-              "note": "報導：口頭協議加入 paiN Gaming 參加 2027 CBLOL，與前隊友 Boal 重聚，球隊未公告（Sheep X，11/20）",
-              "src": "https://x.com/Sheep_Esports/status/2123869036316344654",
-              "from": "Shifters"
+              "from": "Shifters",
+              "lv": "official",
+              "note": "paiN 官方 X 宣布加入（12/20）",
+              "src": "https://x.com/paiNGamingBR/status/2134401537975996608"
+            },
+            {
+              "n": "STEPZ",
+              "r": "野",
+              "from": "RED Canids Kalunga",
+              "lv": "official",
+              "note": "paiN 官方 X 宣布加入（12/20）",
+              "src": "https://x.com/paiNGamingBR/status/2134400858385416311"
+            },
+            {
+              "n": "Rabelo",
+              "r": "下",
+              "from": "LOUD",
+              "lv": "official",
+              "note": "paiN 官方 X 宣布加入打 2027（12/20）",
+              "src": "https://x.com/paiNGamingBR/status/2134396775280554441"
             }
           ],
           "notes": [
@@ -4404,6 +4874,12 @@
               "lv": "official",
               "src": "Hena Instagram（Sheep 轉述）",
               "url": "https://x.com/Sheep_Esports/status/2124915635540881896"
+            },
+            {
+              "t": "官方 X 宣布 Smiley 任 2027 總教練（12/20）。",
+              "lv": "official",
+              "src": "paiN 官方 X",
+              "url": "https://x.com/paiNGamingBR/status/2134403336141242487"
             }
           ]
         },
@@ -4420,19 +4896,20 @@
             {
               "n": "STEPZ",
               "r": "野",
-              "s": "until",
-              "lv": "gcd",
-              "y": 2027,
-              "note": "報導：RED 考慮 2027 不用 STEPZ（10/19），paiN 正式出價（Sheep [SOURCES]，11/23）",
-              "nlv": "report"
+              "s": "left",
+              "lv": "official",
+              "note": "RED Canids 官方 X 道別（12/20），paiN 官方 X 宣布加入",
+              "nlv": "official",
+              "src": "https://x.com/REDCanids/status/2134400953529110814"
             },
             {
               "n": "Fuuu",
               "r": "中",
-              "s": "expired",
-              "lv": "gcd",
-              "note": "約滿，未官宣。報導：傳去 Vivo Keyd Stars",
-              "nlv": "report"
+              "s": "left",
+              "lv": "official",
+              "note": "合約到期，Keyd 官方 X 宣布加入（12/16）",
+              "nlv": "official",
+              "src": "https://x.com/keydesports/status/2132943794358349939"
             },
             {
               "n": "Morttheus",
@@ -4447,7 +4924,10 @@
               "r": "輔",
               "s": "until",
               "lv": "gcd",
-              "y": 2027
+              "y": 2027,
+              "note": "報導：FURIA 已買下他，將打 2027 CBLOL（Sheep [SOURCES]，12/19），兩隊未公告",
+              "nlv": "report",
+              "src": "https://www.sheepesports.com/en/articles/sources-frosty-set-to-join-furia-for-cblol-2027/en"
             }
           ],
           "logo": "logos/red.webp",
@@ -4487,8 +4967,9 @@
               "lv": "official",
               "next": {
                 "n": "Fuuu",
-                "lv": "report",
-                "src": "https://www.sheepesports.com/en/articles/sources-fuuu-set-to-join-vivo-keyd-stars-for-cblol-2027/en"
+                "lv": "official",
+                "src": "https://www.sheepesports.com/en/articles/sources-fuuu-set-to-join-vivo-keyd-stars-for-cblol-2027/en",
+                "srcX": "https://x.com/keydesports/status/2132943794358349939"
               },
               "note": "Keyd 官方 X 10/06 宣布離隊",
               "src": "https://x.com/VivoKeyd/status/2107584921112019293"
@@ -4528,10 +5009,26 @@
             {
               "n": "Guigo",
               "r": "上",
-              "lv": "report",
-              "note": "報導：加入 Vivo Keyd Stars 打 2027 CBLOL（Sheep [SOURCES]，11/19），球隊未公告",
-              "src": "https://www.sheepesports.com/en/articles/sources-guigo-set-to-join-vivo-keyd-stars-for-cblol-2027/en",
-              "from": "FURIA"
+              "from": "FURIA",
+              "lv": "official",
+              "note": "Keyd 官方 X 宣布回歸打 2027（12/15）",
+              "src": "https://x.com/keydesports/status/2132581393033031820"
+            },
+            {
+              "n": "Fuuu",
+              "r": "中",
+              "from": "RED Canids Kalunga",
+              "lv": "official",
+              "note": "Keyd 官方 X 宣布加入打 2027 CBLOL（12/16）",
+              "src": "https://x.com/keydesports/status/2132943794358349939"
+            },
+            {
+              "n": "Momochi",
+              "r": "輔",
+              "from": "Fluxo W7M",
+              "lv": "official",
+              "note": "Keyd 官方 X 宣布加入打 2027 CBLOL（12/17）",
+              "src": "https://x.com/keydesports/status/2133306636777423082"
             }
           ],
           "logo": "logos/vks.webp"
