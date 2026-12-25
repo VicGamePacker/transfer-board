@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-25T12:21:00+08:00",
-  "updatedLabel": "2026/12/25 12:21（台灣時間）",
+  "updated": "2026-12-25T20:25:00+08:00",
+  "updatedLabel": "2026/12/25 20:25（台灣時間）",
   "leagues": [
     {
       "id": "LCK",
       "name": "LCK 韓國",
-      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/03 版。官宣：Sheep Esports 時間軸，讀到台灣 12/24 20:21，另讀 T1、HLE、Gen.G、Dplus KIA、BNK、NS 官方 X 到 12/24 13:59。",
+      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/03 版。官宣：Sheep Esports 時間軸，讀到台灣 12/25 20:25，另讀 T1、HLE、Gen.G、Dplus KIA、BNK、NS 官方 X 到 12/25 20:25。",
       "misc": [
         {
           "t": "Nuguri 正在找 2027 年回職業賽場的隊伍，已簽經紀公司。",
@@ -992,7 +992,7 @@
     {
       "id": "LPL",
       "name": "LPL 中國",
-      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/12 版（LPL 多數 11/17 到期）。官宣：LPL 球隊官方微博與 Sheep Esports 時間軸，讀到台灣 12/24 20:21。",
+      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/12 版（LPL 多數 11/17 到期）。官宣：LPL 球隊官方微博與 Sheep Esports 時間軸，讀到台灣 12/25 20:25。",
       "misc": [],
       "teams": [
         {
@@ -2122,7 +2122,7 @@
     {
       "id": "LCP",
       "name": "LCP 太平洋",
-      "dataAsOf": "約期：Riot 官方合約庫 LCP 分頁 11/2 版。最新版 LCP 分頁改列選手居留身分，不含約期，所以約期停在 11/2。官宣：Sheep Esports 時間軸，讀到台灣 12/24 20:21。 CFO、DCG、GAM、MVK、TSW 官方 Facebook 讀到 12/24 20:21。",
+      "dataAsOf": "約期：Riot 官方合約庫 LCP 分頁 11/2 版。最新版 LCP 分頁改列選手居留身分，不含約期，所以約期停在 11/2。官宣：Sheep Esports 時間軸，讀到台灣 12/25 20:25。 CFO、DCG、GAM、MVK、TSW 官方 Facebook 讀到 12/25 20:25。",
       "misc": [
         {
           "t": "Riot 宣布 LCP 2027 改制：各隊回 PCS、VCS、LJL 打聯賽，表現好的再進 LCP。",
@@ -2247,9 +2247,11 @@
             {
               "n": "Pop9",
               "r": "野",
-              "s": "expired",
-              "lv": "gcd",
-              "note": "未官宣"
+              "s": "renewed",
+              "y": 2027,
+              "lv": "official",
+              "note": "DCG 官方 Facebook 宣布續約，2027 年續留（12/25）。公告未寫合約年限",
+              "src": "https://www.facebook.com/DeepCrossGaming"
             },
             {
               "n": "HongSuo",
@@ -2265,10 +2267,12 @@
             },
             {
               "n": "Feng",
-              "r": "下",
-              "s": "expired",
-              "lv": "gcd",
-              "note": "未官宣"
+              "r": "輔",
+              "s": "renewed",
+              "y": 2027,
+              "lv": "official",
+              "note": "DCG 官方 Facebook 宣布續約，2027 年由下路改打輔助（12/25）。公告未寫合約年限",
+              "src": "https://www.facebook.com/DeepCrossGaming"
             },
             {
               "n": "ShiauC",
@@ -2285,6 +2289,11 @@
           ],
           "logo": "logos/dcg.webp",
           "notes": [
+            {
+              "t": "Ratis 加入 DCG 2027 教練團隊（DCG 官方 Facebook，12/25）。",
+              "lv": "official",
+              "url": "https://www.facebook.com/DeepCrossGaming"
+            },
             {
               "t": "DCG 官方 Facebook 表示 2027 完整陣容已確認，待作業流程審核完成後公布（12/22）。",
               "lv": "official",
@@ -2697,7 +2706,7 @@
     {
       "id": "LEC",
       "name": "LEC 歐洲",
-      "dataAsOf": "約期：Riot 官方合約庫 EMEA 分頁 9/9 版，比較舊。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/24 20:21。口頭協議與新東家都只算報導。",
+      "dataAsOf": "約期：Riot 官方合約庫 EMEA 分頁 9/9 版，比較舊。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/25 20:25。口頭協議與新東家都只算報導。",
       "misc": [],
       "teams": [
         {
@@ -3710,7 +3719,7 @@
     {
       "id": "LCS",
       "name": "LCS 北美",
-      "dataAsOf": "約期：Riot 官方合約庫 Americas 分頁 10/27 版。官宣：Sheep Esports 時間軸，讀到台灣 12/24 20:21。",
+      "dataAsOf": "約期：Riot 官方合約庫 Americas 分頁 10/27 版。官宣：Sheep Esports 時間軸，讀到台灣 12/25 20:25。",
       "misc": [
         {
           "t": "OpTic Gaming 2027 以合作團隊身分加入 LCS，取代 Dignitas。Dignitas 保留席位所有權，期間由 Riot 管理。",
@@ -4041,9 +4050,9 @@
               "note": "FlyQuest 官方宣布結束合作（Sheep 官方轉發，11/25）。Shopify Rebellion 官方 X 公布 2027 陣容列入（12/2）",
               "nlv": "official",
               "next": {
-                "n": "待定",
+                "n": "Tactical",
                 "lv": "report",
-                "src": "https://www.sheepesports.com/en/articles/sources-zven-set-to-join-optic-after-breaking-flyquest-agreement/en"
+                "src": "https://www.sheepesports.com/en/articles/sources-tactical-set-to-join-flyquest-ahead-of-the-2027-lcs/en"
               }
             },
             {
