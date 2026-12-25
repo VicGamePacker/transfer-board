@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T20:21:00+08:00",
-  "updatedLabel": "2026/12/24 20:21（台灣時間）",
+  "updated": "2026-12-25T12:21:00+08:00",
+  "updatedLabel": "2026/12/25 12:21（台灣時間）",
   "leagues": [
     {
       "id": "LCK",
@@ -2273,9 +2273,14 @@
             {
               "n": "ShiauC",
               "r": "輔",
-              "s": "expired",
+              "s": "left",
               "lv": "official",
-              "note": "官方公告合約期滿（DCG Facebook，11/17 15:56）"
+              "note": "官方公告合約期滿（DCG Facebook，11/17 15:56）。GZ 官方 X 宣布 ShiauC 加入（12/24）",
+              "next": {
+                "n": "Ground Zero Gaming",
+                "lv": "official",
+                "srcX": "https://x.com/GroundZeroOCE/status/2135994569145594310"
+              }
             }
           ],
           "logo": "logos/dcg.webp",
@@ -2376,6 +2381,14 @@
               "lv": "official",
               "note": "GZ 官方 X 宣布加入打 2027（12/23）",
               "src": "https://x.com/GroundZeroOCE/status/2135650800995119564"
+            },
+            {
+              "n": "ShiauC",
+              "r": "輔",
+              "from": "Deep Cross Gaming",
+              "lv": "official",
+              "note": "GZ 官方 X 宣布加入打 2027（12/24）",
+              "src": "https://x.com/GroundZeroOCE/status/2135994569145594310"
             }
           ]
         },
