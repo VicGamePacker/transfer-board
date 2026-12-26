@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-25T20:25:00+08:00",
-  "updatedLabel": "2026/12/25 20:25（台灣時間）",
+  "updated": "2026-12-26T12:20:00+08:00",
+  "updatedLabel": "2026/12/26 12:20（台灣時間）",
   "leagues": [
     {
       "id": "LCK",
       "name": "LCK 韓國",
-      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/03 版。官宣：Sheep Esports 時間軸，讀到台灣 12/25 20:25，另讀 T1、HLE、Gen.G、Dplus KIA、BNK、NS 官方 X 到 12/25 20:25。",
+      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/03 版。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/26 12:20，另讀 T1、HLE、Gen.G、Dplus KIA、BNK、NS 官方 X 到 12/26 12:20。",
       "misc": [
         {
           "t": "Nuguri 正在找 2027 年回職業賽場的隊伍，已簽經紀公司。",
@@ -992,7 +992,7 @@
     {
       "id": "LPL",
       "name": "LPL 中國",
-      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/12 版（LPL 多數 11/17 到期）。官宣：LPL 球隊官方微博與 Sheep Esports 時間軸，讀到台灣 12/25 20:25。",
+      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/12 版（LPL 多數 11/17 到期）。官宣：LPL 球隊官方微博與 Sheep Esports 時間軸，微博讀到台灣 12/25 20:25，Leaguepedia 轉會頁讀到 12/26 12:20。",
       "misc": [],
       "teams": [
         {
@@ -1674,13 +1674,8 @@
               "r": "中",
               "s": "left",
               "lv": "official",
-              "note": "WE 官方微博公告離隊，恢復自由人（12/08 17:00）。報導：與 NAVI 口頭協議，接 Poby 中路（Sheep [SOURCES]，11/19）",
-              "nlv": "report",
-              "next": {
-                "n": "NAVI",
-                "lv": "report",
-                "src": "https://www.sheepesports.com/en/articles/sources-karis-set-to-join-navi-for-the-2027-lec-season/en"
-              },
+              "note": "WE 官方微博公告離隊，恢復自由人（12/08 17:00）。NAVI 官方宣布加入打 2027 LEC（12/25）",
+              "nlv": "official",
               "src": "https://weibo.com/1869429662/Rv0p34Hio"
             },
             {
@@ -2122,7 +2117,7 @@
     {
       "id": "LCP",
       "name": "LCP 太平洋",
-      "dataAsOf": "約期：Riot 官方合約庫 LCP 分頁 11/2 版。最新版 LCP 分頁改列選手居留身分，不含約期，所以約期停在 11/2。官宣：Sheep Esports 時間軸，讀到台灣 12/25 20:25。 CFO、DCG、GAM、MVK、TSW 官方 Facebook 讀到 12/25 20:25。",
+      "dataAsOf": "約期：Riot 官方合約庫 LCP 分頁 11/2 版。最新版 LCP 分頁改列選手居留身分，不含約期，所以約期停在 11/2。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/26 12:20。 CFO、DCG、GAM、MVK、TSW 官方 Facebook 讀到 12/26 12:20。",
       "misc": [
         {
           "t": "Riot 宣布 LCP 2027 改制：各隊回 PCS、VCS、LJL 打聯賽，表現好的再進 LCP。",
@@ -2706,7 +2701,7 @@
     {
       "id": "LEC",
       "name": "LEC 歐洲",
-      "dataAsOf": "約期：Riot 官方合約庫 EMEA 分頁 9/9 版，比較舊。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/25 20:25。口頭協議與新東家都只算報導。",
+      "dataAsOf": "約期：Riot 官方合約庫 EMEA 分頁 9/9 版，比較舊。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/26 12:20。口頭協議與新東家都只算報導。",
       "misc": [],
       "teams": [
         {
@@ -3238,7 +3233,7 @@
               "r": "下",
               "s": "left",
               "lv": "official",
-              "note": "Movistar KOI 官方公告結束合作（Sheep 轉述，11/17）",
+              "note": "Movistar KOI 官方公告結束合作（Sheep 轉述，11/17）。NAVI 官方宣布加入（12/25）",
               "nlv": "official",
               "next": {
                 "n": "Carzzy",
@@ -3651,9 +3646,9 @@
               "note": "官方公告結束合作（Sheep 轉述，11/18）。Solary 官方宣布加入（11/23）",
               "next": {
                 "n": "Zest",
-                "lv": "report",
-                "src": "https://www.sheepesports.com/en/articles/sources-zest-set-to-join-natus-vincere-for-lec-2027/en",
-                "srcX": "https://x.com/Sheep_Esports/status/2121369869991956832"
+                "lv": "official",
+                "src": "https://navi.gg/en/publications/navi-lol-roster-2027",
+                "srcX": "https://x.com/NAVILeague/status/2136480209801236965"
               },
               "nlv": "official"
             },
@@ -3662,7 +3657,10 @@
               "r": "野",
               "s": "until",
               "lv": "gcd",
-              "y": 2027
+              "y": 2027,
+              "note": "NAVI 官方公布 2027 陣容，留隊（12/25）",
+              "nlv": "official",
+              "src": "https://x.com/NAVILeague/status/2136480209801236965"
             },
             {
               "n": "Poby",
@@ -3670,8 +3668,15 @@
               "s": "until",
               "lv": "gcd",
               "y": 2027,
-              "note": "報導：NAVI 以 Rhilech 為核心重建，Poby 不在 2027 計畫內，由 Karis 接中路（Sheep [SOURCES]，10/28）",
-              "nlv": "report"
+              "note": "NAVI 官方公布 2027 陣容，列為非出賽名單（12/25）",
+              "nlv": "official",
+              "src": "https://navi.gg/en/publications/navi-lol-roster-2027",
+              "next": {
+                "n": "Karis",
+                "lv": "official",
+                "src": "https://navi.gg/en/publications/navi-lol-roster-2027",
+                "srcX": "https://x.com/NAVILeague/status/2136480209801236965"
+              }
             },
             {
               "n": "SamD",
@@ -3681,9 +3686,9 @@
               "note": "NAVI 官方 X 發 Thank You 圖，官方離隊（11/18）。Shifters 官方 X 宣布加入（12/23）",
               "next": {
                 "n": "Supa",
-                "lv": "report",
-                "src": "https://www.sheepesports.com/en/articles/sources-supa-set-to-join-natus-vincere-ahead-of-2027-lec-season/en",
-                "srcX": "https://x.com/Sheep_Esports/status/2120997822870806537"
+                "lv": "official",
+                "src": "https://navi.gg/en/publications/navi-lol-roster-2027",
+                "srcX": "https://x.com/NAVILeague/status/2136480209801236965"
               },
               "nlv": "official"
             },
@@ -3692,25 +3697,45 @@
               "r": "輔",
               "s": "until",
               "lv": "gcd",
-              "y": 2027
+              "y": 2027,
+              "note": "NAVI 官方公布 2027 陣容，留隊（12/25）",
+              "nlv": "official",
+              "src": "https://x.com/NAVILeague/status/2136480209801236965"
             }
           ],
           "notes": [
             {
-              "t": "報導：Supa 當 AD、CBLOL 冠軍上路 Zest 加入。",
-              "lv": "report",
-              "src": "Sheep"
+              "t": "NAVI 12/25 官方公布 2027 陣容：Zest、Rhilech、Karis、Supa、Parus。",
+              "lv": "official",
+              "src": "NAVI 官網",
+              "url": "https://navi.gg/en/publications/navi-lol-roster-2027"
             }
           ],
           "logo": "logos/navi.webp",
           "joins": [
             {
+              "n": "Zest",
+              "r": "上",
+              "from": "LOS",
+              "lv": "official",
+              "note": "NAVI 官方 X 與官網公布 2027 陣容，宣布加入（12/25）",
+              "src": "https://x.com/NAVILeague/status/2136480209801236965"
+            },
+            {
               "n": "Karis",
               "r": "中",
               "from": "Team WE",
-              "lv": "report",
-              "note": "報導：即將加入 NAVI 參加 2027 LEC，球隊未公告（Sheep X，11/19）",
-              "src": "https://x.com/Sheep_Esports/status/2123358739495288844"
+              "lv": "official",
+              "note": "NAVI 官方 X 與官網公布 2027 陣容，宣布加入（12/25）",
+              "src": "https://x.com/NAVILeague/status/2136480209801236965"
+            },
+            {
+              "n": "Supa",
+              "r": "下",
+              "from": "Movistar KOI",
+              "lv": "official",
+              "note": "NAVI 官方 X 與官網公布 2027 陣容，宣布加入（12/25）",
+              "src": "https://x.com/NAVILeague/status/2136480209801236965"
             }
           ]
         }
@@ -3719,7 +3744,7 @@
     {
       "id": "LCS",
       "name": "LCS 北美",
-      "dataAsOf": "約期：Riot 官方合約庫 Americas 分頁 10/27 版。官宣：Sheep Esports 時間軸，讀到台灣 12/25 20:25。",
+      "dataAsOf": "約期：Riot 官方合約庫 Americas 分頁 10/27 版。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/26 12:20。",
       "misc": [
         {
           "t": "OpTic Gaming 2027 以合作團隊身分加入 LCS，取代 Dignitas。Dignitas 保留席位所有權，期間由 Riot 管理。",
@@ -4734,7 +4759,7 @@
               "r": "上",
               "s": "left",
               "lv": "official",
-              "note": "LØS 官方 X 宣布離隊（11/24）。報導：去 NAVI",
+              "note": "LØS 官方 X 宣布離隊（11/24）。NAVI 官方宣布加入打 2027 LEC（12/25）",
               "src": "https://x.com/losgrandesgg/status/2125258340536287347"
             },
             {
