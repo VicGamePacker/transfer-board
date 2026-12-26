@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-26T12:20:00+08:00",
-  "updatedLabel": "2026/12/26 12:20（台灣時間）",
+  "updated": "2026-12-26T20:26:00+08:00",
+  "updatedLabel": "2026/12/26 20:26（台灣時間）",
   "leagues": [
     {
       "id": "LCK",
       "name": "LCK 韓國",
-      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/03 版。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/26 12:20，另讀 T1、HLE、Gen.G、Dplus KIA、BNK、NS 官方 X 到 12/26 12:20。",
+      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/03 版。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/26 20:26，另讀 T1、HLE、Gen.G、Dplus KIA、BNK、NS 官方 X 到 12/26 20:26。",
       "misc": [
         {
           "t": "Nuguri 正在找 2027 年回職業賽場的隊伍，已簽經紀公司。",
@@ -554,7 +554,8 @@
               "r": "中",
               "s": "left",
               "lv": "report",
-              "note": "報導：離隊（Cool-Style LCK 離隊名單，文中未列原始出處，球隊官方公告待確認，11/17）"
+              "note": "本人受訪表示 2027 去 LPL，隊伍未公布（Inven 專訪，12/10）",
+              "src": "https://www.inven.co.kr/webzine/news/?news=324420"
             },
             {
               "n": "deokdam",
@@ -992,7 +993,7 @@
     {
       "id": "LPL",
       "name": "LPL 中國",
-      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/12 版（LPL 多數 11/17 到期）。官宣：LPL 球隊官方微博與 Sheep Esports 時間軸，微博讀到台灣 12/25 20:25，Leaguepedia 轉會頁讀到 12/26 12:20。",
+      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/12 版（LPL 多數 11/17 到期）。官宣：LPL 球隊官方微博與 Sheep Esports 時間軸，Leaguepedia 轉會頁也讀，都讀到台灣 12/26 20:26。",
       "misc": [],
       "teams": [
         {
@@ -1215,9 +1216,10 @@
             {
               "n": "369",
               "r": "上",
-              "s": "expired",
-              "lv": "gcd",
-              "note": "未官宣"
+              "s": "left",
+              "lv": "official",
+              "note": "TES 官方微博公告離隊（12/26 12:00），尚無新東家",
+              "src": "https://weibo.com/5449734852/RxI8noIiB"
             },
             {
               "n": "Tian",
@@ -2117,7 +2119,7 @@
     {
       "id": "LCP",
       "name": "LCP 太平洋",
-      "dataAsOf": "約期：Riot 官方合約庫 LCP 分頁 11/2 版。最新版 LCP 分頁改列選手居留身分，不含約期，所以約期停在 11/2。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/26 12:20。 CFO、DCG、GAM、MVK、TSW 官方 Facebook 讀到 12/26 12:20。",
+      "dataAsOf": "約期：Riot 官方合約庫 LCP 分頁 11/2 版。最新版 LCP 分頁改列選手居留身分，不含約期，所以約期停在 11/2。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/26 20:26。 CFO、DCG、GAM、MVK、TSW 官方 Facebook 讀到 12/26 20:26。",
       "misc": [
         {
           "t": "Riot 宣布 LCP 2027 改制：各隊回 PCS、VCS、LJL 打聯賽，表現好的再進 LCP。",
@@ -2290,9 +2292,35 @@
               "url": "https://www.facebook.com/DeepCrossGaming"
             },
             {
-              "t": "DCG 官方 Facebook 表示 2027 完整陣容已確認，待作業流程審核完成後公布（12/22）。",
+              "t": "DCG 宣布 2027 陣容全員到齊：Driver、Pop9、Pretender、ChiCh1、Feng（DCG 官方 Facebook，12/26）。",
               "lv": "official",
-              "url": "https://www.facebook.com/DeepCrossGaming"
+              "url": "https://www.facebook.com/share/p/1SCMCaRp5R/"
+            }
+          ],
+          "joins": [
+            {
+              "n": "Driver",
+              "r": "上",
+              "from": "SillySilly Gaming",
+              "lv": "official",
+              "note": "DCG 官方 Facebook 宣布加入（12/26），原隊依 Leaguepedia",
+              "src": "https://www.facebook.com/share/p/1SCMCaRp5R/"
+            },
+            {
+              "n": "Pretender",
+              "r": "中",
+              "from": "Frank Esports",
+              "lv": "official",
+              "note": "DCG 官方 Facebook 宣布加入（12/25），原隊依 Leaguepedia",
+              "src": "https://www.facebook.com/share/p/1ETGJxztqZ/"
+            },
+            {
+              "n": "ChiCh1",
+              "r": "下",
+              "from": "LIT Team",
+              "lv": "official",
+              "note": "DCG 官方 Facebook 宣布加入（12/25），原隊依 Leaguepedia",
+              "src": "https://www.facebook.com/share/p/1EMr5KHS8N/"
             }
           ]
         },
@@ -2316,28 +2344,36 @@
               "r": "野",
               "s": "expired",
               "lv": "gcd",
-              "note": "未官宣"
+              "note": "Leaguepedia 列為離隊（12/23）。GZ 官方 X 宣布 2027 名單敲定，五個位置都換新選手（12/24）",
+              "nlv": "report",
+              "src": "https://x.com/GroundZeroOCE/status/2136055684525367454"
             },
             {
               "n": "Uniboy",
               "r": "中",
               "s": "expired",
               "lv": "gcd",
-              "note": "未官宣"
+              "note": "Leaguepedia 列為離隊（12/22）。GZ 官方 X 宣布 2027 名單敲定，五個位置都換新選手（12/24）",
+              "nlv": "report",
+              "src": "https://x.com/GroundZeroOCE/status/2136055684525367454"
             },
             {
               "n": "Betty",
               "r": "下",
               "s": "expired",
               "lv": "gcd",
-              "note": "未官宣"
+              "note": "Leaguepedia 列為離隊（12/22）。GZ 官方 X 宣布 2027 名單敲定，五個位置都換新選手（12/24）",
+              "nlv": "report",
+              "src": "https://x.com/GroundZeroOCE/status/2136055684525367454"
             },
             {
               "n": "Kaiwing",
               "r": "輔",
               "s": "expired",
               "lv": "gcd",
-              "note": "未官宣"
+              "note": "Leaguepedia 列為離隊（12/23）。GZ 官方 X 宣布 2027 名單敲定，五個位置都換新選手（12/24）",
+              "nlv": "report",
+              "src": "https://x.com/GroundZeroOCE/status/2136055684525367454"
             }
           ],
           "notes": [
@@ -2701,7 +2737,7 @@
     {
       "id": "LEC",
       "name": "LEC 歐洲",
-      "dataAsOf": "約期：Riot 官方合約庫 EMEA 分頁 9/9 版，比較舊。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/26 12:20。口頭協議與新東家都只算報導。",
+      "dataAsOf": "約期：Riot 官方合約庫 EMEA 分頁 9/9 版，比較舊。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/26 20:26。口頭協議與新東家都只算報導。",
       "misc": [],
       "teams": [
         {
@@ -3744,7 +3780,7 @@
     {
       "id": "LCS",
       "name": "LCS 北美",
-      "dataAsOf": "約期：Riot 官方合約庫 Americas 分頁 10/27 版。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/26 12:20。",
+      "dataAsOf": "約期：Riot 官方合約庫 Americas 分頁 10/27 版。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/26 20:26。",
       "misc": [
         {
           "t": "OpTic Gaming 2027 以合作團隊身分加入 LCS，取代 Dignitas。Dignitas 保留席位所有權，期間由 Riot 管理。",
