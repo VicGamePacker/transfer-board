@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-26T20:26:00+08:00",
-  "updatedLabel": "2026/12/26 20:26（台灣時間）",
+  "updated": "2026-12-27T12:23:00+08:00",
+  "updatedLabel": "2026/12/27 12:23（台灣時間）",
   "leagues": [
     {
       "id": "LCK",
       "name": "LCK 韓國",
-      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/03 版。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/26 20:26，另讀 T1、HLE、Gen.G、Dplus KIA、BNK、NS 官方 X 到 12/26 20:26。",
+      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/03 版。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/27 12:23，另讀 T1、HLE、Gen.G、Dplus KIA、BNK、NS 官方 X 到 12/27 12:23。",
       "misc": [
         {
           "t": "Nuguri 正在找 2027 年回職業賽場的隊伍，已簽經紀公司。",
@@ -993,7 +993,7 @@
     {
       "id": "LPL",
       "name": "LPL 中國",
-      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/12 版（LPL 多數 11/17 到期）。官宣：LPL 球隊官方微博與 Sheep Esports 時間軸，Leaguepedia 轉會頁也讀，都讀到台灣 12/26 20:26。",
+      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/12 版（LPL 多數 11/17 到期）。官宣：LPL 球隊官方微博與 Sheep Esports 時間軸，Leaguepedia 轉會頁也讀，都讀到台灣 12/27 12:23。",
       "misc": [],
       "teams": [
         {
@@ -1241,9 +1241,10 @@
             {
               "n": "JackeyLove",
               "r": "下",
-              "s": "expired",
-              "lv": "gcd",
-              "note": "未官宣"
+              "s": "left",
+              "lv": "official",
+              "note": "TES 官方微博公告離隊，結束七個賽季的合作（12/27 12:00），尚無新東家",
+              "src": "https://weibo.com/5449734852/RxRyIe5hc"
             },
             {
               "n": "Zhuo",
@@ -2119,7 +2120,7 @@
     {
       "id": "LCP",
       "name": "LCP 太平洋",
-      "dataAsOf": "約期：Riot 官方合約庫 LCP 分頁 11/2 版。最新版 LCP 分頁改列選手居留身分，不含約期，所以約期停在 11/2。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/26 20:26。 CFO、DCG、GAM、MVK、TSW 官方 Facebook 讀到 12/26 20:26。",
+      "dataAsOf": "約期：Riot 官方合約庫 LCP 分頁 11/2 版。最新版 LCP 分頁改列選手居留身分，不含約期，所以約期停在 11/2。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/27 12:23。 CFO、DCG、GAM、MVK、TSW 官方 Facebook 讀到 12/27 12:23。",
       "misc": [
         {
           "t": "Riot 宣布 LCP 2027 改制：各隊回 PCS、VCS、LJL 打聯賽，表現好的再進 LCP。",
@@ -2737,8 +2738,15 @@
     {
       "id": "LEC",
       "name": "LEC 歐洲",
-      "dataAsOf": "約期：Riot 官方合約庫 EMEA 分頁 9/9 版，比較舊。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/26 20:26。口頭協議與新東家都只算報導。",
-      "misc": [],
+      "dataAsOf": "約期：Riot 官方合約庫 EMEA 分頁 9/9 版，比較舊。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/27 12:23。口頭協議與新東家都只算報導。",
+      "misc": [
+        {
+          "t": "報導：前 LEC 下路 Comp 將加入德國 Prime League 的 Eintracht Spandau 打 2027（Sheep [SOURCES]，12/27）。",
+          "lv": "report",
+          "src": "Sheep Esports，12/27",
+          "url": "https://x.com/Sheep_Esports/status/2136902379576709259"
+        }
+      ],
       "teams": [
         {
           "name": "G2 Esports",
@@ -3780,7 +3788,7 @@
     {
       "id": "LCS",
       "name": "LCS 北美",
-      "dataAsOf": "約期：Riot 官方合約庫 Americas 分頁 10/27 版。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/26 20:26。",
+      "dataAsOf": "約期：Riot 官方合約庫 Americas 分頁 10/27 版。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/27 12:23。",
       "misc": [
         {
           "t": "OpTic Gaming 2027 以合作團隊身分加入 LCS，取代 Dignitas。Dignitas 保留席位所有權，期間由 Riot 管理。",
