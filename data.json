@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-27T12:23:00+08:00",
-  "updatedLabel": "2026/12/27 12:23（台灣時間）",
+  "updated": "2026-12-27T20:22:00+08:00",
+  "updatedLabel": "2026/12/27 20:22（台灣時間）",
   "leagues": [
     {
       "id": "LCK",
       "name": "LCK 韓國",
-      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/03 版。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/27 12:23，另讀 T1、HLE、Gen.G、Dplus KIA、BNK、NS 官方 X 到 12/27 12:23。",
+      "dataAsOf": "合約約期：Riot 官方合約庫 2026/12/08 版。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/27 20:22，另讀 T1、HLE、Gen.G、Dplus KIA、BNK、NS 官方 X 到 12/27 20:22。",
       "misc": [
         {
           "t": "Nuguri 正在找 2027 年回職業賽場的隊伍，已簽經紀公司。",
@@ -608,41 +608,41 @@
               "n": "Casting",
               "r": "上",
               "s": "renewed",
-              "y": 2027,
-              "lv": "report",
-              "note": "報導：10 月全員續約，至少打 2027（Inven Global 11/17；Sheep）。BRION 官方貼文原文未找到"
+              "y": 2028,
+              "lv": "gcd",
+              "note": "Riot 合約庫 12/8 版列約到 2028。報導：10 月全員續約（Inven Global 11/17；Sheep），BRION 官方貼文原文未找到"
             },
             {
               "n": "GIDEON",
               "r": "野",
               "s": "renewed",
               "y": 2027,
-              "lv": "report",
-              "note": "報導：10 月全員續約，至少打 2027（Inven Global 11/17；Sheep）。BRION 官方貼文原文未找到"
+              "lv": "gcd",
+              "note": "Riot 合約庫 12/8 版列約到 2027。報導：10 月全員續約（Inven Global 11/17；Sheep），BRION 官方貼文原文未找到"
             },
             {
               "n": "Roamer",
               "r": "中",
               "s": "renewed",
               "y": 2027,
-              "lv": "report",
-              "note": "報導：10 月全員續約，至少打 2027（Inven Global 11/17；Sheep）。BRION 官方貼文原文未找到"
+              "lv": "gcd",
+              "note": "Riot 合約庫 12/8 版列約到 2027。報導：10 月全員續約（Inven Global 11/17；Sheep），BRION 官方貼文原文未找到"
             },
             {
               "n": "Teddy",
               "r": "下",
               "s": "renewed",
               "y": 2027,
-              "lv": "report",
-              "note": "報導：10 月全員續約，至少打 2027（Inven Global 11/17；Sheep）。BRION 官方貼文原文未找到"
+              "lv": "gcd",
+              "note": "Riot 合約庫 12/8 版列約到 2027。報導：10 月全員續約（Inven Global 11/17；Sheep），BRION 官方貼文原文未找到"
             },
             {
               "n": "Namgung",
               "r": "輔",
               "s": "renewed",
               "y": 2027,
-              "lv": "report",
-              "note": "報導：10 月全員續約，至少打 2027（Inven Global 11/17；Sheep）。BRION 官方貼文原文未找到"
+              "lv": "gcd",
+              "note": "Riot 合約庫 12/8 版列約到 2027。報導：10 月全員續約（Inven Global 11/17；Sheep），BRION 官方貼文原文未找到"
             }
           ],
           "logo": "logos/bro.webp",
@@ -993,7 +993,7 @@
     {
       "id": "LPL",
       "name": "LPL 中國",
-      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/12 版（LPL 多數 11/17 到期）。官宣：LPL 球隊官方微博與 Sheep Esports 時間軸，Leaguepedia 轉會頁也讀，都讀到台灣 12/27 12:23。",
+      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/12 版（LPL 多數 11/17 到期）。官宣：LPL 球隊官方微博與 Sheep Esports 時間軸，Leaguepedia 轉會頁也讀，都讀到台灣 12/27 20:22。",
       "misc": [],
       "teams": [
         {
@@ -2120,7 +2120,7 @@
     {
       "id": "LCP",
       "name": "LCP 太平洋",
-      "dataAsOf": "約期：Riot 官方合約庫 LCP 分頁 11/2 版。最新版 LCP 分頁改列選手居留身分，不含約期，所以約期停在 11/2。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/27 12:23。 CFO、DCG、GAM、MVK、TSW 官方 Facebook 讀到 12/27 12:23。",
+      "dataAsOf": "約期：Riot 官方合約庫 LCP 分頁 12/20 版。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/27 20:22。 CFO、DCG、GAM、MVK、TSW 官方 Facebook 讀到 12/27 20:22。",
       "misc": [
         {
           "t": "Riot 宣布 LCP 2027 改制：各隊回 PCS、VCS、LJL 打聯賽，表現好的再進 LCP。",
@@ -2440,9 +2440,9 @@
               "n": "Kiaya",
               "r": "上",
               "s": "renewed",
-              "y": 2027,
+              "y": 2028,
               "lv": "official",
-              "note": "11/18 曾宣布合約結束，12/01 官方重簽，在隊第九年；約期未公布，至少含 2027（Sheep 轉述官方）",
+              "note": "11/18 曾宣布合約結束，12/01 官方重簽，在隊第九年（Sheep 轉述官方）。Riot 合約庫 12/20 版列約到 2028",
               "src": "https://x.com/Sheep_Esports/status/2127688774578503877"
             },
             {
@@ -2738,7 +2738,7 @@
     {
       "id": "LEC",
       "name": "LEC 歐洲",
-      "dataAsOf": "約期：Riot 官方合約庫 EMEA 分頁 9/9 版，比較舊。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/27 12:23。口頭協議與新東家都只算報導。",
+      "dataAsOf": "約期：Riot 官方合約庫 EMEA 分頁 12/15 版。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/27 20:22。口頭協議與新東家都只算報導。",
       "misc": [
         {
           "t": "報導：前 LEC 下路 Comp 將加入德國 Prime League 的 Eintracht Spandau 打 2027。",
@@ -3788,7 +3788,7 @@
     {
       "id": "LCS",
       "name": "LCS 北美",
-      "dataAsOf": "約期：Riot 官方合約庫 Americas 分頁 10/27 版。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/27 12:23。",
+      "dataAsOf": "約期：Riot 官方合約庫 Americas 分頁 12/18 版。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/27 20:22。",
       "misc": [
         {
           "t": "OpTic Gaming 2027 以合作團隊身分加入 LCS，取代 Dignitas。Dignitas 保留席位所有權，期間由 Riot 管理。",
@@ -4077,7 +4077,7 @@
               "lv": "official",
               "next": {
                 "n": "Zamudo",
-                "lv": "report",
+                "lv": "gcd",
                 "src": "https://www.sheepesports.com/en/articles/sources-zamudo-set-to-join-flyquest-for-lcs-2027/en",
                 "srcX": "https://x.com/Sheep_Esports/status/2122471665267527691"
               },
@@ -4093,7 +4093,7 @@
               "nlv": "official",
               "next": {
                 "n": "Yukino",
-                "lv": "report",
+                "lv": "gcd",
                 "srcX": "https://x.com/Sheep_Esports/status/2123468848993325304"
               },
               "src": "https://x.com/Sheep_Esports/status/2127525670691418377"
@@ -4107,7 +4107,7 @@
               "nlv": "official",
               "next": {
                 "n": "Hwichan",
-                "lv": "report",
+                "lv": "gcd",
                 "srcX": "https://x.com/Sheep_Esports/status/2123275796793921907"
               }
             },
@@ -4120,7 +4120,7 @@
               "nlv": "official",
               "next": {
                 "n": "Tactical",
-                "lv": "report",
+                "lv": "gcd",
                 "src": "https://www.sheepesports.com/en/articles/sources-tactical-set-to-join-flyquest-ahead-of-the-2027-lcs/en"
               }
             },
@@ -4149,6 +4149,11 @@
               "lv": "report",
               "src": "Sheep X，12/3",
               "url": "https://x.com/Sheep_Esports/status/2128293929120329817"
+            },
+            {
+              "t": "Riot 合約庫 12/18 版列入 2027 陣容：Zamudo、Yukino、Tactical、Cryogen 約到 2028，Hwichan 約到 2029。FlyQuest 未公告。",
+              "lv": "gcd",
+              "url": "https://docs.google.com/spreadsheets/d/1Y7k5kQ2AegbuyiGwEPsa62e883FYVtHqr6UVut9RC4o/pubhtml"
             }
           ],
           "logo": "logos/fly.webp",
@@ -4157,8 +4162,8 @@
               "n": "Tactical",
               "r": "下",
               "from": "Cloud9",
-              "lv": "report",
-              "note": "報導：加入 FlyQuest 補上 Zven 的缺，LCS 選手轉會期收尾（Sheep [SOURCES]，12/3），FlyQuest 未公告",
+              "lv": "gcd",
+              "note": "Riot 合約庫 12/18 版列入 FlyQuest，約到 2028，球隊未公告。報導：加入 FlyQuest 補上 Zven 的缺，LCS 選手轉會期收尾（Sheep [SOURCES]，12/3）",
               "src": "https://www.sheepesports.com/en/articles/sources-tactical-set-to-join-flyquest-ahead-of-the-2027-lcs/en"
             }
           ]
@@ -4534,23 +4539,23 @@
               "n": "KryRa",
               "r": "野",
               "from": "Disguised",
-              "lv": "report",
-              "note": "報導：加入 OpTic，是第一位確定的選手（Sheep X，11/20）",
+              "lv": "gcd",
+              "note": "Riot 合約庫 12/18 版列入 OpTic，約到 2028，球隊未公告。報導：加入 OpTic，是第一位確定的選手（Sheep X，11/20）",
               "src": "https://x.com/Sheep_Esports/status/2124569526092349679"
             },
             {
               "n": "Toasty",
               "r": "中",
               "from": "G2 NORD",
-              "lv": "report",
-              "note": "報導：加入 OpTic（Sheep）",
+              "lv": "gcd",
+              "note": "Riot 合約庫 12/18 版列入 OpTic，約到 2028，球隊未公告。報導：加入 OpTic（Sheep）",
               "src": "https://www.sheepesports.com/en/articles/sources-toasty-set-to-join-optic-gaming-in-the-lcs/en"
             },
             {
               "n": "Zven",
               "r": "下",
-              "lv": "report",
-              "note": "報導：推翻與 FlyQuest 的口頭協議，改加入 OpTic（Sheep [SOURCES]，11/25），球隊未公告",
+              "lv": "gcd",
+              "note": "Riot 合約庫 12/18 版列入 OpTic，約到 2028，球隊未公告。報導：推翻與 FlyQuest 的口頭協議，改加入 OpTic（Sheep [SOURCES]，11/25）",
               "src": "https://www.sheepesports.com/en/articles/sources-zven-set-to-join-optic-after-breaking-flyquest-agreement/en",
               "from": "自由球員"
             },
@@ -4558,16 +4563,16 @@
               "n": "Dhokla",
               "r": "上",
               "from": "LYON",
-              "lv": "report",
-              "note": "報導：回到八年前首次打 LCS 的戰隊（Sheep [SOURCES]，12/1），OpTic 未公告",
+              "lv": "gcd",
+              "note": "Riot 合約庫 12/18 版列入 OpTic，約到 2028，球隊未公告。報導：回到八年前首次打 LCS 的戰隊（Sheep [SOURCES]，12/1）",
               "src": "https://x.com/Sheep_Esports/status/2127891314931048513"
             },
             {
               "n": "Isles",
               "r": "輔",
               "from": "LYON",
-              "lv": "report",
-              "note": "報導：加入 OpTic，與 Dhokla 重聚（Sheep [SOURCES]，12/1），OpTic 未公告",
+              "lv": "gcd",
+              "note": "Riot 合約庫 12/18 版列入 OpTic，約到 2028，球隊未公告。報導：加入 OpTic，與 Dhokla 重聚（Sheep [SOURCES]，12/1）",
               "src": "https://x.com/Sheep_Esports/status/2127900108864024771"
             }
           ]
@@ -4577,7 +4582,7 @@
     {
       "id": "CBLOL",
       "name": "CBLOL 巴西",
-      "dataAsOf": "合約約期：Riot 官方合約庫 Americas 分頁 10/27 版，只收一軍名單。官宣：看各隊官方 X 與 Sheep Esports。",
+      "dataAsOf": "合約約期：Riot 官方合約庫 Americas 分頁 12/18 版，只收一軍名單。官宣：看各隊官方 X 與 Sheep Esports。",
       "misc": [],
       "teams": [
         {
@@ -5200,7 +5205,7 @@
     {
       "name": "Riot Global Contract Database（官方合約庫）",
       "url": "https://docs.google.com/spreadsheets/d/1Y7k5kQ2AegbuyiGwEPsa62e883FYVtHqr6UVut9RC4o/pubhtml",
-      "desc": "約期以此為準。LCK 11/3 版、LPL 11/12 版、LCP 11/2 版、EMEA 9/9 版、Americas 10/27 版，只取暱稱、隊伍、到期日。"
+      "desc": "約期以此為準。LCK 12/8 版、LPL 11/12 版、LCP 12/20 版、EMEA 12/15 版、Americas 12/18 版，只取暱稱、隊伍、到期日。"
     },
     {
       "name": "Sheep Esports X",
