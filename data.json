@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-30T12:23:00+08:00",
-  "updatedLabel": "2026/12/30 12:51（台灣時間）",
+  "updated": "2026-12-30T20:22:00+08:00",
+  "updatedLabel": "2026/12/30 20:22（台灣時間）",
   "leagues": [
     {
       "id": "LCK",
       "name": "LCK 韓國",
-      "dataAsOf": "合約約期：Riot 官方合約庫 2026/12/08 版。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/30 12:23，另讀 T1、HLE、Gen.G、Dplus KIA、BNK、NS 官方 X 到 12/30 12:23。",
+      "dataAsOf": "合約約期：Riot 官方合約庫 2026/12/08 版。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/30 20:22，另讀 T1、HLE、Gen.G、Dplus KIA、BNK、NS 官方 X 到 12/30 20:22。",
       "misc": [
         {
           "t": "Nuguri 正在找 2027 年回職業賽場的隊伍，已簽經紀公司。",
@@ -387,6 +387,12 @@
               "lv": "official",
               "src": "LCK 官方（Sheep 轉述）",
               "url": "https://x.com/Sheep_Esports/status/2135294821119951312"
+            },
+            {
+              "t": "LCK 宣布已與 DK 營運公司達成協議，取得出售現有 LCK 席位的權利，出售款項優先支付欠選手與教練的款項。聯盟找買家時會優先移轉現有選手與教練合約並保留隊名；2027 LCK Cup 維持 10 隊（12/30）。",
+              "lv": "official",
+              "src": "LCK 聲明（Inven Global 轉述）",
+              "url": "https://www.invenglobal.com/articles/30657/lck-secures-sale-rights-for-dplus-kias-league-slot"
             }
           ],
           "joins": [
@@ -993,7 +999,7 @@
     {
       "id": "LPL",
       "name": "LPL 中國",
-      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/12 版（LPL 多數 11/17 到期）。官宣：LPL 球隊官方微博與 Sheep Esports 時間軸，Leaguepedia 轉會頁也讀，都讀到台灣 12/30 12:23。 部分空缺依 LOL丶诺诺 轉會期總結影片（12/23）補為報導。",
+      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/12 版（LPL 多數 11/17 到期）。官宣：LPL 球隊官方微博與 Sheep Esports 時間軸，Leaguepedia 轉會頁也讀，都讀到台灣 12/30 20:22。 部分空缺依 LOL丶诺诺 轉會期總結影片（12/23）補為報導。",
       "misc": [],
       "teams": [
         {
@@ -1770,9 +1776,9 @@
               "n": "Moham",
               "r": "輔",
               "from": "Weibo Gaming",
-              "lv": "report",
-              "note": "LOL丶诺诺 轉會期總結影片（12/23）列入 2027 陣容",
-              "src": "https://www.youtube.com/watch?v=wdQpiNvdSCo"
+              "lv": "official",
+              "note": "WE 官方微博公告加入（12/30）",
+              "src": "https://weibo.com/1869429662/RykCUnPBv"
             }
           ]
         },
@@ -2319,7 +2325,7 @@
     {
       "id": "LCP",
       "name": "LCP 太平洋",
-      "dataAsOf": "約期：Riot 官方合約庫 LCP 分頁 12/20 版。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/30 12:23。 CFO、DCG、GAM、MVK、TSW 官方 Facebook 讀到 12/30 12:23。",
+      "dataAsOf": "約期：Riot 官方合約庫 LCP 分頁 12/20 版。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/30 20:22。 CFO、DCG、GAM、MVK、TSW 官方 Facebook 讀到 12/30 20:22。",
       "misc": [
         {
           "t": "Riot 宣布 LCP 2027 改制：各隊回 PCS、VCS、LJL 打聯賽，表現好的再進 LCP。",
@@ -2944,7 +2950,7 @@
     {
       "id": "LEC",
       "name": "LEC 歐洲",
-      "dataAsOf": "約期：Riot 官方合約庫 EMEA 分頁 12/15 版。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/30 12:23。口頭協議與新東家都只算報導。",
+      "dataAsOf": "約期：Riot 官方合約庫 EMEA 分頁 12/15 版。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/30 20:22。口頭協議與新東家都只算報導。",
       "misc": [
         {
           "t": "報導：前 LEC 下路 Comp 將加入德國 Prime League 的 Eintracht Spandau 打 2027。",
@@ -3994,7 +4000,7 @@
     {
       "id": "LCS",
       "name": "LCS 北美",
-      "dataAsOf": "約期：Riot 官方合約庫 Americas 分頁 12/18 版。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/30 12:23。",
+      "dataAsOf": "約期：Riot 官方合約庫 Americas 分頁 12/18 版。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/30 20:22。",
       "misc": [
         {
           "t": "OpTic Gaming 2027 以合作團隊身分加入 LCS，取代 Dignitas。Dignitas 保留席位所有權，期間由 Riot 管理。",
