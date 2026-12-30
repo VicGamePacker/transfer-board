@@ -1,4 +1,5 @@
-"""從 Leaguepedia 抓選手 96px 頭像到 avatars/，對照表寫進 avatars.json。
+"""從 Leaguepedia 抓選手 96px 頭像到 avatars/，對照表寫進 avatars.json；
+比對到的選手頁名稱寫進 players.json（看板上的名字連到那一頁）。
 用法：python -I fetch_avatars.py          只抓還沒有的人
 圖片是外部下載檔，只存進 avatars/，檔名用雜湊，不用對方給的字串。
 """
@@ -121,7 +122,9 @@ def pick_page(teams, role, cands):
 def main():
     out_file = ROOT / "avatars.json"
     have = json.loads(out_file.read_text(encoding="utf-8")) if out_file.exists() else {}
-    want = {k: v for k, v in wanted().items() if k not in have}
+    pages_file = ROOT / "players.json"
+    pages = json.loads(pages_file.read_text(encoding="utf-8")) if pages_file.exists() else {}
+    want = {k: v for k, v in wanted().items() if k not in have or k not in pages}
     print("要找", len(want), "人次", flush=True)
     if not want:
         return
@@ -144,6 +147,9 @@ def main():
             page[k] = p
     print("對到選手頁", len(page), "查無此名", len(unknown), "同名分不出", len(unsure), flush=True)
     print("同名分不出：", " ".join(unsure))
+    pages.update(page)
+    pages_file.write_text(json.dumps(pages, ensure_ascii=False, indent=1), encoding="utf-8")
+    page = {k: p for k, p in page.items() if k not in have}
     imgs = {}
     # 只要 2024 年以後的照片：舊照多半是同名的退役選手
     recent = " AND (" + " OR ".join(f"FileName LIKE '%{y}%'" for y in (2024, 2025, 2026, 2027)) + ")"

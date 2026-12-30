@@ -142,6 +142,9 @@ h1{margin:6px 0 10px;font-size:clamp(28px,6vw,54px);font-weight:900;line-height:
 .pname{display:block;font-weight:800;font-size:14px;margin-top:5px;overflow-wrap:anywhere;line-height:1.25}
 .alt{display:block;font-size:11px;color:var(--muted);line-height:1.3;overflow-wrap:anywhere}
 .slot.has{cursor:pointer}
+.wiki{color:inherit;text-decoration:none}
+.wiki:hover,.wiki:focus-visible{text-decoration:underline;text-underline-offset:3px}
+.slot.has:hover .was .wiki,.slot.open .was .wiki,body.ghosts .was .wiki{pointer-events:auto}
 .was{position:absolute;z-index:4;left:50%;top:-10px;transform:translateX(6px) scale(.6);opacity:0;pointer-events:none;transition:.16s;display:flex;gap:3px}
 .was figure{margin:0;text-align:center}
 .was .face{width:40px;height:40px;border-color:#59627a;box-shadow:0 4px 14px #000a}
@@ -226,7 +229,7 @@ footer{padding:14px 0 48px;color:var(--muted);font-size:13px}
     <label class="sr" for="q">搜尋隊伍或選手</label>
     <input class="search" id="q" type="search" placeholder="搜尋隊伍或選手，例如 Zeus">
     <button class="toggle" id="ghosts" type="button" aria-pressed="false">顯示 2026 對照</button>
-    <div class="legend"><span><i></i>官宣或合約庫</span><span><i class="r"></i>報導</span><span><i class="n"></i>新加入</span><span>滑上去或點一下看 2026 是誰</span></div>
+    <div class="legend"><span><i></i>官宣或合約庫</span><span><i class="r"></i>報導</span><span><i class="n"></i>新加入</span><span>滑上去或點一下看 2026 是誰</span><span>點名字看選手資料</span></div>
   </div>
   <div class="cols" aria-hidden="true"><span id="gradehead">遊者評價</span><span></span><span>上</span><span>野</span><span>中</span><span>下</span><span>輔</span><span></span></div>
   <main id="list" aria-live="polite"></main>
@@ -258,7 +261,7 @@ footer{padding:14px 0 48px;color:var(--muted);font-size:13px}
 (function(){
   var POS = ["上","野","中","下","輔"], SURE = ["official","gcd"], LV = {official:"官方", gcd:"合約庫", report:"報導"};
   var ORDER = {S:0, A:1, B:2, C:3, "?":4};
-  var data, meta, ratings, avatars, cur = "LCK", query = "";
+  var data, meta, ratings, avatars, players, cur = "LCK", query = "";
 
   function el(tag, cls, text){ var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
   function add(p){ for (var i=1;i<arguments.length;i++) p.appendChild(arguments[i]); return p; }
@@ -302,6 +305,18 @@ footer{padding:14px 0 48px;color:var(--muted);font-size:13px}
   }
 
   var SIL = '<svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" fill="#20283a"/><circle cx="32" cy="25" r="12" fill="#56617d"/><path d="M9 64c2-17 12-23 23-23s21 6 23 23z" fill="#56617d"/></svg>';
+  // 名字連到 Leaguepedia 選手頁；players.json 沒對到的（同名分不出）改連站內搜尋，不猜是哪一位
+  function wiki(team, name){
+    var p = players[team.name + "|" + name];
+    var a = link(name, "https://lol.fandom.com/wiki/" + (p ? encodeURIComponent(p.replace(/ /g, "_")) : "Special:Search?search=" + encodeURIComponent(name)));
+    a.className = "wiki"; a.addEventListener("click", function(e){ e.stopPropagation(); });
+    return a;
+  }
+  function named(tagName, cls, team, names){
+    var x = el(tagName, cls);
+    names.forEach(function(n, i){ if (i) x.appendChild(document.createTextNode("、")); x.appendChild(wiki(team, n)); });
+    return x;
+  }
   function face(team, name, cls){
     var f = el("span", "face " + (cls || "")), src = avatars[team.name + "|" + name];
     function sil(){ f.insertAdjacentHTML("afterbegin", SIL); }
@@ -319,12 +334,12 @@ footer{padding:14px 0 48px;color:var(--muted);font-size:13px}
         f.title = x.n + "（" + LV[x.lv] + (x.isNew && x.from ? "，從 " + x.from : "") + "）";
         faces.appendChild(f);
       });
-      add(s, faces, el("span", "pname", xs[0].n));
-      if (xs.length > 1) s.appendChild(el("span", "alt", xs.slice(1).map(function(x){ return x.n; }).join("、")));
+      add(s, faces, named("span", "pname", team, [xs[0].n]));
+      if (xs.length > 1) s.appendChild(named("span", "alt", team, xs.slice(1).map(function(x){ return x.n; })));
     }
     if (old.length) {
       var was = el("div", "was" + (old.length > 1 ? " two" : ""));
-      old.forEach(function(n){ var fg = el("figure"); add(fg, face(team, n), el("figcaption", null, n)); was.appendChild(fg); });
+      old.forEach(function(n){ var fg = el("figure"); add(fg, face(team, n), named("figcaption", null, team, [n])); was.appendChild(fg); });
       s.appendChild(was); s.classList.add("has"); s.tabIndex = 0;
       s.setAttribute("aria-label", pos + " " + (xs[0] ? xs[0].n : "待補") + "，2026 是 " + old.join("、"));
       s.addEventListener("click", function(){ var on = !s.classList.contains("open"); document.querySelectorAll(".slot.open").forEach(function(o){ o.classList.remove("open"); }); s.classList.toggle("open", on); });
@@ -338,7 +353,7 @@ footer{padding:14px 0 48px;color:var(--muted);font-size:13px}
       var li = el("li"), what = el("span", "what");
       add(what, tag(lv), document.createTextNode(note || ""));
       if (/^http/.test(url || "")) { what.appendChild(document.createTextNode(" ")); what.appendChild(link("來源", url)); }
-      add(li, el("span", null, r || "?"), el("b", null, name), el("span", null, state), what);
+      add(li, el("span", null, r || "?"), named("b", null, team, [name]), el("span", null, state), what);
       ul.appendChild(li);
     }
     team.players.forEach(function(p){
@@ -579,8 +594,8 @@ footer{padding:14px 0 48px;color:var(--muted);font-size:13px}
   window.addEventListener("hashchange", function(){ if (data) { fromHash(); render(); } });
 
   function json(u, fallback){ return fetch(u, {cache:"no-cache"}).then(function(r){ if (!r.ok) throw new Error(u); return r.json(); }).catch(function(e){ if (fallback) return fallback; throw e; }); }
-  Promise.all([json("data.json"), json("meta.json"), json("ratings.json", {grades:{}}), json("avatars.json", {})]).then(function(a){
-    data = a[0]; meta = a[1]; ratings = a[2]; avatars = a[3];
+  Promise.all([json("data.json"), json("meta.json"), json("ratings.json", {grades:{}}), json("avatars.json", {}), json("players.json", {})]).then(function(a){
+    data = a[0]; meta = a[1]; ratings = a[2]; avatars = a[3]; players = a[4];
     fromHash(); renderStatic(); render();
     // 給核對用：和 roster-pack.py 的結果比對
     window.__rows = function(){ var out = []; var keep = cur; data.leagues.forEach(function(l){ rows(l).forEach(function(r){ POS.forEach(function(p){ out.push(l.id + "|" + r.t.name + "|" + p + "|" + r.R[p].map(function(x){ return x.n; }).sort().join(",")); }); }); }); return out; };
