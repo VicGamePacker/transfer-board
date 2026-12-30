@@ -330,7 +330,7 @@ footer{padding:20px 0 48px;color:var(--muted);font-size:13px}
         n.appendChild(tag(p.nlv || p.lv));
         n.appendChild(document.createTextNode(p.note || ""));
         if (p.note || (p.nlv||p.lv)) li.appendChild(n);
-        var stay = (p.s === "renewed" || (p.s === "until" && p.y >= 2027)) ? {n: p.n, lv: p.lv} : null;
+        var stay = !p.off && (p.s === "renewed" || (p.s === "until" && p.y >= 2027)) ? {n: p.n, lv: p.lv} : null;
         var jn = team._jm.map.get(p);
         var who = jn || p.next || stay;
         var ad = team._jm.add.get(p) || [];

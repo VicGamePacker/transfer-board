@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-30T12:23:00+08:00",
-  "updatedLabel": "2026/12/30 12:23（台灣時間）",
+  "updatedLabel": "2026/12/30 12:51（台灣時間）",
   "leagues": [
     {
       "id": "LCK",
@@ -993,15 +993,8 @@
     {
       "id": "LPL",
       "name": "LPL 中國",
-      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/12 版（LPL 多數 11/17 到期）。官宣：LPL 球隊官方微博與 Sheep Esports 時間軸，Leaguepedia 轉會頁也讀，都讀到台灣 12/30 12:23。",
-      "misc": [
-        {
-          "t": "Trace Esports 公布首支英雄聯盟陣容：Juice、Sponge、charlotte、Starry、Peter，總教練 Rashomon，目標打 2027 LPL（Sheep Esports，12/21）。目前未查到 LPL 官方公告其席位。",
-          "lv": "report",
-          "src": "Sheep Esports，12/21",
-          "url": "https://www.sheepesports.com/en/articles/trace-esports-completed-roster-for-the-2027-lpl-season/en"
-        }
-      ],
+      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/12 版（LPL 多數 11/17 到期）。官宣：LPL 球隊官方微博與 Sheep Esports 時間軸，Leaguepedia 轉會頁也讀，都讀到台灣 12/30 12:23。 部分空缺依 LOL丶诺诺 轉會期總結影片（12/23）補為報導。",
+      "misc": [],
       "teams": [
         {
           "name": "Bilibili Gaming",
@@ -1149,7 +1142,11 @@
               "r": "輔",
               "s": "until",
               "y": 2027,
-              "lv": "gcd"
+              "lv": "gcd",
+              "off": true,
+              "nlv": "report",
+              "note": "WBG 官方 2027 大名單沒有他（12/22）。LOL丶诺诺 轉會期總結影片（12/23）指仍在找隊",
+              "src": "https://www.youtube.com/watch?v=wdQpiNvdSCo"
             },
             {
               "n": "Moham",
@@ -1214,6 +1211,14 @@
               "lv": "official",
               "note": "WBG 官方微博公告加入（12/19），2027 名單列為替補",
               "src": "https://weibo.com/5937903233/RwFjWtlge"
+            },
+            {
+              "n": "Erha",
+              "r": "輔",
+              "from": "Team WE",
+              "lv": "report",
+              "note": "LOL丶诺诺 轉會期總結影片（12/23）指 Erha 合約在 WBG，留下當 Ming 的替補",
+              "src": "https://www.youtube.com/watch?v=wdQpiNvdSCo"
             }
           ]
         },
@@ -1328,9 +1333,11 @@
               "r": "上",
               "s": "renewed",
               "lv": "official",
-              "note": "Sheep 轉述 iG 官宣續約（12/18）",
+              "note": "iG 官宣續約（12/18）。LOL丶诺诺 轉會期總結影片（12/23）指 TheShy 2027 休息，上路由 Zika 打",
               "y": 2027,
-              "src": "https://x.com/Sheep_Esports/status/2133842474325991469"
+              "src": "https://www.youtube.com/watch?v=wdQpiNvdSCo",
+              "off": true,
+              "nlv": "report"
             },
             {
               "n": "Wei",
@@ -1603,11 +1610,12 @@
             {
               "n": "1xn",
               "r": "下",
-              "s": "expired",
-              "lv": "gcd",
-              "note": "LNG 未公告去留。報導：五人離隊後，他是目前唯一留在 LNG 名單上的選手（Sheep，12/12）",
+              "s": "renewed",
+              "lv": "report",
+              "note": "LOL丶诺诺 轉會期總結影片（12/23）：LNG 唯一留下的選手。Sheep 12/12 也報導名單上只剩他",
               "nlv": "report",
-              "src": "https://www.sheepesports.com/en/articles/lng-esport-announce-the-departure-of-their-2027-roster-except-from-1xn/en"
+              "src": "https://www.sheepesports.com/en/articles/lng-esport-announce-the-departure-of-their-2027-roster-except-from-1xn/en",
+              "y": 2027
             },
             {
               "n": "Ycx",
@@ -1650,6 +1658,22 @@
               "lv": "official",
               "note": "LNG 官方微博公告加入（12/22）",
               "src": "https://weibo.com/5511584320/Rx8o4ceT4"
+            },
+            {
+              "n": "Rich",
+              "r": "上",
+              "from": "KIWOOM DRX",
+              "lv": "report",
+              "note": "LOL丶诺诺 轉會期總結影片（12/23）列入 2027 陣容",
+              "src": "https://www.youtube.com/watch?v=wdQpiNvdSCo"
+            },
+            {
+              "n": "Clozer",
+              "r": "中",
+              "from": "DN SOOPers",
+              "lv": "report",
+              "note": "LOL丶诺诺 轉會期總結影片（12/23）列入 2027 陣容",
+              "src": "https://www.youtube.com/watch?v=wdQpiNvdSCo"
             }
           ]
         },
@@ -1667,9 +1691,11 @@
             {
               "n": "Monki",
               "r": "野",
-              "s": "expired",
-              "lv": "gcd",
-              "note": "未官宣"
+              "s": "renewed",
+              "lv": "report",
+              "note": "LOL丶诺诺 轉會期總結影片（12/23）：WE 圍繞 Monki 重建",
+              "y": 2027,
+              "src": "https://www.youtube.com/watch?v=wdQpiNvdSCo"
             },
             {
               "n": "Tyrion",
@@ -1739,6 +1765,14 @@
               "lv": "official",
               "note": "WE 官方微博公告加入（12/22）",
               "src": "https://weibo.com/1869429662/Rx8bP6fQn"
+            },
+            {
+              "n": "Moham",
+              "r": "輔",
+              "from": "Weibo Gaming",
+              "lv": "report",
+              "note": "LOL丶诺诺 轉會期總結影片（12/23）列入 2027 陣容",
+              "src": "https://www.youtube.com/watch?v=wdQpiNvdSCo"
             }
           ]
         },
@@ -2047,9 +2081,11 @@
             {
               "n": "BuLLDog",
               "r": "中",
-              "s": "expired",
-              "lv": "gcd",
-              "note": "未官宣"
+              "s": "renewed",
+              "lv": "report",
+              "note": "LOL丶诺诺 轉會期總結影片（12/23）：BuLLDog 與 Croco 搭中野",
+              "y": 2027,
+              "src": "https://www.youtube.com/watch?v=wdQpiNvdSCo"
             },
             {
               "n": "sinian",
@@ -2075,7 +2111,32 @@
               "nlv": "official"
             }
           ],
-          "logo": "logos/edg.webp"
+          "logo": "logos/edg.webp",
+          "joins": [
+            {
+              "n": "sheer",
+              "r": "上",
+              "from": "LNG Esports",
+              "lv": "report",
+              "note": "LOL丶诺诺 轉會期總結影片（12/23）列入 2027 陣容",
+              "src": "https://www.youtube.com/watch?v=wdQpiNvdSCo"
+            },
+            {
+              "n": "Croco",
+              "r": "野",
+              "lv": "report",
+              "note": "LOL丶诺诺 轉會期總結影片（12/23）列入 2027 陣容",
+              "src": "https://www.youtube.com/watch?v=wdQpiNvdSCo"
+            },
+            {
+              "n": "Assum",
+              "r": "下",
+              "from": "Invictus Gaming",
+              "lv": "report",
+              "note": "LOL丶诺诺 轉會期總結影片（12/23）列入 2027 陣容",
+              "src": "https://www.youtube.com/watch?v=wdQpiNvdSCo"
+            }
+          ]
         },
         {
           "name": "ThunderTalk Gaming",
@@ -2119,6 +2180,137 @@
               "lv": "official",
               "note": "TT 官方微博公告加入（12/22）",
               "src": "https://weibo.com/5625501560/Rx8MEm9DT"
+            },
+            {
+              "n": "Cube",
+              "r": "上",
+              "from": "Team WE",
+              "lv": "report",
+              "note": "LOL丶诺诺 轉會期總結影片（12/23）指 TT 上路是 Cube；hui 是官宣加入的上路",
+              "src": "https://www.youtube.com/watch?v=wdQpiNvdSCo"
+            },
+            {
+              "n": "Ahn",
+              "r": "下",
+              "lv": "report",
+              "note": "LOL丶诺诺 轉會期總結影片（12/23）：TT 圍繞 Ahn 重建、另外四個位置換人，下路為推定",
+              "src": "https://www.youtube.com/watch?v=wdQpiNvdSCo"
+            }
+          ]
+        },
+        {
+          "name": "Trace Esports",
+          "players": [],
+          "notes": [
+            {
+              "t": "LPL 官方微博 12/25：TE溯、XLG 與各賽道冠軍一起打城市英雄爭霸賽全國總決賽，本屆一、二號種子直通 2027 LPL 聯賽杯。",
+              "lv": "official",
+              "src": "LPL 官方微博",
+              "url": "https://weibo.com/5756404150/RxCEd08kD"
+            },
+            {
+              "t": "TE溯官方微博 12/26 公布城市英雄爭霸賽出征名單：Juice、Sponge、charlotte、Starry、Peter。",
+              "lv": "official",
+              "src": "TE溯官方微博",
+              "url": "https://weibo.com/8433218054/RxHlO2cFd"
+            }
+          ],
+          "joins": [
+            {
+              "n": "Juice",
+              "r": "上",
+              "lv": "official",
+              "note": "TE溯官方微博公告加入（12/18）",
+              "src": "https://weibo.com/8433218054/Rwx4rlAah"
+            },
+            {
+              "n": "Sponge",
+              "r": "野",
+              "from": "Nongshim RedForce",
+              "lv": "official",
+              "note": "TE溯官方微博公告加入（12/16）",
+              "src": "https://weibo.com/8433218054/Rwedo9bTm"
+            },
+            {
+              "n": "charlotte",
+              "r": "中",
+              "lv": "official",
+              "note": "TE溯官方微博公告加入（12/17）",
+              "src": "https://weibo.com/8433218054/RwnDUrz5o"
+            },
+            {
+              "n": "Starry",
+              "r": "下",
+              "from": "Oh My God",
+              "lv": "official",
+              "note": "TE溯官方微博公告加入（12/19）",
+              "src": "https://weibo.com/8433218054/RwGuYk0p5"
+            },
+            {
+              "n": "Peter",
+              "r": "輔",
+              "from": "DN SOOPers",
+              "lv": "official",
+              "note": "TE溯官方微博公告加入（12/15）",
+              "src": "https://weibo.com/8433218054/Rw4NeeK1V"
+            }
+          ]
+        },
+        {
+          "name": "Xi Lai Gaming",
+          "players": [],
+          "notes": [
+            {
+              "t": "LPL 官方微博 12/25：TE溯、XLG 與各賽道冠軍一起打城市英雄爭霸賽全國總決賽，本屆一、二號種子直通 2027 LPL 聯賽杯。",
+              "lv": "official",
+              "src": "LPL 官方微博",
+              "url": "https://weibo.com/5756404150/RxCEd08kD"
+            },
+            {
+              "t": "XLG 官方微博還沒公告英雄聯盟名單（查到 12/30）。下面五人是 Sheep Esports 轉會頁的報導。",
+              "lv": "report",
+              "src": "Sheep Esports",
+              "url": "https://www.sheepesports.com/en/lol/transfers/lpl"
+            }
+          ],
+          "joins": [
+            {
+              "n": "Hery",
+              "r": "上",
+              "from": "Ultra Prime",
+              "lv": "report",
+              "note": "Sheep Esports 轉會頁報導，XLG 未公告",
+              "src": "https://www.sheepesports.com/en/lol/transfers/lpl"
+            },
+            {
+              "n": "climber",
+              "r": "野",
+              "from": "Ultra Prime",
+              "lv": "report",
+              "note": "Sheep Esports 轉會頁報導，XLG 未公告",
+              "src": "https://www.sheepesports.com/en/lol/transfers/lpl"
+            },
+            {
+              "n": "Renard",
+              "r": "中",
+              "lv": "report",
+              "note": "Sheep Esports 轉會頁報導，XLG 未公告",
+              "src": "https://www.sheepesports.com/en/lol/transfers/lpl"
+            },
+            {
+              "n": "XiaoChi",
+              "r": "下",
+              "lv": "report",
+              "note": "Sheep Esports 轉會頁報導，XLG 未公告",
+              "src": "https://www.sheepesports.com/en/lol/transfers/lpl"
+            },
+            {
+              "n": "ycx",
+              "r": "輔",
+              "from": "LNG Esports",
+              "lv": "report",
+              "note": "Sheep Esports 轉會頁報導，XLG 未公告",
+              "src": "https://www.sheepesports.com/en/lol/transfers/lpl"
             }
           ]
         }
@@ -5280,6 +5472,11 @@
       "name": "Dot Esports",
       "url": "https://dotesports.com/league-of-legends",
       "desc": "具名電競媒體。報導標報導，轉述球隊官方公告且確認時標官方。"
+    },
+    {
+      "name": "LOL丶诺诺 轉會期總結影片（12/23）",
+      "url": "https://www.youtube.com/watch?v=wdQpiNvdSCo",
+      "desc": "LPL 2027 部分空缺與休息、替補資訊的出處，屬整理影片，不是官宣。"
     }
   ],
   "channel": {
