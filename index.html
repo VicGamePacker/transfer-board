@@ -34,7 +34,7 @@ h1{margin:6px 0 10px;font-size:clamp(28px,6vw,54px);font-weight:900;line-height:
 .mono-logo{filter:brightness(0) invert(1)}
 /* 裂開的 LCP 標誌：同一張圖切三塊，各偏一點 */
 .crack{position:relative;display:block}
-.crack img{display:block;width:100%;height:100%;object-fit:contain;transition:transform .45s,opacity .45s}
+.crack img{display:block;width:100%;height:100%;object-fit:contain;transition:transform .5s,opacity .5s}
 .crack img+img{position:absolute;left:0;top:0}
 .crack img:nth-child(1){clip-path:polygon(0 0,35% 0,29% 34%,38% 55%,31% 100%,0 100%);transform:translate(-3px,2px) rotate(-3deg)}
 .crack img:nth-child(2){clip-path:polygon(35% 0,69% 0,62% 38%,72% 60%,64% 100%,31% 100%,38% 55%,29% 34%);transform:translateY(-2px)}
@@ -382,7 +382,7 @@ footer{padding:14px 0 48px;color:var(--muted);font-size:13px}
       b.addEventListener("click", function(){ var t = document.getElementById("g-" + g.name); if (t) t.scrollIntoView({behavior:"smooth"}); });
       list.appendChild(b);
     });
-    setTimeout(function(){ btn.classList.add("open"); setTimeout(function(){ btn.hidden = true; list.hidden = false; }, 420); }, 700);
+    setTimeout(function(){ btn.classList.add("open"); setTimeout(function(){ btn.hidden = true; list.hidden = false; }, 500); }, 1000);
     add(box, btn, list); return box;
   }
 
