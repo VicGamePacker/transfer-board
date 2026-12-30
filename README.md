@@ -16,6 +16,7 @@
 
 ## 素材
 - `logos/`：各隊隊徽，96px webp，取自 Leaguepedia，檔名是隊伍代號小寫。
+- `logos/league/`：六賽區與 First Stand、MSI、世界賽標誌（240px）。單色黑標在 `meta.json` 設 `mono: true`，網頁反白。
 - `assets/`：頻道頭像、最新長片縮圖、YouTube 與 Threads 圖示（Simple Icons，CC0）。換最新長片時改 `data.json` 的 `channel.latest` 並換 `assets/kmn.jpg`。
 
 ## 守則

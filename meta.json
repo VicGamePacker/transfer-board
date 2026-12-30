@@ -13,12 +13,13 @@
   "EDward Gaming|中": "BuLLDog"
  },
  "world": [
-  {"name": "First Stand: All In", "where": "中國", "when": "日期未公布"},
-  {"name": "MSI", "where": "西班牙 瓦倫西亞", "when": "日期未公布"},
-  {"name": "世界賽", "where": "日本名古屋（瑞士輪）到韓國", "when": "日期未公布"}
+  {"logo": "firststand", "name": "First Stand: All In", "where": "中國", "when": "日期未公布"},
+  {"logo": "msi", "mono": true, "name": "MSI", "where": "西班牙 瓦倫西亞", "when": "日期未公布"},
+  {"logo": "worlds", "mono": true, "name": "世界賽", "where": "日本名古屋（瑞士輪）到韓國", "when": "日期未公布"}
  ],
  "leagues": {
   "LCK": {
+   "mono": true,
    "color": "#ff3d6e", "color2": "#7b2cff", "city": "韓國",
    "hook": "五輪長賽季回來了",
    "open": null, "openName": "LCK Cup",
@@ -32,6 +33,7 @@
    "sources": [{"name": "ESTNN（依 LCK 規章）", "url": "https://estnn.com/lck-2027-schedule-format-teams-rosters/"}]
   },
   "LPL": {
+   "mono": false,
    "color": "#ff2a2a", "color2": "#ff9d00", "city": "中國",
    "hook": "主場突圍，城市英雄可以挑戰 LPL",
    "open": null, "openName": "聯賽杯",
@@ -44,6 +46,7 @@
    "sources": [{"name": "LPL 官方微博 12/4", "url": "https://weibo.com/5756404150/Run80tTnh"}, {"name": "新浪轉述賽制（報導）", "url": "https://www.sina.cn/news/detail/5372388374217797.html"}]
   },
   "LCP": {
+   "mono": false,
    "color": "#00e0b8", "color2": "#0077ff", "city": "太平洋",
    "hook": "一年三段，先打國內聯賽再進 LCP",
    "open": "2027-01-11", "openName": "各地國內聯賽",
@@ -56,6 +59,7 @@
    "sources": [{"name": "LoL Esports 賽季公告 12/15", "url": "https://lolesports.com/en-SG/lolesports/news/lcp-2027-season-primer"}]
   },
   "LEC": {
+   "mono": true,
    "color": "#00c2ff", "color2": "#2b4dff", "city": "歐洲",
    "hook": "全年沒有 BO1",
    "open": "2027-01-15", "openName": "冬季賽",
@@ -68,6 +72,7 @@
    "sources": [{"name": "Sheep Esports 11/16", "url": "https://www.sheepesports.com/en/articles/lec-returns-on-january-15-with-a-single-format-for-2027-and-no-more-best-of-ones/en"}, {"name": "Leaguepedia 冬季賽", "url": "https://lol.fandom.com/wiki/LEC/2027_Season/Winter_Season"}]
   },
   "LCS": {
+   "mono": true,
    "color": "#3d7bff", "color2": "#ff3355", "city": "北美",
    "hook": "Lock-In 開季，分組打對面",
    "open": "2027-01-23", "openName": "Lock-In",
@@ -80,6 +85,7 @@
    "sources": [{"name": "LoL Esports 公告 12/11", "url": "https://lolesports.com/en-US/news/lcs-2027-split-1-updates"}]
   },
   "CBLOL": {
+   "mono": true,
    "color": "#22e06b", "color2": "#ffd400", "city": "巴西",
    "hook": "聖保羅新場館，快節奏 BO1",
    "open": "2027-01-23", "openName": "Copa CBLOL",

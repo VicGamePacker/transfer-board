@@ -29,14 +29,16 @@ h1{margin:6px 0 10px;font-size:clamp(28px,6vw,54px);font-weight:900;line-height:
 
 .tabs{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:20px 0 0}
 .tab{--t:#fff;border:1px solid var(--line);background:var(--card);border-radius:14px;padding:10px 4px 8px;text-align:center;position:relative;overflow:hidden;transition:transform .15s,border-color .15s}
-.tab b{display:block;font-size:20px;font-weight:900;letter-spacing:.04em}
+.tab img{display:block;width:84%;height:38px;margin:0 auto 4px;object-fit:contain}
 .tab small{color:var(--muted);font-size:12px}
+.mono-logo{filter:brightness(0) invert(1)}
 .tab::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:var(--t)}
 .tab:hover{transform:translateY(-2px)}
 .tab[aria-selected="true"]{border-color:var(--t);background:color-mix(in srgb,var(--t) 20%,var(--card));box-shadow:0 0 22px color-mix(in srgb,var(--t) 40%,transparent)}
 
 .banner{margin:14px 0 0;border:1px solid var(--line);border-radius:22px;background:linear-gradient(135deg,color-mix(in srgb,var(--c1) 16%,var(--card)),var(--card) 45%,color-mix(in srgb,var(--c2) 16%,var(--card)));padding:22px 24px;position:relative;overflow:hidden}
-.banner .ghostword{position:absolute;right:-10px;top:-34px;font-size:clamp(90px,19vw,220px);font-weight:900;line-height:1;color:transparent;-webkit-text-stroke:1px #ffffff17;pointer-events:none}
+.banner .watermark{position:absolute;right:-30px;top:-20px;width:clamp(180px,34vw,380px);opacity:.07;pointer-events:none}
+.blogo{display:block;height:62px;max-width:220px;object-fit:contain;object-position:left center;margin:0 0 10px}
 .bhead{display:flex;flex-wrap:wrap;gap:18px 30px;align-items:flex-end;justify-content:space-between;position:relative}
 .bhead h2{margin:0;font-size:clamp(22px,3.6vw,34px);line-height:1.25}
 .bhead .city{margin:0 0 2px;color:var(--muted);letter-spacing:.2em;font-size:12px}
@@ -57,8 +59,10 @@ h1{margin:6px 0 10px;font-size:clamp(28px,6vw,54px);font-weight:900;line-height:
 .src{margin:10px 0 0;font-size:12px;color:var(--muted);position:relative}
 .src a{margin-right:12px}
 .world{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0;font-size:13px}
-.world span{border:1px dashed var(--line);border-radius:999px;padding:4px 14px;color:var(--muted)}
-.world b{color:var(--ink);margin-right:8px}
+.world{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.world>div{display:flex;gap:12px;align-items:center;border:1px solid var(--line);background:var(--card);border-radius:14px;padding:8px 14px;color:var(--muted)}
+.world img{width:52px;height:40px;object-fit:contain;flex:none}
+.world b{display:block;color:var(--ink)}
 
 .stats{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
 .stat{flex:1;min-width:150px;border:1px solid var(--line);background:var(--card);border-radius:14px;padding:10px 14px}
@@ -150,6 +154,7 @@ footer{padding:14px 0 48px;color:var(--muted);font-size:13px}
 .vid .vd{margin:2px 0 0;font-size:12px;color:var(--muted)}
 
 @media (max-width:860px){
+  .world{grid-template-columns:1fr}
   .hero{grid-template-columns:1fr}.vis{text-align:left;padding:0}.sub{align-items:flex-start}
   .tabs{grid-template-columns:repeat(3,1fr)}
   .cols{display:none}
@@ -204,7 +209,7 @@ footer{padding:14px 0 48px;color:var(--muted);font-size:13px}
         <li>資料可能延遲或有誤，最後更新時間以頁面最上方為準。實際去留一律以 Riot 與球隊的官方公告為準。</li>
         <li>「約滿」代表合約到期、可以談新約，不代表選手已經離隊。「報導」是具名媒體或記者的說法，尚未經球隊確認。</li>
         <li>約期取自 Riot 官方合約庫的指定版本，版本日期見各賽區上方說明。合約庫之後才出現的官宣，以球隊公告為準，可能與合約庫不同。</li>
-        <li>隊徽與選手、隊伍名稱的權利屬於各隊與 Riot Games，圖片取自 Leaguepedia，只用來辨識隊伍。選手照片同樣取自 Leaguepedia，權利屬原權利人，僅供辨識，權利人要求即下架。頻道頭像與影片縮圖屬於遊者 GamePacker。</li>
+        <li>隊徽與選手、隊伍名稱的權利屬於各隊與 Riot Games，圖片取自 Leaguepedia，只用來辨識隊伍。賽區與賽事標誌同樣取自 Leaguepedia，屬 Riot Games 與各聯賽所有。選手照片同樣取自 Leaguepedia，權利屬原權利人，僅供辨識，權利人要求即下架。頻道頭像與影片縮圖屬於遊者 GamePacker。</li>
         <li>本頁只收選手暱稱、隊伍、位置、約期與官宣，不收本名與其他個人資料。</li>
         <li>發現錯誤或有更新，歡迎到 <a href="https://www.threads.com/@olddad831201" target="_blank" rel="noopener">Threads</a> 置頂文章留言。</li>
       </ul>
@@ -327,12 +332,16 @@ footer{padding:14px 0 48px;color:var(--muted);font-size:13px}
     });
   }
 
+  function evlogo(name, mono, cls){
+    var im = el("img", (cls || "") + (mono ? " mono-logo" : "")); im.src = "logos/league/" + name + ".webp"; im.alt = ""; return im;
+  }
+
   function renderTabs(){
     var box = document.getElementById("tabs"); box.textContent = "";
     data.leagues.forEach(function(l){
       var m = meta.leagues[l.id], b = el("button", "tab");
       b.style.setProperty("--t", m.color); b.setAttribute("role", "tab"); b.setAttribute("aria-selected", l.id === cur);
-      add(b, el("b", null, l.id), el("small", null, m.city));
+      add(b, evlogo(l.id.toLowerCase(), m.mono), el("small", null, l.id + " " + m.city));
       b.addEventListener("click", function(){ cur = l.id; try { history.replaceState(null, "", "#" + l.id.toLowerCase()); } catch(e){} render(); });
       box.appendChild(b);
     });
@@ -342,7 +351,7 @@ footer{padding:14px 0 48px;color:var(--muted);font-size:13px}
     var m = meta.leagues[cur], box = document.getElementById("banner"); box.textContent = "";
     document.body.style.setProperty("--c1", m.color); document.body.style.setProperty("--c2", m.color2);
     var head = el("div", "bhead"), left = el("div"), count = el("div", "count");
-    add(left, el("p", "city", m.city + " " + cur), el("h2", null, m.hook));
+    add(left, evlogo(cur.toLowerCase(), m.mono, "blogo"), el("p", "city", m.city + " " + cur), el("h2", null, m.hook));
     if (m.open) {
       var days = Math.ceil((Date.parse(m.open + "T00:00:00+08:00") - Date.now()) / 864e5);
       var md = Number(m.open.slice(5,7)) + "/" + Number(m.open.slice(8));
@@ -356,9 +365,9 @@ footer{padding:14px 0 48px;color:var(--muted);font-size:13px}
     m.phases.forEach(function(p){ var d = el("div", "step"); add(d, el("b", null, p.name), el("em", null, p.when), el("p", null, p.note)); flow.appendChild(d); });
     var src = el("p", "src", "賽制出處：");
     m.sources.forEach(function(s){ src.appendChild(link(s.name, s.url)); });
-    add(box, el("div", "ghostword", cur), head, facts, flow, src);
+    add(box, evlogo(cur.toLowerCase(), m.mono, "watermark"), head, facts, flow, src);
     var w = document.getElementById("world"); w.textContent = "";
-    meta.world.forEach(function(x){ var s = el("span"); add(s, el("b", null, "2027 " + x.name), document.createTextNode(x.where + "，" + x.when)); w.appendChild(s); });
+    meta.world.forEach(function(x){ var d = el("div"), t = el("span"); add(t, el("b", null, "2027 " + x.name), document.createTextNode(x.where + "，" + x.when)); add(d, evlogo(x.logo, x.mono), t); w.appendChild(d); });
   }
 
   function renderStats(R){
