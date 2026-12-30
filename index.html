@@ -109,7 +109,8 @@ h1{margin:6px 0 10px;font-size:clamp(28px,6vw,54px);font-weight:900;line-height:
 
 .cols,.row{display:grid;grid-template-columns:64px 190px repeat(5,minmax(0,1fr)) 62px;gap:0 8px;align-items:center}
 .cols{padding:0 12px 6px;font-size:12px;color:var(--muted);text-align:center;font-weight:700}
-.ghead{display:flex;gap:10px;align-items:baseline;margin:18px 4px 8px;border-bottom:2px solid var(--c1);padding-bottom:4px}
+.ghead img{height:44px;width:110px;object-fit:contain;object-position:left center;flex:none}
+.ghead{display:flex;gap:10px;align-items:center;margin:18px 4px 8px;border-bottom:2px solid var(--c1);padding-bottom:4px}
 .ghead b{font-size:22px;font-weight:900}
 .ghead span{font-size:13px;color:var(--muted);font-weight:400}
 .team{overflow:clip;border:1px solid var(--line);border-radius:18px;background:linear-gradient(90deg,var(--card2),var(--card));margin:0 0 10px;animation:in .45s both;animation-delay:calc(var(--i)*40ms)}
@@ -459,6 +460,7 @@ footer{padding:14px 0 48px;color:var(--muted);font-size:13px}
       if (groups.length && gi(r) !== last) {
         last = gi(r);
         var g0 = groups[last] || {name:"其他", note:""}, head = el("h3", "ghead"); head.id = "g-" + g0.name;
+        if (g0.logo) head.appendChild(evlogo(g0.logo, g0.mono));
         add(head, el("b", null, g0.name), el("span", null, g0.note)); list.appendChild(head);
       }
       var card = el("article", "team " + r.grade + (q ? " noanim" : "")), row = el("div", "row"); card.style.setProperty("--i", i);
