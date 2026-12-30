@@ -449,7 +449,7 @@ footer{padding:14px 0 48px;color:var(--muted);font-size:13px}
   }
   function renderList(){
     var lg = league(), all = rows(lg), list = document.getElementById("list"); list.textContent = "";
-    // 整個賽區都沒給評價（目前 CBLOL）就收掉評價欄
+    // 整個賽區都沒給評價就收掉評價欄
     var rated = lg.teams.some(function(t){ return ratings.grades[t.name]; });
     list.classList.toggle("norate", !rated); document.querySelector(".cols").classList.toggle("norate", !rated);
     renderStats(all);
