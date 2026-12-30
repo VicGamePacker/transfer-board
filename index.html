@@ -43,7 +43,7 @@ h1{margin:6px 0 10px;font-size:clamp(28px,6vw,54px);font-weight:900;line-height:
 .tab .crack{width:84%;height:38px;margin:0 auto 4px}
 .tab .crack img{margin:0;width:100%}
 .tab .q{right:4px;top:4px;width:18px;height:18px;font-size:13px}
-.split{position:relative;display:block;width:248px;max-width:80%;background:none;border:0;padding:0;margin:4px 0 14px}
+.split{position:relative;width:248px;max-width:80%;margin:4px 0 14px}
 .split .crack{height:62px}
 .split .q{right:-18px;top:-14px;width:34px;height:34px;font-size:22px;animation:pulse 1.3s ease-in-out infinite}
 .split.open img:nth-child(1){transform:translate(-70px,26px) rotate(-22deg);opacity:0}
@@ -371,10 +371,9 @@ footer{padding:14px 0 48px;color:var(--muted);font-size:13px}
   function crack(name, mono){
     var c = el("span", "crack"); for (var i = 0; i < 3; i++) c.appendChild(evlogo(name, mono)); return c;
   }
-  // 有分組標誌的賽區（LCP）：標誌裂開加橘色問號，點了變成各聯賽標誌
+  // 有分組標誌的賽區（LCP）：點上面分頁就播，裂開的標誌加橘色問號停一下，再炸開成各聯賽標誌
   function splitLogo(m){
-    var box = el("div"), btn = el("button", "split"), list = el("div", "lgs");
-    btn.type = "button"; btn.setAttribute("aria-label", cur + " 拆成 " + m.groups.length + " 個聯賽，點開看");
+    var box = el("div"), btn = el("div", "split"), list = el("div", "lgs");
     add(btn, crack(cur.toLowerCase(), m.mono), el("i", "q", "?"));
     list.hidden = true;
     m.groups.forEach(function(g){
@@ -383,7 +382,7 @@ footer{padding:14px 0 48px;color:var(--muted);font-size:13px}
       b.addEventListener("click", function(){ var t = document.getElementById("g-" + g.name); if (t) t.scrollIntoView({behavior:"smooth"}); });
       list.appendChild(b);
     });
-    btn.addEventListener("click", function(){ btn.classList.add("open"); setTimeout(function(){ btn.hidden = true; list.hidden = false; }, 420); });
+    setTimeout(function(){ btn.classList.add("open"); setTimeout(function(){ btn.hidden = true; list.hidden = false; }, 420); }, 700);
     add(box, btn, list); return box;
   }
 
