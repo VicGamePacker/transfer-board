@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-29T20:20:00+08:00",
-  "updatedLabel": "2026/12/29 20:20（台灣時間）",
+  "updated": "2026-12-30T12:23:00+08:00",
+  "updatedLabel": "2026/12/30 12:23（台灣時間）",
   "leagues": [
     {
       "id": "LCK",
       "name": "LCK 韓國",
-      "dataAsOf": "合約約期：Riot 官方合約庫 2026/12/08 版。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/29 20:20，另讀 T1、HLE、Gen.G、Dplus KIA、BNK、NS 官方 X 到 12/29 20:20。",
+      "dataAsOf": "合約約期：Riot 官方合約庫 2026/12/08 版。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/30 12:23，另讀 T1、HLE、Gen.G、Dplus KIA、BNK、NS 官方 X 到 12/30 12:23。",
       "misc": [
         {
           "t": "Nuguri 正在找 2027 年回職業賽場的隊伍，已簽經紀公司。",
@@ -993,7 +993,7 @@
     {
       "id": "LPL",
       "name": "LPL 中國",
-      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/12 版（LPL 多數 11/17 到期）。官宣：LPL 球隊官方微博與 Sheep Esports 時間軸，Leaguepedia 轉會頁也讀，都讀到台灣 12/29 20:20。",
+      "dataAsOf": "合約約期：Riot 官方合約庫 2026/11/12 版（LPL 多數 11/17 到期）。官宣：LPL 球隊官方微博與 Sheep Esports 時間軸，Leaguepedia 轉會頁也讀，都讀到台灣 12/30 12:23。",
       "misc": [
         {
           "t": "Trace Esports 公布首支英雄聯盟陣容：Juice、Sponge、charlotte、Starry、Peter，總教練 Rashomon，目標打 2027 LPL（Sheep Esports，12/21）。目前未查到 LPL 官方公告其席位。",
@@ -2127,7 +2127,7 @@
     {
       "id": "LCP",
       "name": "LCP 太平洋",
-      "dataAsOf": "約期：Riot 官方合約庫 LCP 分頁 12/20 版。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/29 20:20。 CFO、DCG、GAM、MVK、TSW 官方 Facebook 讀到 12/29 20:20。",
+      "dataAsOf": "約期：Riot 官方合約庫 LCP 分頁 12/20 版。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/30 12:23。 CFO、DCG、GAM、MVK、TSW 官方 Facebook 讀到 12/30 12:23。",
       "misc": [
         {
           "t": "Riot 宣布 LCP 2027 改制：各隊回 PCS、VCS、LJL 打聯賽，表現好的再進 LCP。",
@@ -2752,7 +2752,7 @@
     {
       "id": "LEC",
       "name": "LEC 歐洲",
-      "dataAsOf": "約期：Riot 官方合約庫 EMEA 分頁 12/15 版。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/29 20:20。口頭協議與新東家都只算報導。",
+      "dataAsOf": "約期：Riot 官方合約庫 EMEA 分頁 12/15 版。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/30 12:23。口頭協議與新東家都只算報導。",
       "misc": [
         {
           "t": "報導：前 LEC 下路 Comp 將加入德國 Prime League 的 Eintracht Spandau 打 2027。",
@@ -3802,7 +3802,7 @@
     {
       "id": "LCS",
       "name": "LCS 北美",
-      "dataAsOf": "約期：Riot 官方合約庫 Americas 分頁 12/18 版。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/29 20:20。",
+      "dataAsOf": "約期：Riot 官方合約庫 Americas 分頁 12/18 版。官宣：Leaguepedia 轉會頁與 Sheep Esports 時間軸，讀到台灣 12/30 12:23。",
       "misc": [
         {
           "t": "OpTic Gaming 2027 以合作團隊身分加入 LCS，取代 Dignitas。Dignitas 保留席位所有權，期間由 Riot 管理。",
