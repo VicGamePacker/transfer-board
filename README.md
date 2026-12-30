@@ -37,8 +37,8 @@
 ## LPL 官方微博 UID（只讀，需 Vic 在 Chrome 登入 weibo.com）
 BLG 5926660141、WBG 5937903233、TES 5449734852、iG 2099708877、JDG 6174976862、AL 6198774314、LNG 5511584320、WE 1869429662、NIP 6420953344、LGD 5035639623、TT 5625501560、UP 6424306175、OMG 3165008832、EDG 5235726837。皆為藍 V 官方帳號。
 
-## 2027 欄（原「明年可能人選」，Vic 11/18 改）
-- 網頁右欄顯示 2027：選手已續約（renewed）或合約到 2027 年（含）以上，直接列選手本人；新加入選手（joins）列自己；其餘顯示 `next` 人選。
+## 2027 陣容怎麼算（Vic 11/18、12/30）
+- 網頁主畫面是每隊 2027 五人陣容：選手已續約（renewed）或合約到 2027 年（含）以上，直接列選手本人；新加入選手（joins）列自己；其餘顯示 `next` 人選。
 
 - 欄位 `next`：`{"n":"人選","lv":"report","src":"Sheep 文章網址"}`，放在「目前選手」那一列，對應 Sheep 轉會追蹤頁的同位置。
 - 來源頁：https://www.sheepesports.com/en/all/transfers/ 的 lec、lcs、lck、lpl、lcp 分頁。連結文字是新人選，連結網址是來源文章。
@@ -58,3 +58,8 @@ BLG 5926660141、WBG 5937903233、TES 5449734852、iG 2099708877、JDG 617497686
 - 名單與約期：Riot 官方合約庫 Americas 分頁（gid 0），只收一軍，不收 Two-Way 與 Inactive。
 - 消息來源只看 CBLOL 官方 X（x.com/CBLOL）、各隊官方 X、Sheep（轉會追蹤頁 /cblol 分頁與 X）。
 - 尚無隊徽（Leaguepedia 圖檔 curl 會 403，需用 Chrome 取）。
+
+## 2027 開季陣容版的其他檔案（Vic 12/30）
+- `meta.json`：各賽區開賽日、賽制、出處。官方公布新日期就改這裡（`open` 填 `YYYY-MM-DD` 會自動倒數）。查不到寫「日期未公布」，不推測。`gone` 是 2027 不出賽的隊；`starter` 指定同位置兩人時誰排大頭像。
+- `ratings.json`：遊者評價 S 到 C，**自動更新一律不改這個檔**，只有 Vic 開口才動。`draft` 為 true 時網頁標「評價草稿」。五個位置沒湊齊的隊網頁自動顯示「?」。
+- `avatars.json` 與 `avatars/`：選手頭像。`data.json` 出現新選手後跑 `python -I fetch_avatars.py`（只抓缺的），找不到或分不出同名的人顯示人形，不要手動塞別人的照片。

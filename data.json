@@ -5298,7 +5298,8 @@
               "y": 2027,
               "note": "報導：FURIA 已買下他，將打 2027 CBLOL（Sheep [SOURCES]，12/19），兩隊未公告",
               "nlv": "report",
-              "src": "https://www.sheepesports.com/en/articles/sources-frosty-set-to-join-furia-for-cblol-2027/en"
+              "src": "https://www.sheepesports.com/en/articles/sources-frosty-set-to-join-furia-for-cblol-2027/en",
+              "off": true
             }
           ],
           "logo": "logos/red.webp",
@@ -5403,6 +5404,41 @@
             }
           ],
           "logo": "logos/vks.webp"
+        },
+        {
+          "name": "KaBuM! IDL",
+          "players": [],
+          "notes": [
+            {
+              "t": "Riot 公布的 2027 Copa CBLOL 八隊之一，以受邀隊身分取代 LEVIATÁN。下面的人選依 Leaguepedia 目前名單。",
+              "lv": "report",
+              "src": "Leaguepedia",
+              "url": "https://lol.fandom.com/wiki/KaBuM!_Ilha_das_Lendas"
+            }
+          ],
+          "joins": [
+            {
+              "n": "SCARY",
+              "r": "野",
+              "lv": "report",
+              "note": "Leaguepedia 目前名單",
+              "src": "https://lol.fandom.com/wiki/KaBuM!_Ilha_das_Lendas"
+            },
+            {
+              "n": "Grevthar",
+              "r": "中",
+              "lv": "report",
+              "note": "Leaguepedia 目前名單",
+              "src": "https://lol.fandom.com/wiki/KaBuM!_Ilha_das_Lendas"
+            },
+            {
+              "n": "Kojima",
+              "r": "下",
+              "lv": "report",
+              "note": "Leaguepedia 目前名單",
+              "src": "https://lol.fandom.com/wiki/KaBuM!_Ilha_das_Lendas"
+            }
+          ]
         }
       ]
     }
