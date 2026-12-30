@@ -116,6 +116,8 @@ h1{margin:6px 0 10px;font-size:clamp(28px,6vw,54px);font-weight:900;line-height:
 @keyframes in{from{opacity:0;transform:translateY(14px)}}
 .team.S{border-color:#ffcf4a80;box-shadow:0 0 28px #ffb30022}
 .row{padding:12px}
+.cols.norate,.norate .row{grid-template-columns:190px repeat(5,minmax(0,1fr)) 62px}
+.cols.norate #gradehead{display:none}
 .grade{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;font-size:28px;font-weight:900;justify-self:center;background:#1c2232;color:var(--muted);transform:rotate(-4deg)}
 .grade.S{background:linear-gradient(135deg,#fff3b0,#ffb300 55%,#ff6a00);color:#2a1700;box-shadow:0 0 22px #ffb30099}
 .grade.A{background:linear-gradient(135deg,#c9a6ff,#7b2cff);color:#fff;box-shadow:0 0 14px #7b2cff66}
@@ -189,9 +191,10 @@ footer{padding:14px 0 48px;color:var(--muted);font-size:13px}
   .hero{grid-template-columns:1fr}.vis{text-align:left;padding:0}.sub{align-items:flex-start}
   .tabs{grid-template-columns:repeat(3,1fr)}
   .cols{display:none}
-  .row{grid-template-columns:repeat(5,minmax(0,1fr));gap:10px 2px;padding:12px 6px}
+  .row,.norate .row{grid-template-columns:repeat(5,minmax(0,1fr));gap:10px 2px;padding:12px 6px}
   .grade{grid-column:1;grid-row:1;width:44px;height:44px;font-size:24px}
   .tname{grid-column:2 / 5;grid-row:1}
+  .norate .tname{grid-column:1 / 5}
   .more{grid-column:5;grid-row:1}
   .slot::before{content:attr(data-pos);display:block;font-size:11px;color:var(--muted);margin-bottom:3px}
   .slot{grid-row:2;align-self:start}
@@ -446,6 +449,9 @@ footer{padding:14px 0 48px;color:var(--muted);font-size:13px}
   }
   function renderList(){
     var lg = league(), all = rows(lg), list = document.getElementById("list"); list.textContent = "";
+    // 整個賽區都沒給評價（目前 CBLOL）就收掉評價欄
+    var rated = lg.teams.some(function(t){ return ratings.grades[t.name]; });
+    list.classList.toggle("norate", !rated); document.querySelector(".cols").classList.toggle("norate", !rated);
     renderStats(all);
     var q = low(query), groups = meta.leagues[cur].groups || [], last = -1;
     function gi(r){ for (var i = 0; i < groups.length; i++) if (groups[i].teams.indexOf(r.t.name) >= 0) return i; return groups.length; }
@@ -461,14 +467,15 @@ footer{padding:14px 0 48px;color:var(--muted);font-size:13px}
         if (g0.logo) head.appendChild(evlogo(g0.logo, g0.mono));
         add(head, el("b", null, g0.name), el("span", null, g0.note)); list.appendChild(head);
       }
-      var card = el("article", "team " + r.grade + (q ? " noanim" : "")), row = el("div", "row"); card.style.setProperty("--i", i);
+      var card = el("article", "team " + (rated ? r.grade : "") + (q ? " noanim" : "")), row = el("div", "row"); card.style.setProperty("--i", i);
       var g = el("div", "grade " + (r.grade === "?" ? "Q" : r.grade), r.grade); g.title = r.grade === "?" ? "五人未齊，先不評" : "遊者評價（賽區內比）";
       var tn = el("div", "tname"), info = el("div");
       if (r.t.logo) tn.appendChild(logo(r.t.logo));
       else tn.appendChild(el("span", "mono", r.t.name.split(" ")[0].slice(0,3).toUpperCase()));
       add(info, el("b", null, r.t.name), el("small", null, !r.t.players.length ? "新隊伍" : !r.full ? "陣容未齊" : r.changed ? "換 " + r.changed + " 人" : "原班人馬"));
       tn.appendChild(info);
-      add(row, g, tn);
+      if (rated) row.appendChild(g);
+      row.appendChild(tn);
       POS.forEach(function(p){ row.appendChild(slot(r.t, r.R, p)); });
       var more = el("button", "more", "詳細"), det = null; more.type = "button"; more.setAttribute("aria-expanded", "false");
       more.addEventListener("click", function(){
