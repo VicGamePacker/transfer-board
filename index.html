@@ -32,6 +32,34 @@ h1{margin:6px 0 10px;font-size:clamp(28px,6vw,54px);font-weight:900;line-height:
 .tab img{display:block;width:84%;height:38px;margin:0 auto 4px;object-fit:contain}
 .tab small{color:var(--muted);font-size:12px}
 .mono-logo{filter:brightness(0) invert(1)}
+/* 裂開的 LCP 標誌：同一張圖切三塊，各偏一點 */
+.crack{position:relative;display:block}
+.crack img{display:block;width:100%;height:100%;object-fit:contain;transition:transform .45s,opacity .45s}
+.crack img+img{position:absolute;left:0;top:0}
+.crack img:nth-child(1){clip-path:polygon(0 0,35% 0,29% 34%,38% 55%,31% 100%,0 100%);transform:translate(-3px,2px) rotate(-3deg)}
+.crack img:nth-child(2){clip-path:polygon(35% 0,69% 0,62% 38%,72% 60%,64% 100%,31% 100%,38% 55%,29% 34%);transform:translateY(-2px)}
+.crack img:nth-child(3){clip-path:polygon(69% 0,100% 0,100% 100%,64% 100%,72% 60%,62% 38%);transform:translate(3px,1px) rotate(3deg)}
+.q{position:absolute;display:grid;place-items:center;border-radius:50%;background:#ff8a1f;color:#1d0f00;font-weight:900;font-style:normal;box-shadow:0 0 14px #ff8a1f}
+.tab .crack{width:84%;height:38px;margin:0 auto 4px}
+.tab .crack img{margin:0;width:100%}
+.tab .q{right:4px;top:4px;width:18px;height:18px;font-size:13px}
+.split{position:relative;display:block;width:248px;max-width:80%;background:none;border:0;padding:0;margin:4px 0 14px}
+.split .crack{height:62px}
+.split .q{right:-18px;top:-14px;width:34px;height:34px;font-size:22px;animation:pulse 1.3s ease-in-out infinite}
+.split.open img:nth-child(1){transform:translate(-70px,26px) rotate(-22deg);opacity:0}
+.split.open img:nth-child(2){transform:translateY(-40px) scale(.7);opacity:0}
+.split.open img:nth-child(3){transform:translate(70px,26px) rotate(22deg);opacity:0}
+.split.open .q{display:none}
+.lgs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:540px;margin:0 0 14px}
+.lg{display:flex;flex-direction:column;align-items:center;gap:4px;min-width:0;border:1px solid var(--line);background:#00000040;border-radius:14px;padding:10px 12px;animation:pop .45s both}
+.lg:nth-child(2){animation-delay:.08s}.lg:nth-child(3){animation-delay:.16s}
+.lg:hover{border-color:var(--c1)}
+.lg img{height:60px;width:100%;object-fit:contain}
+.lg b{font-size:13px}
+.split[hidden],.lgs[hidden]{display:none}
+@keyframes pop{from{opacity:0;transform:scale(.3)}}
+@keyframes pulse{50%{transform:scale(1.18)}}
+.ghead{scroll-margin-top:12px}
 .tab::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:var(--t)}
 .tab:hover{transform:translateY(-2px)}
 .tab[aria-selected="true"]{border-color:var(--t);background:color-mix(in srgb,var(--t) 20%,var(--card));box-shadow:0 0 22px color-mix(in srgb,var(--t) 40%,transparent)}
@@ -81,6 +109,9 @@ h1{margin:6px 0 10px;font-size:clamp(28px,6vw,54px);font-weight:900;line-height:
 
 .cols,.row{display:grid;grid-template-columns:64px 190px repeat(5,minmax(0,1fr)) 62px;gap:0 8px;align-items:center}
 .cols{padding:0 12px 6px;font-size:12px;color:var(--muted);text-align:center;font-weight:700}
+.ghead{display:flex;gap:10px;align-items:baseline;margin:18px 4px 8px;border-bottom:2px solid var(--c1);padding-bottom:4px}
+.ghead b{font-size:22px;font-weight:900}
+.ghead span{font-size:13px;color:var(--muted);font-weight:400}
 .team{overflow:clip;border:1px solid var(--line);border-radius:18px;background:linear-gradient(90deg,var(--card2),var(--card));margin:0 0 10px;animation:in .45s both;animation-delay:calc(var(--i)*40ms)}
 @keyframes in{from{opacity:0;transform:translateY(14px)}}
 .team.S{border-color:#ffcf4a80;box-shadow:0 0 28px #ffb30022}
@@ -336,12 +367,32 @@ footer{padding:14px 0 48px;color:var(--muted);font-size:13px}
     var im = el("img", (cls || "") + (mono ? " mono-logo" : "")); im.src = "logos/league/" + name + ".webp"; im.alt = ""; return im;
   }
 
+  function crack(name, mono){
+    var c = el("span", "crack"); for (var i = 0; i < 3; i++) c.appendChild(evlogo(name, mono)); return c;
+  }
+  // 有分組標誌的賽區（LCP）：標誌裂開加橘色問號，點了變成各聯賽標誌
+  function splitLogo(m){
+    var box = el("div"), btn = el("button", "split"), list = el("div", "lgs");
+    btn.type = "button"; btn.setAttribute("aria-label", cur + " 拆成 " + m.groups.length + " 個聯賽，點開看");
+    add(btn, crack(cur.toLowerCase(), m.mono), el("i", "q", "?"));
+    list.hidden = true;
+    m.groups.forEach(function(g){
+      var b = el("button", "lg"); b.type = "button";
+      add(b, evlogo(g.logo, g.mono), el("b", null, g.name));
+      b.addEventListener("click", function(){ var t = document.getElementById("g-" + g.name); if (t) t.scrollIntoView({behavior:"smooth"}); });
+      list.appendChild(b);
+    });
+    btn.addEventListener("click", function(){ btn.classList.add("open"); setTimeout(function(){ btn.hidden = true; list.hidden = false; }, 420); });
+    add(box, btn, list); return box;
+  }
+
   function renderTabs(){
     var box = document.getElementById("tabs"); box.textContent = "";
     data.leagues.forEach(function(l){
       var m = meta.leagues[l.id], b = el("button", "tab");
       b.style.setProperty("--t", m.color); b.setAttribute("role", "tab"); b.setAttribute("aria-selected", l.id === cur);
-      add(b, evlogo(l.id.toLowerCase(), m.mono), el("small", null, l.id + " " + m.city));
+      add(b, m.groups ? crack(l.id.toLowerCase(), m.mono) : evlogo(l.id.toLowerCase(), m.mono), el("small", null, l.id + " " + m.city));
+      if (m.groups) b.appendChild(el("i", "q", "?"));
       b.addEventListener("click", function(){ cur = l.id; try { history.replaceState(null, "", "#" + l.id.toLowerCase()); } catch(e){} render(); });
       box.appendChild(b);
     });
@@ -351,7 +402,7 @@ footer{padding:14px 0 48px;color:var(--muted);font-size:13px}
     var m = meta.leagues[cur], box = document.getElementById("banner"); box.textContent = "";
     document.body.style.setProperty("--c1", m.color); document.body.style.setProperty("--c2", m.color2);
     var head = el("div", "bhead"), left = el("div"), count = el("div", "count");
-    add(left, evlogo(cur.toLowerCase(), m.mono, "blogo"), el("p", "city", m.city + " " + cur), el("h2", null, m.hook));
+    add(left, m.groups ? splitLogo(m) : evlogo(cur.toLowerCase(), m.mono, "blogo"), el("p", "city", m.city + " " + cur), el("h2", null, m.hook));
     if (m.open) {
       var days = Math.ceil((Date.parse(m.open + "T00:00:00+08:00") - Date.now()) / 864e5);
       var md = Number(m.open.slice(5,7)) + "/" + Number(m.open.slice(8));
@@ -397,13 +448,19 @@ footer{padding:14px 0 48px;color:var(--muted);font-size:13px}
   function renderList(){
     var lg = league(), all = rows(lg), list = document.getElementById("list"); list.textContent = "";
     renderStats(all);
-    var q = low(query);
+    var q = low(query), groups = meta.leagues[cur].groups || [], last = -1;
+    function gi(r){ for (var i = 0; i < groups.length; i++) if (groups[i].teams.indexOf(r.t.name) >= 0) return i; return groups.length; }
     all.filter(function(r){
       if (!q) return true;
       var names = [r.t.name]; POS.forEach(function(p){ r.R[p].forEach(function(x){ names.push(x.n); }); });
       r.t.players.forEach(function(p){ names.push(p.n); });
       return names.some(function(n){ return low(n).indexOf(q) >= 0; });
-    }).sort(function(a, b){ return ORDER[a.grade] - ORDER[b.grade]; }).forEach(function(r, i){
+    }).sort(function(a, b){ return gi(a) - gi(b) || ORDER[a.grade] - ORDER[b.grade]; }).forEach(function(r, i){
+      if (groups.length && gi(r) !== last) {
+        last = gi(r);
+        var g0 = groups[last] || {name:"其他", note:""}, head = el("h3", "ghead"); head.id = "g-" + g0.name;
+        add(head, el("b", null, g0.name), el("span", null, g0.note)); list.appendChild(head);
+      }
       var card = el("article", "team " + r.grade + (q ? " noanim" : "")), row = el("div", "row"); card.style.setProperty("--i", i);
       var g = el("div", "grade " + (r.grade === "?" ? "Q" : r.grade), r.grade); g.title = r.grade === "?" ? "五人未齊，先不評" : "遊者評價（賽區內比）";
       var tn = el("div", "tname"), info = el("div");

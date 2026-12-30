@@ -2,7 +2,6 @@
  "gone": {
   "Ninjas in Pyjamas": "經聯盟同意，暫停參加 2027 LPL（官方，12/23）",
   "Oh My God": "向聯盟申請暫停參賽（官方，12/23）",
-  "DetonatioN FocusMe": "升降級賽落敗，失去 2027 LCP 席位（11/13）",
   "Dignitas": "由 OpTic Gaming 以合作隊伍身分取代出賽（11/17）",
   "LEVIATÁN": "退出 CBLOL，席位由其他隊接手（12/10）"
  },
@@ -13,89 +12,363 @@
   "EDward Gaming|中": "BuLLDog"
  },
  "world": [
-  {"logo": "firststand", "name": "First Stand: All In", "where": "中國", "when": "日期未公布"},
-  {"logo": "msi", "mono": true, "name": "MSI", "where": "西班牙 瓦倫西亞", "when": "日期未公布"},
-  {"logo": "worlds", "mono": true, "name": "世界賽", "where": "日本名古屋（瑞士輪）到韓國", "when": "日期未公布"}
+  {
+   "logo": "firststand",
+   "name": "First Stand: All In",
+   "where": "中國",
+   "when": "日期未公布"
+  },
+  {
+   "logo": "msi",
+   "mono": true,
+   "name": "MSI",
+   "where": "西班牙 瓦倫西亞",
+   "when": "日期未公布"
+  },
+  {
+   "logo": "worlds",
+   "mono": true,
+   "name": "世界賽",
+   "where": "日本名古屋（瑞士輪）到韓國",
+   "when": "日期未公布"
+  }
  ],
  "leagues": {
   "LCK": {
    "mono": true,
-   "color": "#ff3d6e", "color2": "#7b2cff", "city": "韓國",
+   "color": "#ff3d6e",
+   "color2": "#7b2cff",
+   "city": "韓國",
    "hook": "五輪長賽季回來了",
-   "open": null, "openName": "LCK Cup",
-   "facts": [["隊數", "10"], ["例行賽", "每隊 30 場"], ["季後賽", "6 隊雙敗，全 BO5"]],
-   "phases": [
-    {"name": "LCK Cup", "when": "日期未公布", "note": "開季盃賽"},
-    {"name": "例行賽", "when": "日期未公布", "note": "前兩輪雙循環，之後分傳奇組與崛起組，BO3"},
-    {"name": "Road to MSI", "when": "6 月", "note": "前六名爭兩張 MSI 門票"},
-    {"name": "季後賽", "when": "日期未公布", "note": "6 隊雙敗淘汰"}
+   "open": null,
+   "openName": "LCK Cup",
+   "facts": [
+    [
+     "隊數",
+     "10"
+    ],
+    [
+     "例行賽",
+     "每隊 30 場"
+    ],
+    [
+     "季後賽",
+     "6 隊雙敗，全 BO5"
+    ]
    ],
-   "sources": [{"name": "ESTNN（依 LCK 規章）", "url": "https://estnn.com/lck-2027-schedule-format-teams-rosters/"}]
+   "phases": [
+    {
+     "name": "LCK Cup",
+     "when": "日期未公布",
+     "note": "開季盃賽"
+    },
+    {
+     "name": "例行賽",
+     "when": "日期未公布",
+     "note": "前兩輪雙循環，之後分傳奇組與崛起組，BO3"
+    },
+    {
+     "name": "Road to MSI",
+     "when": "6 月",
+     "note": "前六名爭兩張 MSI 門票"
+    },
+    {
+     "name": "季後賽",
+     "when": "日期未公布",
+     "note": "6 隊雙敗淘汰"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ESTNN（依 LCK 規章）",
+     "url": "https://estnn.com/lck-2027-schedule-format-teams-rosters/"
+    }
+   ]
   },
   "LPL": {
    "mono": false,
-   "color": "#ff2a2a", "color2": "#ff9d00", "city": "中國",
+   "color": "#ff2a2a",
+   "color2": "#ff9d00",
+   "city": "中國",
    "hook": "主場突圍，城市英雄可以挑戰 LPL",
-   "open": null, "openName": "聯賽杯",
-   "facts": [["隊數", "14 隊上看板"], ["新隊", "TE、XLG 要打資格"], ["主場", "京滬蘇西四城（報導）"]],
-   "phases": [
-    {"name": "聯賽杯", "when": "日期未公布", "note": "取代第一賽段。主場突圍、八強主客場、四強雙敗"},
-    {"name": "春季賽", "when": "日期未公布", "note": "冠軍銀龍杯回歸"},
-    {"name": "夏季賽", "when": "日期未公布", "note": "城市英雄爭霸賽隊伍可挑戰 LPL 席位"}
+   "open": null,
+   "openName": "聯賽杯",
+   "facts": [
+    [
+     "隊數",
+     "14 隊上看板"
+    ],
+    [
+     "新隊",
+     "TE、XLG 要打資格"
+    ],
+    [
+     "主場",
+     "京滬蘇西四城（報導）"
+    ]
    ],
-   "sources": [{"name": "LPL 官方微博 12/4", "url": "https://weibo.com/5756404150/Run80tTnh"}, {"name": "新浪轉述賽制（報導）", "url": "https://www.sina.cn/news/detail/5372388374217797.html"}]
+   "phases": [
+    {
+     "name": "聯賽杯",
+     "when": "日期未公布",
+     "note": "取代第一賽段。主場突圍、八強主客場、四強雙敗"
+    },
+    {
+     "name": "春季賽",
+     "when": "日期未公布",
+     "note": "冠軍銀龍杯回歸"
+    },
+    {
+     "name": "夏季賽",
+     "when": "日期未公布",
+     "note": "城市英雄爭霸賽隊伍可挑戰 LPL 席位"
+    }
+   ],
+   "sources": [
+    {
+     "name": "LPL 官方微博 12/4",
+     "url": "https://weibo.com/5756404150/Run80tTnh"
+    },
+    {
+     "name": "新浪轉述賽制（報導）",
+     "url": "https://www.sina.cn/news/detail/5372388374217797.html"
+    }
+   ]
   },
   "LCP": {
    "mono": false,
-   "color": "#00e0b8", "color2": "#0077ff", "city": "太平洋",
-   "hook": "一年三段，先打國內聯賽再進 LCP",
-   "open": "2027-01-11", "openName": "各地國內聯賽",
-   "facts": [["主舞台", "2/19 開打"], ["積分", "取消年度積分"], ["升降", "取消升降賽"]],
-   "phases": [
-    {"name": "Split 1", "when": "1/11 到 3/14", "note": "Play-In 8 隊 BO1，季後賽 8 隊，2/19 起在 LCP"},
-    {"name": "Split 2", "when": "4/12 到 6/6", "note": "LCP 5/28 到 6/6，雙敗淘汰，通往 MSI"},
-    {"name": "Split 3", "when": "7/26 到 9/26", "note": "LCP 9/17 到 9/26，決定世界賽代表"}
+   "color": "#00e0b8",
+   "color2": "#0077ff",
+   "city": "太平洋",
+   "hook": "拆回 PCS、VCS、LJL，打上來才進 LCP",
+   "open": "2027-01-11",
+   "openName": "各地國內聯賽",
+   "facts": [
+    [
+     "國內聯賽",
+     "PCS、VCS、LJL"
+    ],
+    [
+     "Split 1 名額",
+     "VCS 5、PCS 4、LJL 3、外卡 2"
+    ],
+    [
+     "保送",
+     "原八隊只到 Split 1"
+    ]
    ],
-   "sources": [{"name": "LoL Esports 賽季公告 12/15", "url": "https://lolesports.com/en-SG/lolesports/news/lcp-2027-season-primer"}]
+   "phases": [
+    {
+     "name": "Split 1",
+     "when": "1/11 到 3/14",
+     "note": "Play-In 8 隊 BO1，季後賽 8 隊，2/19 起在 LCP"
+    },
+    {
+     "name": "Split 2",
+     "when": "4/12 到 6/6",
+     "note": "LCP 5/28 到 6/6，雙敗淘汰，通往 MSI"
+    },
+    {
+     "name": "Split 3",
+     "when": "7/26 到 9/26",
+     "note": "LCP 9/17 到 9/26，決定世界賽代表"
+    }
+   ],
+   "sources": [
+    {
+     "name": "LoL Esports 賽季公告 12/15",
+     "url": "https://lolesports.com/en-SG/lolesports/news/lcp-2027-season-primer"
+    },
+    {
+     "name": "Insider Gaming（分區）",
+     "url": "https://insider-gaming.com/riot-opening-lcp-in-2027-with-routes-for-vcs-ljl-and-pcs/"
+    },
+    {
+     "name": "Sheep Esports（名額）",
+     "url": "https://www.sheepesports.com/en/articles/lcp-2027-riot-games-reveals-new-playoff-format-slot-allocation-and-qualification-system/en"
+    }
+   ],
+   "groups": [
+    {
+     "name": "PCS",
+     "note": "台港澳",
+     "teams": [
+      "CTBC Flying Oyster",
+      "Deep Cross Gaming",
+      "Ground Zero Gaming"
+     ],
+     "logo": "pcs",
+     "mono": true
+    },
+    {
+     "name": "VCS",
+     "note": "越南",
+     "teams": [
+      "GAM Esports",
+      "MVK Esports",
+      "Team Secret Whales",
+      "Saigon Warriors"
+     ],
+     "logo": "vcs",
+     "mono": false
+    },
+    {
+     "name": "LJL",
+     "note": "日本。DetonatioN FocusMe 失去 LCP 身分，受邀打 LJL",
+     "teams": [
+      "Fukuoka SoftBank HAWKS gaming",
+      "DetonatioN FocusMe"
+     ],
+     "logo": "ljl",
+     "mono": true
+    }
+   ]
   },
   "LEC": {
    "mono": true,
-   "color": "#00c2ff", "color2": "#2b4dff", "city": "歐洲",
+   "color": "#00c2ff",
+   "color2": "#2b4dff",
+   "city": "歐洲",
    "hook": "全年沒有 BO1",
-   "open": "2027-01-15", "openName": "冬季賽",
-   "facts": [["隊數", "10"], ["例行賽", "單循環 BO3"], ["季後賽", "6 隊，全 BO5"]],
-   "phases": [
-    {"name": "冬季賽", "when": "1/15 到 3/14", "note": "三段賽制相同，全球 Ban Pick 沿用"},
-    {"name": "春季賽", "when": "日期未公布", "note": "BO3 單循環"},
-    {"name": "夏季賽", "when": "日期未公布", "note": "Roadtrip 客場活動回歸，城市未公布"}
+   "open": "2027-01-15",
+   "openName": "冬季賽",
+   "facts": [
+    [
+     "隊數",
+     "10"
+    ],
+    [
+     "例行賽",
+     "單循環 BO3"
+    ],
+    [
+     "季後賽",
+     "6 隊，全 BO5"
+    ]
    ],
-   "sources": [{"name": "Sheep Esports 11/16", "url": "https://www.sheepesports.com/en/articles/lec-returns-on-january-15-with-a-single-format-for-2027-and-no-more-best-of-ones/en"}, {"name": "Leaguepedia 冬季賽", "url": "https://lol.fandom.com/wiki/LEC/2027_Season/Winter_Season"}]
+   "phases": [
+    {
+     "name": "冬季賽",
+     "when": "1/15 到 3/14",
+     "note": "三段賽制相同，全球 Ban Pick 沿用"
+    },
+    {
+     "name": "春季賽",
+     "when": "日期未公布",
+     "note": "BO3 單循環"
+    },
+    {
+     "name": "夏季賽",
+     "when": "日期未公布",
+     "note": "Roadtrip 客場活動回歸，城市未公布"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Sheep Esports 11/16",
+     "url": "https://www.sheepesports.com/en/articles/lec-returns-on-january-15-with-a-single-format-for-2027-and-no-more-best-of-ones/en"
+    },
+    {
+     "name": "Leaguepedia 冬季賽",
+     "url": "https://lol.fandom.com/wiki/LEC/2027_Season/Winter_Season"
+    }
+   ]
   },
   "LCS": {
    "mono": true,
-   "color": "#3d7bff", "color2": "#ff3355", "city": "北美",
+   "color": "#3d7bff",
+   "color2": "#ff3355",
+   "city": "北美",
    "hook": "Lock-In 開季，分組打對面",
-   "open": "2027-01-23", "openName": "Lock-In",
-   "facts": [["分組", "兩組各 4 隊"], ["小組賽", "4 週 BO3"], ["淘汰賽", "4 週 BO3 與 BO5"]],
-   "phases": [
-    {"name": "Lock-In 小組賽", "when": "1/23 起 4 週", "note": "兩組互打，決定淘汰賽種子"},
-    {"name": "Lock-In 淘汰賽", "when": "到 3/14", "note": "決賽 3/13 到 3/14"},
-    {"name": "之後賽程", "when": "1 月初公布", "note": "LCS Address 公布完整行事曆"}
+   "open": "2027-01-23",
+   "openName": "Lock-In",
+   "facts": [
+    [
+     "分組",
+     "兩組各 4 隊"
+    ],
+    [
+     "小組賽",
+     "4 週 BO3"
+    ],
+    [
+     "淘汰賽",
+     "4 週 BO3 與 BO5"
+    ]
    ],
-   "sources": [{"name": "LoL Esports 公告 12/11", "url": "https://lolesports.com/en-US/news/lcs-2027-split-1-updates"}]
+   "phases": [
+    {
+     "name": "Lock-In 小組賽",
+     "when": "1/23 起 4 週",
+     "note": "兩組互打，決定淘汰賽種子"
+    },
+    {
+     "name": "Lock-In 淘汰賽",
+     "when": "到 3/14",
+     "note": "決賽 3/13 到 3/14"
+    },
+    {
+     "name": "之後賽程",
+     "when": "1 月初公布",
+     "note": "LCS Address 公布完整行事曆"
+    }
+   ],
+   "sources": [
+    {
+     "name": "LoL Esports 公告 12/11",
+     "url": "https://lolesports.com/en-US/news/lcs-2027-split-1-updates"
+    }
+   ]
   },
   "CBLOL": {
    "mono": true,
-   "color": "#22e06b", "color2": "#ffd400", "city": "巴西",
+   "color": "#22e06b",
+   "color2": "#ffd400",
+   "city": "巴西",
    "hook": "聖保羅新場館，快節奏 BO1",
-   "open": "2027-01-23", "openName": "Copa CBLOL",
-   "facts": [["隊數", "8"], ["例行賽", "BO1，三個週末"], ["決賽", "3/14 BO5，聖保羅"]],
-   "phases": [
-    {"name": "例行賽", "when": "1/23 到 2/7", "note": "前四直接進季後賽"},
-    {"name": "Fase de Entrada", "when": "2/13 到 2/14", "note": "後四名搶兩個季後賽名額"},
-    {"name": "季後賽", "when": "2/20 到 3/14", "note": "雙敗，冠軍打 First Stand: All In"}
+   "open": "2027-01-23",
+   "openName": "Copa CBLOL",
+   "facts": [
+    [
+     "隊數",
+     "8"
+    ],
+    [
+     "例行賽",
+     "BO1，三個週末"
+    ],
+    [
+     "決賽",
+     "3/14 BO5，聖保羅"
+    ]
    ],
-   "sources": [{"name": "Mais Esports 賽程", "url": "https://maisesports.com.br/copa-cblol-2027-torneio-tera-loud-x-pain-no-primeiro-dia-confira-datas-e-formato"}, {"name": "Terra 公告", "url": "https://www.terra.com.br/esportes/riot-games-divulga-calendario-e-formato-da-copa-cblol-2027,a2fb235adf7594837fa244f398599505isjgcz1y.html"}]
+   "phases": [
+    {
+     "name": "例行賽",
+     "when": "1/23 到 2/7",
+     "note": "前四直接進季後賽"
+    },
+    {
+     "name": "Fase de Entrada",
+     "when": "2/13 到 2/14",
+     "note": "後四名搶兩個季後賽名額"
+    },
+    {
+     "name": "季後賽",
+     "when": "2/20 到 3/14",
+     "note": "雙敗，冠軍打 First Stand: All In"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Mais Esports 賽程",
+     "url": "https://maisesports.com.br/copa-cblol-2027-torneio-tera-loud-x-pain-no-primeiro-dia-confira-datas-e-formato"
+    },
+    {
+     "name": "Terra 公告",
+     "url": "https://www.terra.com.br/esportes/riot-games-divulga-calendario-e-formato-da-copa-cblol-2027,a2fb235adf7594837fa244f398599505isjgcz1y.html"
+    }
+   ]
   }
  }
 }
