@@ -166,6 +166,16 @@ h1{margin:6px 0 10px;font-size:clamp(28px,6vw,54px);font-weight:900;line-height:
 .tnote{margin:8px 0 0;color:var(--muted)}
 .empty-note{padding:40px 0;text-align:center;color:var(--muted)}
 .gone{margin:6px 0;color:var(--muted);font-size:13px}
+.alert{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;width:100%;margin:14px 0 0;padding:12px 16px;border:2px solid #ff3b3b;border-radius:14px;background:repeating-linear-gradient(-45deg,#ff3b3b2e 0 14px,#ff3b3b14 14px 28px);color:var(--ink);font:inherit;text-align:left;position:relative}
+.alert b{font-size:20px;font-weight:900;color:#ff6b6b}.alert span{font-size:20px;font-weight:900}.alert em{margin-left:auto;font-style:normal;font-size:12px;color:var(--muted)}
+.ghead.halt{border-color:#ff3b3b}.ghead.halt b{color:#ff6b6b}
+.team.halt{border:2px solid #ff3b3b;box-shadow:0 0 24px #ff3b3b33}
+.team.halt .grade{background:#ff3b3b;color:#fff}
+.team.halt .tname img,.team.halt .tname .mono{filter:grayscale(1)}
+.stamp{grid-column:3 / 8;text-align:center;min-width:0}
+.norate .stamp{grid-column:2 / 7}
+.stamp b{display:inline-block;padding:2px 18px;border:3px solid #ff3b3b;border-radius:10px;color:#ff6b6b;font-size:26px;font-weight:900;letter-spacing:.12em;transform:rotate(-2deg)}
+.stamp small{display:block;margin-top:6px;font-size:13px;color:var(--muted)}
 .panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px}
 .panel ul{margin:0;padding-left:20px}.panel li{margin:6px 0}.panel p{margin:0 0 8px}
 section.block{margin:28px 0}section.block h2{font-size:19px;margin:0 0 10px}
@@ -199,6 +209,8 @@ footer{padding:14px 0 48px;color:var(--muted);font-size:13px}
   .tname{grid-column:2 / 5;grid-row:1}
   .norate .tname{grid-column:1 / 5}
   .more{grid-column:5;grid-row:1}
+  .stamp,.norate .stamp{grid-column:1 / 6;grid-row:2}
+  .stamp b{font-size:22px}
   .slot::before{content:attr(data-pos);display:block;font-size:11px;color:var(--muted);margin-bottom:3px}
   .slot{grid-row:2;align-self:start}
   .face{width:52px;height:52px}.face.small{width:24px;height:24px;margin-left:-6px}
@@ -403,6 +415,7 @@ footer{padding:14px 0 48px;color:var(--muted);font-size:13px}
     add(box, btn, list); return box;
   }
 
+  function halted(t){ return /暫停參/.test(meta.gone[t.name] || ""); }
   function renderTabs(){
     var box = document.getElementById("tabs"); box.textContent = "";
     data.leagues.forEach(function(l){
@@ -433,7 +446,15 @@ footer{padding:14px 0 48px;color:var(--muted);font-size:13px}
     m.phases.forEach(function(p){ var d = el("div", "step"); add(d, el("b", null, p.name), el("em", null, p.when), el("p", null, p.note)); flow.appendChild(d); });
     var src = el("p", "src", "賽制出處：");
     m.sources.forEach(function(s){ src.appendChild(link(s.name, s.url)); });
-    add(box, evlogo(cur.toLowerCase(), m.mono, "watermark"), head, facts, flow, src);
+    add(box, evlogo(cur.toLowerCase(), m.mono, "watermark"), head);
+    var stop = league().teams.filter(halted).map(function(t){ return t.name; });
+    if (stop.length) {
+      var al = el("button", "alert"); al.type = "button";
+      add(al, el("b", null, "2027 暫停參賽"), el("span", null, stop.join("、")), el("em", null, "點我看詳情"));
+      al.addEventListener("click", function(){ var h = document.getElementById("halted"); if (h) h.scrollIntoView({behavior:"smooth"}); });
+      box.appendChild(al);
+    }
+    add(box, facts, flow, src);
     var w = document.getElementById("world"); w.textContent = "";
     meta.world.forEach(function(x){ var d = el("div"), t = el("span"); add(t, el("b", null, "2027 " + x.name), document.createTextNode(x.where + "，" + x.when)); add(d, evlogo(x.logo, x.mono), t); w.appendChild(d); });
   }
@@ -499,9 +520,29 @@ footer{padding:14px 0 48px;color:var(--muted);font-size:13px}
       });
       add(row, more); add(card, row); list.appendChild(card);
     });
+    var off = lg.teams.filter(function(t){
+      return halted(t) && (!q || [t.name].concat(t.players.map(function(p){ return p.n; })).some(function(n){ return low(n).indexOf(q) >= 0; }));
+    });
+    if (off.length) {
+      var hh = el("h3", "ghead halt"); hh.id = "halted"; add(hh, el("b", null, "2027 暫停參賽"), el("span", null, off.length + " 隊")); list.appendChild(hh);
+    }
+    off.forEach(function(t){
+      var card = el("article", "team halt noanim"), row = el("div", "row"), tn = el("div", "tname"), info = el("div");
+      if (t.logo) tn.appendChild(logo(t.logo));
+      else tn.appendChild(el("span", "mono", t.name.split(" ")[0].slice(0,3).toUpperCase()));
+      add(info, el("b", null, t.name)); tn.appendChild(info);
+      if (rated) row.appendChild(el("div", "grade", "停"));
+      var st = el("div", "stamp"); add(st, el("b", null, "暫停參賽"), el("small", null, meta.gone[t.name]));
+      var more = el("button", "more", "詳細"), det = null; more.type = "button"; more.setAttribute("aria-expanded", "false");
+      more.addEventListener("click", function(){
+        if (det) { det.remove(); det = null; } else { det = detail(t); card.appendChild(det); }
+        more.setAttribute("aria-expanded", !!det);
+      });
+      add(row, tn, st, more); add(card, row); list.appendChild(card);
+    });
     if (!list.children.length) list.appendChild(el("div", "empty-note", "沒有符合的結果"));
     var gone = document.getElementById("gone"); gone.textContent = "";
-    lg.teams.filter(function(t){ return meta.gone[t.name]; }).forEach(function(t){
+    lg.teams.filter(function(t){ return meta.gone[t.name] && !halted(t); }).forEach(function(t){
       var d = el("details", "gone"); add(d, el("summary", null, "2027 不在場上：" + t.name + "（" + meta.gone[t.name] + "）"), detail(t)); gone.appendChild(d);
     });
     var misc = document.getElementById("misc"); misc.textContent = "";
